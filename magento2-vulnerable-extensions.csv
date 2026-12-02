@@ -186,6 +186,7 @@ Amasty_Yotpo,1.0.6,,https://sansec.io/research/amasty-mass-disclosure,https://am
 AW_Blog,2.4.6,,https://ecommerce.aheadworks.com/magento-extension-updates/blog,https://ecommerce.aheadworks.com/magento-2-extensions/blog
 Bazaarvoice_Connector,9.1.11,/bazaarvoice/pixel/test,https://github.com/bazaarvoice/magento2-extension/issues/148,https://github.com/bazaarvoice/magento2-extension/releases/tag/9.1.11
 BlueFormBuilder_Core,2.0.2,,https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/,
+BlueMedia_BluePaymentGraphQl,1.3.0-p1,,https://github.com/bluepayment-plugin/module-bluepayment-graphql/releases/tag/1.3.0-p1,https://github.com/bluepayment-plugin/module-bluepayment-graphql/releases/tag/1.3.0-p1
 Bss_MultiWishlist,1.2.0,,https://xn--gran-8qa.fi/bss-multiwishlist-xss-injection/,https://bsscommerce.com/magento-2-multiple-wishlists-extension.html
 Buckaroo_Magento2,2.7.2,,https://github.com/buckaroo-it/Magento2/releases/tag/v2.7.2,https://github.com/buckaroo-it/Magento2/releases/tag/v2.7.2
 Campaigner_Integration,2.0.8,,Max Chadwick (unsafe unserialize in public controller),https://knowledge.campaigner.com/article/407-magento-extensions
