@@ -203,6 +203,7 @@ Hexasoft_FraudLabsPro,2.7.5,,https://github.com/fraudlabspro/magento2/commit/97b
 Hexasoft_FraudLabsProSmsVerification,1.4.1,,https://commercemarketplace.adobe.com/hexasoft-module-fraudlabsprosmsverification.html,https://commercemarketplace.adobe.com/hexasoft-module-fraudlabsprosmsverification.html
 Hexasoft_IP2LocationCountryBlocker,1.2.0,,https://commercemarketplace.adobe.com/hexasoft-ip2location-countryblocker.html,https://commercemarketplace.adobe.com/hexasoft-ip2location-countryblocker.html
 Hyva_Admin,1.1.29,,https://github.com/hyva-themes/magento2-hyva-admin/security/advisories,https://github.com/hyva-themes/magento2-hyva-admin/releases/tag/1.1.29
+Hyva_Theme,1.5.7,,https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label,https://github.com/hyva-themes/magento2-theme-module/releases/tag/1.5.7
 Klaviyo_Reclaim,3.0.0,reclaim/checkout/cart,https://gist.github.com/JeroenBoersma/f5864a45e3df63b198a57abdff366df2,https://github.com/klaviyo/magento2-klaviyo/releases
 Lof_ChatSystem,1.0.3,,https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/,
 Lof_Formbuilder,1.1.2,,https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/,
