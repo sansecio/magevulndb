@@ -191,6 +191,7 @@ Buckaroo_Magento2,2.7.2,,https://github.com/buckaroo-it/Magento2/releases/tag/v2
 Campaigner_Integration,2.0.8,,Max Chadwick (unsafe unserialize in public controller),https://knowledge.campaigner.com/article/407-magento-extensions
 Cardgate_Payment,2.0.31,/cardgate/payment/callback,https://github.com/cardgate/magento2/issues/54,https://github.com/cardgate/magento2/releases
 ChannelEngine_Magento2,1.3.2,,https://github.com/channelengine/magento2/commit/a15c4176f4e57af488980ef28582f582c5068fd5,https://github.com/channelengine/magento2
+CityPay_Paylink,1.1.11,,https://github.com/citypay/citypay-paylink-magento/releases/tag/1.1.11,https://github.com/citypay/citypay-paylink-magento/releases/tag/1.1.11
 ConnectPOS_Core,23.09.03,/rest/V2/connectpos,https://github.com/sansecio/magevulndb/pull/107,
 CustomGento_ChildProductData,1.4.2,,https://commercemarketplace.adobe.com/customgento-module-child-product-data.html#product.info.details.release_notes,https://commercemarketplace.adobe.com/customgento-module-child-product-data.html
 Customweb_InternetkasseCw,4.0.339,,https://www.sellxed.com/shop/en/eur/software/changelog/index/magento-s-internetkasse-zahlungs-extension.html,
