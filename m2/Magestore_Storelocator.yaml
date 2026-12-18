@@ -4,8 +4,7 @@ advisories:
   - id: MVD-2019-0031
     title: 'Unauthorized access to sensitive information through Store Locator'
     published: '2019-06-17'
-    # The public warning includes 1.0.2 itself. The original range excludes it.
     severity: critical
     known_exploited: true
     reference: 'https://dx3webs.com/magestore-locator-extension-critical-vulnerability/'
-    affected: '<1.0.2'
+    affected: '<=1.0.2'
