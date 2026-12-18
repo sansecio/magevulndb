@@ -1,5 +1,9 @@
 module: WeltPixel_GA4
+composer:
+  - weltpixel/module-ga4
+  - weltpixel/module-ga4-pro
 update_url: 'https://docs.weltpixel.com/GA4/User-Guide-WeltPixel-Google-Analytics-4.html'
+notes: 'WeltPixel lists the 1.17.6 escaping fix for GA4 PRO. Both editions register as WeltPixel_GA4. Check which package is installed.'
 advisories:
   - id: MVD-2026-0118
     title: 'Unauthorized purchase tracking and order enumeration'
@@ -8,3 +12,9 @@ advisories:
     access: guest
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
+  - id: MVD-2026-0346
+    title: 'Unescaped catalog data and search terms in GA4 PRO pixel scripts and the log viewer'
+    published: '2026-10-29'
+    severity: medium
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-october-2026-weltpixel-1-17-6'
+    affected: '<1.17.6'

@@ -1,0 +1,10 @@
+module: Aheadworks_DigitalMedia
+composer:
+  - aheadworks/module-digital-media
+update_url: 'https://aheadworks.com/digital-media-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0365
+    title: 'Security issue in the customer media library API'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<1.0.6'

@@ -1,0 +1,12 @@
+module: Yireo_AdminReactComponents
+composer:
+  - yireo/magento2-admin-react-components
+update_url: 'https://github.com/yireo/Yireo_AdminReactComponents'
+abandoned: true
+advisories:
+  - id: MVD-2026-0243
+    title: 'Customer contact data exposed without authentication'
+    published: '2026-11-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://github.com/yireo/Yireo_AdminReactComponents/security/advisories/GHSA-7xjf-2rjq-q5cp'
+    affected: '<1.0.6'

@@ -1,0 +1,18 @@
+module: Plumrocket_Newsletterpopup
+composer:
+  - plumrocket/module-prnewsletterpopup
+update_url: 'https://plumrocket.com/magento-newsletter-popup'
+notes: 'The vendor confirmed the range 4.8.1 to 4.10.1. Earlier versions were not reviewed. Both issues require non-default popup settings.'
+advisories:
+  - id: MVD-2026-0282
+    title: 'Unauthorized changes to customer account attributes during popup registration'
+    published: '2026-11-26'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N'
+    reference: 'https://plumrocket.com/magento-newsletter-popup#change-log'
+    affected: '>=4.8.1,<=4.10.1'
+  - id: MVD-2026-0283
+    title: 'SQL injection in newsletter list selection'
+    published: '2026-11-26'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N'
+    reference: 'https://plumrocket.com/magento-newsletter-popup#change-log'
+    affected: '>=4.8.1,<=4.10.1'

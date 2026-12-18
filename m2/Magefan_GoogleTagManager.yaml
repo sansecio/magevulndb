@@ -1,0 +1,11 @@
+module: Magefan_GoogleTagManager
+composer:
+  - magefan/module-google-tag-manager
+update_url: 'https://github.com/magefan/module-google-tag-manager/releases/tag/2.8.2'
+advisories:
+  - id: MVD-2026-0294
+    title: 'Disclosure of restricted product data through Google Tag Manager'
+    published: '2026-12-07'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/magefan/module-google-tag-manager/commit/ab847b1229424139c3472bdebbe48f18fbd4fc16'
+    affected: '<2.8.2'

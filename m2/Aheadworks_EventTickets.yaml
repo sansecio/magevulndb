@@ -1,0 +1,10 @@
+module: Aheadworks_EventTickets
+composer:
+  - aheadworks/module-event-tickets
+update_url: 'https://aheadworks.com/event-tickets-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0370
+    title: 'Security issue in storefront ticket management'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.6.7'

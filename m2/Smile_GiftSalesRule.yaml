@@ -1,0 +1,17 @@
+module: Smile_GiftSalesRule
+composer:
+  - smile/module-gift-sales-rule
+update_url: 'https://github.com/Smile-SA/magento2-module-gift-sales-rule'
+advisories:
+  - id: MVD-2026-0253
+    title: 'Gift product price bypass'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N'
+    reference: 'https://github.com/Smile-SA/magento2-module-gift-sales-rule/security/advisories/GHSA-rp4h-h93p-fm5q'
+    affected: '>=1.0.0,<1.2.0 || >=2.0.0,<2.0.2'
+  - id: MVD-2026-0254
+    title: 'Gift rules applied to ineligible carts'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/Smile-SA/magento2-module-gift-sales-rule/security/advisories/GHSA-rp4h-h93p-fm5q'
+    affected: '>=1.0.0,<1.2.0 || >=2.0.0,<2.0.2'

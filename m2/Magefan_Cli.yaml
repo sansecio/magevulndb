@@ -1,0 +1,11 @@
+module: Magefan_Cli
+composer:
+  - magefan/module-cli
+update_url: 'https://github.com/magefan/module-cli/releases/tag/2.2.1'
+advisories:
+  - id: MVD-2026-0279
+    title: 'Command injection in the admin command line'
+    published: '2026-11-30'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H'
+    reference: 'https://github.com/magefan/module-cli/commit/036f3fabd1412b39c393d4a2c53121022fe27f4c'
+    affected: '<2.2.1'

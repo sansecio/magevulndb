@@ -1,0 +1,15 @@
+module: Aheadworks_Ctq
+composer:
+  - aheadworks/module-ctq
+update_url: 'https://aheadworks.com/cart-to-quote-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0361
+    title: 'Unauthorized API access to quotes, insecure file attachments and CSRF in admin actions'
+    published: '2026-10-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-september-updates-2026'
+    affected: '<2.1.2'
+  - id: MVD-2026-0362
+    title: 'Insufficient access control for quote comments and PDF export, and insecure file uploads'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<2.1.3'

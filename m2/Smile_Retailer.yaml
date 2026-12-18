@@ -1,0 +1,11 @@
+module: Smile_Retailer
+composer:
+  - smile/module-retailer
+update_url: 'https://github.com/Smile-SA/magento2-module-retailer'
+advisories:
+  - id: MVD-2026-0255
+    title: 'Disclosure of unpublished retailer data'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/Smile-SA/magento2-module-retailer/security/advisories/GHSA-p4c3-c8wg-wjqm'
+    affected: '>=1.2.0,<2.0.4'

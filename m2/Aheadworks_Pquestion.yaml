@@ -1,0 +1,15 @@
+module: Aheadworks_Pquestion
+composer:
+  - aheadworks/module-product-question
+update_url: 'https://aheadworks.com/product-questions-for-magento-2'
+advisories:
+  - id: MVD-2026-0391
+    title: 'Security issue in the admin conditions builder'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/product-questions-for-magento-2#changelog'
+    affected: '<2.5.3'
+  - id: MVD-2026-0412
+    title: 'Security issue in question and answer submission'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/product-questions-for-magento-2#changelog'
+    affected: '<2.6.0'

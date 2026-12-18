@@ -1,0 +1,11 @@
+module: Diepxuan_Autologin
+composer:
+  - diepxuan/module-autologin
+update_url: 'https://github.com/diepxuan/module-autologin'
+advisories:
+  - id: MVD-2026-0337
+    title: 'Missing authentication for automatic admin login'
+    published: '2026-12-09'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H'
+    reference: 'https://github.com/diepxuan/module-autologin/commit/2a942827e96e64c03bbce9a8d55954048781bd94'
+    affected: '<1.1.1'

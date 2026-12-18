@@ -1,4 +1,6 @@
 module: WeltPixel_SocialLogin
+composer:
+  - weltpixel/magento2-weltpixel-social-login
 update_url: 'https://docs.weltpixel.com/SocialLogin/User-Guide-WeltPixel-Social-Login-Magento2.html'
 advisories:
   - id: MVD-2026-0149
@@ -7,3 +9,10 @@ advisories:
     severity: high
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
+  - id: MVD-2026-0348
+    title: 'Open redirect after social login'
+    published: '2026-10-29'
+    severity: medium
+    access: guest
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-october-2026-weltpixel-1-17-6'
+    affected: '<1.17.6'

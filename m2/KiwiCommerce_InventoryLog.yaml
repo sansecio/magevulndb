@@ -1,0 +1,12 @@
+module: KiwiCommerce_InventoryLog
+composer:
+  - kiwicommerce/module-inventory-log
+update_url: 'https://kiwicommerce.co.uk/product/inventory-log/'
+notes: 'The vendor distributes the fixed release on its website, not Packagist.'
+advisories:
+  - id: MVD-2026-0250
+    title: 'Missing role checks for inventory history'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://kiwicommerce.co.uk/product/inventory-log/'
+    affected: '<1.0.4'

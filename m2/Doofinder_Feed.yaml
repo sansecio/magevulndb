@@ -1,0 +1,23 @@
+module: Doofinder_Feed
+composer:
+  - doofinder/doofinder-magento2
+update_url: 'https://github.com/doofinder/doofinder-magento2'
+advisories:
+  - id: MVD-2026-0289
+    title: 'Unauthenticated changes to indexation status and cache'
+    published: '2026-12-04'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/doofinder/doofinder-magento2/security/advisories/GHSA-m4gh-976q-c537'
+    affected: '<1.9.1'
+  - id: MVD-2026-0290
+    title: 'Missing role checks expose integration credentials'
+    published: '2026-12-04'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N'
+    reference: 'https://github.com/doofinder/doofinder-magento2/security/advisories/GHSA-qwv4-gh6w-xjp9'
+    affected: '<1.9.3'
+  - id: MVD-2026-0291
+    title: 'Disclosure of Magento version and store configuration'
+    published: '2026-12-04'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/doofinder/doofinder-magento2/security/advisories/GHSA-6c8c-g5cx-4vp3'
+    affected: '<1.9.4'

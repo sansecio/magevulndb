@@ -1,0 +1,10 @@
+module: Aheadworks_PdfTemplates
+composer:
+  - aheadworks/module-pdf-templates
+update_url: 'https://aheadworks.com/pdf-invoice-for-magento-2'
+advisories:
+  - id: MVD-2026-0389
+    title: 'Security issues in PDF generation, template images and template import'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.1.1'

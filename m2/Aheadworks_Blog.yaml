@@ -1,0 +1,10 @@
+module: Aheadworks_Blog
+composer:
+  - aheadworks/module-blog
+update_url: 'https://aheadworks.com/blog-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0354
+    title: 'Security issues in the recent posts widget, post content and Disqus settings'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<3.1.4'

@@ -1,0 +1,29 @@
+module: HiPay_FullserviceMagento
+composer:
+  - hipay/hipay-fullservice-sdk-magento2
+update_url: 'https://github.com/hipay/hipay-fullservice-sdk-magento2'
+advisories:
+  - id: MVD-2026-0296
+    title: 'Insufficient verification of payment signatures'
+    published: '2026-12-08'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N'
+    reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
+    affected: '<1.36.1'
+  - id: MVD-2026-0297
+    title: 'Cross-site request forgery affecting integrity and availability'
+    published: '2026-12-08'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
+    affected: '<1.36.1'
+  - id: MVD-2026-0298
+    title: 'Cross-site request forgery affecting integrity'
+    published: '2026-12-08'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
+    affected: '<1.36.1'
+  - id: MVD-2026-0299
+    title: 'Missing role checks for HiPay admin actions'
+    published: '2026-12-08'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
+    affected: '<1.36.1'

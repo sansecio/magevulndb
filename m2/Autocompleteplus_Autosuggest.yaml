@@ -1,0 +1,23 @@
+module: Autocompleteplus_Autosuggest
+composer:
+  - instantsearch/instantsearchplus
+update_url: 'https://github.com/instantsearchplus/isp_magento2_extension'
+advisories:
+  - id: MVD-2026-0331
+    title: 'Unauthenticated export of restricted catalog data'
+    published: '2026-12-07'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L'
+    reference: 'https://github.com/instantsearchplus/isp_magento2_extension/releases/tag/4.91.55'
+    affected: '>=4.0.7,<4.91.55'
+  - id: MVD-2026-0332
+    title: 'Unauthenticated changes to search settings'
+    published: '2026-12-07'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/instantsearchplus/isp_magento2_extension/releases/tag/4.91.55'
+    affected: '>=4.0.7,<4.91.55'
+  - id: MVD-2026-0333
+    title: 'Improper authentication of integration callbacks'
+    published: '2026-12-07'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L'
+    reference: 'https://github.com/instantsearchplus/isp_magento2_extension/releases/tag/4.91.55'
+    affected: '<4.91.55'

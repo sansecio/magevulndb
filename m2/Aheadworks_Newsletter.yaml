@@ -1,0 +1,10 @@
+module: Aheadworks_Newsletter
+composer:
+  - aheadworks/module-newsletter
+update_url: 'https://aheadworks.com/newsletter-popup-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0380
+    title: 'Template injection, unsafe ZIP extraction and XSS'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<1.2.0'

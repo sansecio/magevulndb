@@ -1,0 +1,19 @@
+module: GhostUnicorns_WebapiLogs
+composer:
+  - ghostunicorns/module-webapi-logs
+update_url: 'https://github.com/ghostunicorns/module-webapi-logs/releases/tag/1.4.0'
+notes: 'The vendor rates both issues critical. The CVSS score of 9.6 covers the full advisory. After you upgrade, revoke tokens issued while logging was active and change passwords sent through the API.'
+advisories:
+  - id: MVD-2026-0305
+    title: 'Stored cross-site scripting in the API log viewer'
+    published: '2026-12-10'
+    severity: critical
+    access: guest
+    reference: 'https://github.com/ghostunicorns/module-webapi-logs/security/advisories/GHSA-6542-c5r6-2g59'
+    affected: '<=1.3.7'
+  - id: MVD-2026-0306
+    title: 'API logs store bearer tokens and passwords in cleartext'
+    published: '2026-12-10'
+    severity: critical
+    reference: 'https://github.com/ghostunicorns/module-webapi-logs/security/advisories/GHSA-6542-c5r6-2g59'
+    affected: '<=1.3.7'

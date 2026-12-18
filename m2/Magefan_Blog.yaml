@@ -1,0 +1,23 @@
+module: Magefan_Blog
+composer:
+  - magefan/module-blog
+update_url: 'https://github.com/magefan/module-blog/releases/tag/2.17.2'
+advisories:
+  - id: MVD-2026-0258
+    title: 'Path traversal in blog media uploads'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H'
+    reference: 'https://magefan.com/magento2-blog-extension/change-log'
+    affected: '<2.17.1'
+  - id: MVD-2026-0259
+    title: 'Disclosure of blog post preview secrets in REST responses'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/sansecio/magevulndb/pull/182'
+    affected: '<2.17.1'
+  - id: MVD-2026-0260
+    title: 'Read-only roles can create blog tags and comments'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://magefan.com/magento2-blog-extension/change-log'
+    affected: '<2.17.2'

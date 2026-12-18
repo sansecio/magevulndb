@@ -1,0 +1,18 @@
+module: KiwiCommerce_AdminActivity
+composer:
+  - kiwicommerce/module-admin-activity
+update_url: 'https://kiwicommerce.co.uk/product/admin-activity/'
+notes: 'The vendor distributes the fixed release on its website, not Packagist.'
+advisories:
+  - id: MVD-2026-0247
+    title: 'Unauthorized access to activity history and rollback actions'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:N'
+    reference: 'https://kiwicommerce.co.uk/product/admin-activity/'
+    affected: '<1.0.9'
+  - id: MVD-2026-0248
+    title: 'Sensitive configuration values stored in cleartext in the activity log'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://kiwicommerce.co.uk/product/admin-activity/'
+    affected: '<1.0.9'

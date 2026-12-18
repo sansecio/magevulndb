@@ -1,0 +1,10 @@
+module: Aheadworks_CustomerSegmentation
+composer:
+  - aheadworks/module-customer-segmentation
+update_url: 'https://aheadworks.com/customer-segmentation-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0364
+    title: 'Security issues in the segment conditions builder and segment deletion'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.3.4'

@@ -1,4 +1,6 @@
 module: WeltPixel_ProductLabels
+composer:
+  - weltpixel/magento2-weltpixel-product-labels
 update_url: 'https://docs.weltpixel.com/ProductLabels/User-Guide-WeltPixel-Product-Labels-Magento2.html'
 advisories:
   - id: MVD-2026-0140
@@ -7,3 +9,10 @@ advisories:
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
+  - id: MVD-2026-0347
+    title: 'Database overload through unauthenticated label requests and missing permission check on mass delete'
+    published: '2026-10-29'
+    severity: medium
+    access: guest
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-october-2026-weltpixel-1-17-6'
+    affected: '<1.17.6'

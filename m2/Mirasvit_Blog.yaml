@@ -1,5 +1,9 @@
 module: Mirasvit_Blog
+composer:
+  - mirasvit/module-blog
 update_url: 'https://github.com/mirasvit/module-blog'
+abandoned: true
+notes: 'Mirasvit no longer supports the free mirasvit/module-blog package. The separate commercial Blog MX package (mirasvit/module-blog-mx) is unaffected.'
 advisories:
   - id: MVD-2019-0033
     title: 'Cross-site scripting in the blog search form'
@@ -7,3 +11,15 @@ advisories:
     severity: medium
     reference: 'https://github.com/mirasvit/module-blog/blob/master/CHANGELOG.md'
     affected: '<1.0.21'
+  - id: MVD-2026-0238
+    title: 'Authorization bypass in Mirasvit Blog'
+    published: '2026-11-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/sansecio/magevulndb/pull/161'
+    affected: '*'
+  - id: MVD-2026-0239
+    title: 'Sensitive information disclosure in Mirasvit Blog'
+    published: '2026-11-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/sansecio/magevulndb/pull/161'
+    affected: '*'

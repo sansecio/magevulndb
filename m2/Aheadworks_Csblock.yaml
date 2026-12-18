@@ -1,0 +1,10 @@
+module: Aheadworks_Csblock
+composer:
+  - aheadworks/module-csblock
+update_url: 'https://aheadworks.com/custom-static-blocks-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0360
+    title: 'Security issues in the conditions builder and AJAX block rendering'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.2.2'

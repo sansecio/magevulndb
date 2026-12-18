@@ -1,0 +1,15 @@
+module: Aheadworks_OneStepCheckout
+composer:
+  - aheadworks/module-onestepcheckout
+update_url: 'https://aheadworks.com/one-step-checkout-for-magento-2'
+advisories:
+  - id: MVD-2026-0414
+    title: 'Security issues in checkout data and admin tools'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/one-step-checkout-for-magento-2#changelog'
+    affected: '<2.9.7'
+  - id: MVD-2026-0382
+    title: 'Unrestricted cart item updates and missing quote ownership checks in checkout logging'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/one-step-checkout-for-magento-2#changelog'
+    affected: '<2.9.8'

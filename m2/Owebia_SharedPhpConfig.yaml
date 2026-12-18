@@ -1,0 +1,17 @@
+module: Owebia_SharedPhpConfig
+composer:
+  - owebia/magento2-module-shared-php-config
+update_url: 'https://github.com/owebia/magento2-module-shared-php-config'
+advisories:
+  - id: MVD-2026-0277
+    title: 'Code execution through shipping method configuration'
+    published: '2026-12-02'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H'
+    reference: 'https://github.com/owebia/magento2-module-shared-php-config/security/advisories/GHSA-p758-j7pp-9335'
+    affected: '<6.1.6'
+  - id: MVD-2026-0278
+    title: 'Unauthorized access to the debug log'
+    published: '2026-12-02'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N'
+    reference: 'https://github.com/owebia/magento2-module-shared-php-config/security/advisories/GHSA-55v4-gjmf-q38j'
+    affected: '<6.1.6'

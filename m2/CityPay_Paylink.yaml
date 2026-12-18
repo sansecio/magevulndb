@@ -1,0 +1,11 @@
+module: CityPay_Paylink
+composer:
+  - citypay/magento-paylink
+update_url: 'https://github.com/citypay/citypay-paylink-magento/releases/tag/1.1.11'
+advisories:
+  - id: MVD-2026-0311
+    title: 'Unauthorized changes to order status and access to payment links'
+    published: '2026-12-10'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N'
+    reference: 'https://github.com/citypay/citypay-paylink-magento/releases/tag/1.1.11'
+    affected: '>=1.0.1,<1.1.11'

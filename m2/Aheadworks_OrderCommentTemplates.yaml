@@ -1,0 +1,11 @@
+module: Aheadworks_OrderCommentTemplates
+composer:
+  - aheadworks/module-order-comment-templates
+update_url: 'https://aheadworks.com/order-comments-for-magento-2'
+advisories:
+  - id: MVD-2026-0384
+    title: 'XSS through order comment templates'
+    published: '2026-12-01'
+    severity: medium
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.0.3'

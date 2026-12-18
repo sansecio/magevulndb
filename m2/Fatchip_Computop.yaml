@@ -1,0 +1,11 @@
+module: Fatchip_Computop
+composer:
+  - fatchip-gmbh/plugin-magento2-computop
+update_url: 'https://github.com/FATCHIP-GmbH/plugin-magento2-computop'
+advisories:
+  - id: MVD-2026-0409
+    title: 'Cross-site scripting on the payment return page'
+    published: '2026-12-15'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N'
+    reference: 'https://github.com/FATCHIP-GmbH/plugin-magento2-computop/releases/tag/1.3.4'
+    affected: '<1.3.4'

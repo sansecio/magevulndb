@@ -1,0 +1,11 @@
+module: Magefan_BlogCommentsReCaptcha
+composer:
+  - magefan/module-blog-comments-recaptcha
+update_url: 'https://github.com/magefan/module-blog-comments-recaptcha/releases/tag/2.1.10'
+advisories:
+  - id: MVD-2026-0281
+    title: 'Missing reCAPTCHA checks for GraphQL blog comments'
+    published: '2026-11-30'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/magefan/module-blog-comments-recaptcha/commit/17aab1591e0776f564bcaa7100063eeb1e4b41b8'
+    affected: '<2.1.10'

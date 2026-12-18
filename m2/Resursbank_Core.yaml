@@ -1,0 +1,11 @@
+module: Resursbank_Core
+composer:
+  - resursbank/magento-core
+update_url: 'https://packagist.org/packages/resursbank/magento-core'
+advisories:
+  - id: MVD-2026-0334
+    title: 'Missing order ownership checks during checkout'
+    published: '2026-12-09'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L'
+    reference: 'https://bitbucket.org/resursbankplugins/magento-core/src/2.3.10/CHANGELOG.md'
+    affected: '>=1.5.0,<2.3.10'

@@ -1,0 +1,12 @@
+module: Elgentos_ServerSideAnalytics
+composer:
+  - elgentos/serversideanalytics2
+update_url: 'https://github.com/elgentos/magento2-serversideanalytics/releases/tag/2.0.8'
+advisories:
+  - id: MVD-2026-0267
+    title: 'Customers can change analytics identifiers on other carts'
+    published: '2026-11-27'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N'
+    access: customer
+    reference: 'https://github.com/elgentos/magento2-serversideanalytics/security/advisories/GHSA-ph9j-6fvm-fr48'
+    affected: '<2.0.8'

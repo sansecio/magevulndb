@@ -1,0 +1,15 @@
+module: Aheadworks_ProductGrid
+composer:
+  - aheadworks/module-product-grid
+update_url: 'https://aheadworks.com/extended-product-grid-with-bulk-editor-for-magento-2'
+advisories:
+  - id: MVD-2026-0393
+    title: 'Unescaped grid output, export formula injection and incorrect admin permissions'
+    published: '2026-09-04'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'
+    affected: '<1.0.2'
+  - id: MVD-2026-0394
+    title: 'Security issues in the admin grid, exports and grid jobs'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.0.3'

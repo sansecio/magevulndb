@@ -1,0 +1,15 @@
+module: Edrone_Magento2module
+composer:
+  - edrone/magento2module
+update_url: 'https://bitbucket.org/edroneteam/magento2module'
+abandoned: true
+advisories:
+  - id: MVD-2026-0240
+    title: 'Disclosure of non-public catalog data'
+    published: '2026-11-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    uri:
+      - '/edrone/edroneproduct/'
+    reference: 'https://github.com/sansecio/magevulndb/pull/163'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '*'
