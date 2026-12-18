@@ -1,0 +1,11 @@
+module: Amasty_CompanyAccountSubscriptionFunctionality
+composer:
+  - amasty/module-company-account-subscription-functionality
+update_url: 'https://amasty.com/b2b-company-account-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0422
+    title: 'Unauthorized access to company accounts and customer data in B2B Company Account'
+    published: '2026-12-18'
+    severity: high
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<1.4.0'

@@ -9,3 +9,9 @@ advisories:
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.10.3'
+  - id: MVD-2026-0419
+    title: 'Unauthorized company membership via SOAP and REST, customer data exposure and missing admin permission checks'
+    published: '2026-12-18'
+    severity: high
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.13.0'

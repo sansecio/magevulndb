@@ -9,3 +9,10 @@ advisories:
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.2.2'
+  - id: MVD-2026-0429
+    title: 'Server file disclosure and SSRF in Amasty Import and Export'
+    published: '2026-12-18'
+    severity: high
+    access: admin
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.2.3'

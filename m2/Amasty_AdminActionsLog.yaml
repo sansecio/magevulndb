@@ -9,3 +9,10 @@ advisories:
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.8.1'
+  - id: MVD-2026-0432
+    title: 'SQL injection through product SKUs exposes the admin action log to admins without log access'
+    published: '2026-12-18'
+    severity: high
+    access: admin
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.8.2'

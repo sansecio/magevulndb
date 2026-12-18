@@ -9,3 +9,10 @@ advisories:
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.1.2'
+  - id: MVD-2026-0428
+    title: 'Arbitrary server file disclosure and SSRF through import sources'
+    published: '2026-12-18'
+    severity: high
+    access: admin
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.2.0'

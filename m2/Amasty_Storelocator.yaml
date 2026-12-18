@@ -8,3 +8,9 @@ advisories:
     published: '2019-06-17'
     credit: 'Francis M. Gallagher'
     affected: '<1.4.7'
+  - id: MVD-2026-0433
+    title: 'CSRF in store reviews, stored XSS in location details and missing admin permission checks'
+    published: '2026-12-18'
+    severity: high
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<3.7.0'

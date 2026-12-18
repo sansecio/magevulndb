@@ -9,3 +9,9 @@ advisories:
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<1.0.4'
+  - id: MVD-2026-0418
+    title: 'Missing rate limits on Stripe PaymentIntents allow card testing at Hyvä Checkout'
+    published: '2026-12-18'
+    severity: high
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<1.0.5'

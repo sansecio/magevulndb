@@ -9,3 +9,9 @@ advisories:
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<3.3.2'
+  - id: MVD-2026-0417
+    title: 'Missing rate limits on Stripe PaymentIntents allow card testing at checkout'
+    published: '2026-12-18'
+    severity: high
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<3.4.3'

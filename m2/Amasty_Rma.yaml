@@ -9,3 +9,10 @@ advisories:
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.11.0'
+  - id: MVD-2026-0415
+    title: 'Path traversal in RMA chat, order disclosure and customer account takeover through guest returns'
+    published: '2026-12-18'
+    severity: high
+    access: guest
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.12.1'
