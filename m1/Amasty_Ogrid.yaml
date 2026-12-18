@@ -4,4 +4,5 @@ advisories:
   - id: MVD-2018-0049
     title: 'Amasty_Ogrid vulnerability, fixed in 1.10.4'
     published: '2018-12-10'
+    reference: 'https://amasty.com/extended-order-grid.html'
     affected: '<1.10.4'

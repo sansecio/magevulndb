@@ -4,4 +4,5 @@ advisories:
   - id: MVD-2019-0003
     title: 'Amasty_Table vulnerability, fixed in 2.5.4'
     published: '2019-02-08'
+    reference: 'https://amasty.com/shipping-table-rates.html'
     affected: '<2.5.4'

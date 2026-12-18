@@ -2,9 +2,11 @@ module: BusinessKing_OutofStockSubscription
 update_url: 'http://www.businessapplicationking.com/product-out-of-stock-subscription.html'
 advisories:
   - id: MVD-2018-0061
-    title: 'BusinessKing_OutofStockSubscription vulnerability, unpatched'
+    title: 'SQL injection in stock subscriptions'
     published: '2018-12-19'
+    severity: high
     uri:
       - /outofstocksubscription/
+    reference: 'https://github.com/sansecio/magevulndb/commit/973e1d27e097b86e44c47eb54314fdae5fb4ca7a'
     credit: roland@magehost.pro
     affected: '*'

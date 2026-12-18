@@ -1,9 +1,11 @@
 module: CommerceLab_News
 advisories:
   - id: MVD-2019-0005
-    title: 'CommerceLab_News vulnerability, unpatched'
+    title: 'SQL injection allowing creation of admin accounts'
     published: '2019-03-01'
+    severity: high
+    known_exploited: true
     uri:
       - /clnews/
-    reference: 'https://www.magecloud.net/marketplace/extension/news-by-commercelab/'
+    reference: 'https://github.com/sansecio/magevulndb/pull/21'
     affected: '*'

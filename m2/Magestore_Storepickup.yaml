@@ -2,6 +2,10 @@ module: Magestore_Storepickup
 update_url: 'https://blog.magestore.com/store-locator-extension-patch/'
 advisories:
   - id: MVD-2019-0032
-    title: 'Magestore_Storepickup vulnerability, fixed in 1.2.1'
+    title: 'Security issue shared with Magestore Store Locator'
     published: '2019-06-17'
+    # Magestore lists the same issue for both extensions. Only Locator has a separate impact report.
+    # https://dx3webs.com/magestore-locator-extension-critical-vulnerability/
+    severity: high
+    reference: 'https://blog.magestore.com/store-locator-extension-patch/'
     affected: '<1.2.1'

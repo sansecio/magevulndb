@@ -2,9 +2,12 @@ module: Adyen_Payment
 update_url: 'https://github.com/Adyen/adyen-magento2/releases/tag/8.1.1'
 advisories:
   - id: MVD-2022-0002
-    title: 'Adyen_Payment vulnerability, fixed in 8.1.1'
+    title: 'Customer data disclosure and denial of service'
     published: '2022-02-02'
+    # The reporter also lists a separate fix on the 7.x branch.
+    # https://gist.github.com/JeroenBoersma/2052fd24509c7dfefe296f6957ac34fd
+    severity: high
     uri:
       - /adyen/process/result
-    reference: 'https://gist.github.com/JeroenBoersma/2052fd24509c7dfefe296f6957ac34fd'
+    reference: 'https://github.com/sansecio/magevulndb/pull/90'
     affected: '<8.1.1'

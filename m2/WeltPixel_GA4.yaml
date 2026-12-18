@@ -2,7 +2,9 @@ module: WeltPixel_GA4
 update_url: 'https://docs.weltpixel.com/GA4/User-Guide-WeltPixel-Google-Analytics-4.html'
 advisories:
   - id: MVD-2026-0118
-    title: 'WeltPixel_GA4 vulnerability, fixed in 1.17.5'
+    title: 'Unauthorized purchase tracking and order enumeration'
     published: '2026-09-17'
+    severity: medium
+    access: guest
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'

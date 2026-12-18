@@ -1,7 +1,8 @@
 module: Lof_Formbuilder
 advisories:
   - id: MVD-2020-0006
-    title: 'Lof_Formbuilder vulnerability, fixed in 1.1.2'
+    title: 'Stored cross-site scripting affecting administrators'
     published: '2020-05-28'
+    severity: medium
     reference: 'https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/'
     affected: '<1.1.2'

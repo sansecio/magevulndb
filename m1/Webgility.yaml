@@ -2,9 +2,12 @@ module: Webgility
 update_url: 'https://marketplace.magento.com/webgility-webgility-ecc.html'
 advisories:
   - id: MVD-2018-0039
-    title: 'Webgility vulnerability, fixed in 346'
+    title: 'Upgrade handler code execution and a subsequent security update'
     published: '2018-12-05'
+    # Version 345 fixed the file upload. Webgility recommended 346 for a second issue.
+    severity: critical
+    access: guest
     uri:
       - /webgility/upgrade.php
-    reference: 'https://gwillem.gitlab.io/2018/10/30/webgility-backdoor/'
+    reference: 'https://sansec.io/research/webgility-backdoor'
     affected: '<346'

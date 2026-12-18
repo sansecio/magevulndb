@@ -4,4 +4,5 @@ advisories:
   - id: MVD-2024-0002
     title: 'MageWorx_Locations vulnerability, fixed in 1.9.7'
     published: '2024-07-31'
+    reference: 'https://github.com/sansecio/magevulndb/pull/109#issuecomment-2260692684'
     affected: '<1.9.7'

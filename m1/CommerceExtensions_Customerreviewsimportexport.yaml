@@ -2,8 +2,10 @@ module: CommerceExtensions_Customerreviewsimportexport
 update_url: 'https://www.commerceextensions.com/import-export-bulk-customer-reviews-csv-xml.html'
 advisories:
   - id: MVD-2019-0012
-    title: 'CommerceExtensions_Customerreviewsimportexport vulnerability, fixed in 0.3.0'
+    title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
+    severity: high
+    access: guest
     uri:
       - /customerreviewsimportexport/
     reference: 'https://www.alterweb.nl/techtalk/commerce-extensions-import-export-security-issue'

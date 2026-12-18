@@ -4,4 +4,5 @@ advisories:
   - id: MVD-2018-0055
     title: 'Amasty_Loyalty vulnerability, fixed in 1.14.2'
     published: '2018-12-11'
+    reference: 'https://amasty.com/magento-loyalty-program.html'
     affected: '<1.14.2'

@@ -2,8 +2,10 @@ module: VladimirPopov_WebForms
 update_url: 'https://mageme.com/magento-form-builder.html'
 advisories:
   - id: MVD-2018-0037
-    title: 'VladimirPopov_WebForms vulnerability, fixed in 2.8.0'
+    title: 'Cross-site scripting in WebForms Pro'
     published: '2018-12-05'
+    severity: medium
     uri:
       - /webforms/
+    reference: 'https://web.archive.org/web/20190606151038/https://mageme.com/magento-form-builder.html'
     affected: '<2.8.0'

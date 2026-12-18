@@ -6,4 +6,5 @@ advisories:
   - id: MVD-2021-0016
     title: 'Amasty_Feed vulnerability, fixed in 2.6.7'
     published: '2021-09-27'
+    reference: 'https://amasty.com/product-feed-for-magento-2.html'
     affected: '<2.6.7'

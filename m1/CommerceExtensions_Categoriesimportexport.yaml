@@ -2,8 +2,10 @@ module: CommerceExtensions_Categoriesimportexport
 update_url: 'https://www.commerceextensions.com/magento-bulk-categories-import-export-csv-xml.html'
 advisories:
   - id: MVD-2019-0009
-    title: 'CommerceExtensions_Categoriesimportexport vulnerability, fixed in 0.2.0'
+    title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-03-27'
+    severity: high
+    access: guest
     uri:
       - /categoriesimportexport/
     reference: 'https://www.alterweb.nl/techtalk/commerce-extensions-import-export-security-issue'

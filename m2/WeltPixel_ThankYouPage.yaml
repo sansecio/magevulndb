@@ -2,7 +2,8 @@ module: WeltPixel_ThankYouPage
 update_url: 'https://docs.weltpixel.com/ThankYouPage/User-Guide-WeltPixel-Custom-Thank-You-Page-Magento2.html'
 advisories:
   - id: MVD-2026-0151
-    title: 'WeltPixel_ThankYouPage vulnerability, fixed in 1.17.5'
+    title: 'Unescaped checkout messages and shipping address fields on the success page'
     published: '2026-09-17'
+    severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'

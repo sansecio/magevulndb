@@ -4,4 +4,5 @@ advisories:
   - id: MVD-2018-0058
     title: 'Amasty_Sorting vulnerability, fixed in 1.4.9'
     published: '2018-12-11'
+    reference: 'https://amasty.com/improved-sorting.html'
     affected: '<1.4.9'

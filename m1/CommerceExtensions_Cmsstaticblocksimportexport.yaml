@@ -2,8 +2,10 @@ module: CommerceExtensions_Cmsstaticblocksimportexport
 update_url: 'https://www.commerceextensions.com/bulk-import-export-bulk-cms-static-blocks-csv-xml.html'
 advisories:
   - id: MVD-2019-0011
-    title: 'CommerceExtensions_Cmsstaticblocksimportexport vulnerability, fixed in 0.3.0'
+    title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
+    severity: high
+    access: guest
     uri:
       - /cmsstaticblocksimportexport/
     reference: 'https://www.alterweb.nl/techtalk/commerce-extensions-import-export-security-issue'

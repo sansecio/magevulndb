@@ -2,7 +2,9 @@ module: WeltPixel_LayeredNavigation
 update_url: 'https://docs.weltpixel.com/LayeredNavigation/User-Guide-WeltPixel-Layered-Navigation-Magento2.html'
 advisories:
   - id: MVD-2026-0132
-    title: 'WeltPixel_LayeredNavigation vulnerability, fixed in 1.17.5'
+    title: 'Unauthenticated SQL injection through the rating filter'
     published: '2026-09-17'
+    severity: critical
+    access: guest
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'

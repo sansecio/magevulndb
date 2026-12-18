@@ -1,7 +1,8 @@
 module: VladimirPopov_WebForms
 advisories:
   - id: MVD-2020-0007
-    title: 'VladimirPopov_WebForms vulnerability, fixed in 2.9.18'
+    title: 'Stored cross-site scripting in form fields and usernames'
     published: '2020-05-28'
+    severity: medium
     reference: 'https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/'
     affected: '<2.9.18'

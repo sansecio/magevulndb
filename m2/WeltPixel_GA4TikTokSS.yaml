@@ -2,7 +2,9 @@ module: WeltPixel_GA4TikTokSS
 update_url: 'https://docs.weltpixel.com/TikTokPixelAddon/User-Guide-WeltPixel-TikTok-Pixel-Addon.html'
 advisories:
   - id: MVD-2026-0126
-    title: 'WeltPixel_GA4TikTokSS vulnerability, fixed in 1.17.5'
+    title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
     published: '2026-09-17'
+    severity: medium
+    access: guest
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'

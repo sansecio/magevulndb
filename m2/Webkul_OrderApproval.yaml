@@ -2,9 +2,11 @@ module: Webkul_OrderApproval
 update_url: 'https://store.webkul.com/magento2-order-approval.html'
 advisories:
   - id: MVD-2025-0011
-    title: 'Webkul_OrderApproval vulnerability, fixed in 2.0.5-p2'
+    title: 'Unauthenticated disclosure of order data via GraphQL'
     published: '2025-11-20'
+    severity: high
+    access: guest
     uri:
       - /graphql
-    reference: 'https://www.linkedin.com/feed/update/urn:li:activity:7395473540659191809/'
+    reference: 'https://github.com/sansecio/magevulndb/pull/120'
     affected: '<2.0.5-p2'

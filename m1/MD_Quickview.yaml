@@ -1,7 +1,8 @@
 module: MD_Quickview
 advisories:
   - id: MVD-2018-0026
-    title: 'MD_Quickview vulnerability, unpatched'
+    title: 'SQL injection in Quickview'
     published: '2018-12-05'
-    reference: 'https://magento.com/security/vulnerabilities/sql-injection-vulnerability'
+    severity: high
+    reference: 'https://web.archive.org/web/20190302095116/https://magento.com/security/vulnerabilities/sql-injection-vulnerability'
     affected: '*'
