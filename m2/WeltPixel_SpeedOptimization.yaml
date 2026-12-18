@@ -1,4 +1,6 @@
 module: WeltPixel_SpeedOptimization
+composer:
+  - weltpixel/magento2-weltpixel-speed-optimization
 update_url: 'https://docs.weltpixel.com/SpeedOptimization/User-Guide-WeltPixel-Speed-Optimization-Magento2.html'
 advisories:
   - id: MVD-2026-0150
@@ -8,3 +10,10 @@ advisories:
     access: guest
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
+  - id: MVD-2026-0349
+    title: 'Path traversal in the admin JS bundling tool copies files into a public folder'
+    published: '2026-10-29'
+    severity: medium
+    access: admin
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-october-2026-weltpixel-1-17-6'
+    affected: '<1.17.6'
