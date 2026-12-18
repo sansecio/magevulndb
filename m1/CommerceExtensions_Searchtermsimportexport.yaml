@@ -1,0 +1,12 @@
+module: CommerceExtensions_Searchtermsimportexport
+update_url: 'https://www.commerceextensions.com/import-export-bulk-search-terms-csv-xml.html'
+advisories:
+  - id: MVD-2019-0015
+    title: 'Unauthenticated arbitrary file disclosure through import and export'
+    published: '2019-04-23'
+    severity: high
+    access: guest
+    uri:
+      - /searchtermsimportexport/
+    reference: 'https://www.alterweb.nl/techtalk/commerce-extensions-import-export-security-issue'
+    affected: '<0.3.0'

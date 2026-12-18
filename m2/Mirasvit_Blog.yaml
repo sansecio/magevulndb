@@ -1,0 +1,9 @@
+module: Mirasvit_Blog
+update_url: 'https://github.com/mirasvit/module-blog'
+advisories:
+  - id: MVD-2019-0033
+    title: 'Cross-site scripting in the blog search form'
+    published: '2019-06-20'
+    severity: medium
+    reference: 'https://github.com/mirasvit/module-blog/blob/master/CHANGELOG.md'
+    affected: '<1.0.21'

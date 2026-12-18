@@ -1,0 +1,10 @@
+module: CommerceLab_GreatNews
+advisories:
+  - id: MVD-2019-0006
+    title: 'SQL injection in GreatNews'
+    published: '2019-03-01'
+    severity: high
+    uri:
+      - /clnews/
+    reference: 'https://github.com/sansecio/magevulndb/pull/21#issuecomment-468620145'
+    affected: '*'

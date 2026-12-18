@@ -1,0 +1,11 @@
+module: FME_Productattachments
+update_url: 'https://www.fmeextensions.com/magento-product-attachments-file-uploads-extension.html'
+advisories:
+  - id: MVD-2018-0018
+    title: 'Critical security issue in Product Attachments'
+    published: '2018-12-05'
+    severity: critical
+    uri:
+      - productattachments/index/download
+    reference: 'https://web.archive.org/web/20190721190235/https://steveperrycreative.com/fme-product-attachment-2-5-2-magento-1-extension-vulnerability/'
+    affected: '<2.5.3'

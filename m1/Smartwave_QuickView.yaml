@@ -1,0 +1,9 @@
+module: Smartwave_QuickView
+update_url: 'https://themeforest.net/item/porto-ultimate-responsive-magento-theme/9725864'
+advisories:
+  - id: MVD-2018-0032
+    title: 'SQL injection in QuickView'
+    published: '2018-12-05'
+    severity: high
+    reference: 'https://web.archive.org/web/20190302095116/https://magento.com/security/vulnerabilities/sql-injection-vulnerability'
+    affected: '*'

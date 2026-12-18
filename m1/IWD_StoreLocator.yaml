@@ -1,0 +1,11 @@
+module: IWD_StoreLocator
+update_url: 'https://www.iwdagency.com/dealer-store-locator-m1.html'
+advisories:
+  - id: MVD-2019-0002
+    title: 'SQL injection in Store Locator'
+    published: '2019-01-29'
+    severity: high
+    uri:
+      - /storelocator/json/search/
+    reference: 'https://help.iwdagency.com/dealer-store-locator/m1-store-locator-changelog'
+    affected: '<1.8.11'

@@ -1,0 +1,8 @@
+module: Customweb_InternetkasseCw
+advisories:
+  - id: MVD-2021-0002
+    title: 'Potential information disclosure in the payment extension'
+    published: '2021-01-14'
+    severity: low
+    reference: 'https://github.com/sansecio/magevulndb/pull/82'
+    affected: '<4.0.339'

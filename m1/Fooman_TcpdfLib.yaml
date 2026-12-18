@@ -1,0 +1,11 @@
+module: Fooman_TcpdfLib
+update_url: 'https://mailchi.mp/fooman/important-security-update-for-pdf-customiser'
+advisories:
+  - id: MVD-2018-0019
+    title: 'Unsafe deserialization in bundled TCPDF'
+    published: '2018-12-05'
+    # Fooman describes escalation of a compromised admin login, not direct guest access.
+    cve: CVE-2018-17057
+    severity: high
+    reference: 'https://mailchi.mp/fooman/important-security-update-for-pdf-customiser'
+    affected: '<6.2'

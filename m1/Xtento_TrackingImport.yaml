@@ -1,0 +1,9 @@
+module: Xtento_TrackingImport
+update_url: 'https://www.xtento.com/magento-extensions/magento-tracking-number-import-module.html'
+advisories:
+  - id: MVD-2021-0007
+    title: 'Reflected XSS in the manual import admin page'
+    published: '2021-01-14'
+    severity: low
+    reference: 'https://www.xtento.com/xtcustom/changelog/show/module/Xtento_TrackingImport/version/m1'
+    affected: '<2.5.4'

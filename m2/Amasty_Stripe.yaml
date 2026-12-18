@@ -1,0 +1,11 @@
+module: Amasty_Stripe
+composer:
+  - amasty/module-stripe
+update_url: 'https://amasty.com/app-for-payments-with-stripe-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0078
+    title: 'Amasty_Stripe vulnerability, fixed in 3.3.2'
+    published: '2026-08-07'
+    severity: critical
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<3.3.2'

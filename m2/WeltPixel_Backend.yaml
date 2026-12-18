@@ -1,0 +1,9 @@
+module: WeltPixel_Backend
+update_url: 'https://docs.weltpixel.com/PearlTheme/User-Guide-WeltPixel-Pearl-Theme-Magento2.html#change-log'
+advisories:
+  - id: MVD-2026-0108
+    title: 'SQL injection in licence lookup and missing TLS verification'
+    published: '2026-09-17'
+    severity: high
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
+    affected: '<1.17.5'

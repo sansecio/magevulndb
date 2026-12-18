@@ -1,0 +1,11 @@
+module: Amasty_Payrestriction
+composer:
+  - amasty/payrestriction
+update_url: 'https://amasty.com/payment-restrictions-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0038
+    title: 'Amasty_Payrestriction vulnerability, fixed in 2.5.4'
+    published: '2026-07-03'
+    severity: low
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.5.4'

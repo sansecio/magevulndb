@@ -1,0 +1,11 @@
+module: Amasty_AffiliateHyva
+composer:
+  - amasty/module-affiliate-hyva
+update_url: 'https://amasty.com/affiliate-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0097
+    title: 'Amasty_AffiliateHyva vulnerability, fixed in 1.2.0'
+    published: '2026-08-25'
+    severity: critical
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<1.2.0'

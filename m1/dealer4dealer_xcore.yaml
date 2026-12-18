@@ -1,0 +1,13 @@
+module: dealer4dealer_xcore
+update_url: 'https://github.com/dealer4dealer/magento1-soapapi/pull/35'
+advisories:
+  - id: MVD-2021-0013
+    title: 'PHP object injection through admin settings'
+    published: '2021-01-14'
+    # The reporter dates the issue to 1.1.0.
+    severity: high
+    access: admin
+    uri:
+      - /api/sales/order/info
+    reference: 'https://github.com/sansecio/magevulndb/pull/65'
+    affected: '<2.2.1'

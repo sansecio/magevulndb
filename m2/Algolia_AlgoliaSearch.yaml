@@ -1,0 +1,11 @@
+module: Algolia_AlgoliaSearch
+composer:
+  - algolia/algoliasearch-magento-2
+update_url: 'https://github.com/algolia/algoliasearch-magento-2'
+advisories:
+  - id: MVD-2026-0001
+    title: 'Algolia_AlgoliaSearch vulnerability, fixed in 3.17.2'
+    published: '2026-01-20'
+    cvss: 'CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N'
+    reference: 'https://github.com/advisories/GHSA-595p-g7xc-c333'
+    affected: '<3.17.2'

@@ -1,0 +1,9 @@
+module: CustomGento_ChildProductData
+update_url: 'https://commercemarketplace.adobe.com/customgento-module-child-product-data.html'
+advisories:
+  - id: MVD-2026-0212
+    title: 'Cross-site scripting in child product data'
+    published: '2026-10-12'
+    severity: medium
+    reference: 'https://commercemarketplace.adobe.com/customgento-module-child-product-data.html#product.info.details.release_notes'
+    affected: '<1.4.2'

@@ -1,0 +1,10 @@
+module: CommerceExtensions_GuestToReg
+advisories:
+  - id: MVD-2024-0001
+    title: 'Unsafe PHP deserialization in guest registration'
+    published: '2024-01-12'
+    severity: high
+    uri:
+      - /GuestToReg/index/post
+    reference: 'https://github.com/sansecio/magevulndb/pull/108'
+    affected: '*'

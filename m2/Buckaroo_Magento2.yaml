@@ -1,0 +1,9 @@
+module: Buckaroo_Magento2
+update_url: 'https://github.com/buckaroo-it/Magento2/releases/tag/v2.7.2'
+advisories:
+  - id: MVD-2026-0211
+    title: 'Unescaped output and authorization issues in payment handling'
+    published: '2026-10-06'
+    severity: medium
+    reference: 'https://github.com/buckaroo-it/Magento2/releases/tag/v2.7.2'
+    affected: '<2.7.2'

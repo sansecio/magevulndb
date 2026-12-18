@@ -1,0 +1,9 @@
+module: MultiSafepay_Connect
+update_url: 'https://github.com/MultiSafepay/Magento2Msp/releases/tag/1.7.0'
+advisories:
+  - id: MVD-2022-0009
+    title: 'Unvalidated transaction IDs in lock file paths'
+    published: '2022-12-22'
+    severity: low
+    reference: 'https://github.com/MultiSafepay/Magento2Msp/issues/91#issuecomment-472067535'
+    affected: '<1.7.0'

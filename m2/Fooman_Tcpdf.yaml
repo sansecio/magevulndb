@@ -1,0 +1,11 @@
+module: Fooman_Tcpdf
+update_url: 'https://mailchi.mp/fooman/important-security-update-for-pdf-customiser-3218933'
+advisories:
+  - id: MVD-2019-0029
+    title: 'Unsafe deserialization in bundled TCPDF'
+    published: '2019-06-17'
+    # The extension requires a compromised admin login in the scenario Fooman describes.
+    cve: CVE-2018-17057
+    severity: high
+    reference: 'https://mailchi.mp/fooman/important-security-update-for-pdf-customiser-3218933'
+    affected: '<6.2.25.2'

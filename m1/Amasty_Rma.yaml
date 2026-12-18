@@ -1,0 +1,9 @@
+module: Amasty_Rma
+update_url: 'https://amasty.com/magento-rma.html'
+advisories:
+  - id: MVD-2018-0003
+    title: 'Executable file upload in RMA'
+    published: '2018-12-05'
+    severity: high
+    reference: 'https://web.archive.org/web/20191211232535/https://www.getastra.com/blog/cms/magento-security/vulnerability-magento-rma-extension/'
+    affected: '<1.3.11'

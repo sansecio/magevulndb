@@ -1,0 +1,10 @@
+module: Amasty_Feed
+update_url: 'https://amasty.com/product-feed.html'
+advisories:
+  - id: MVD-2018-0048
+    title: 'Arbitrary file disclosure through product feeds'
+    published: '2018-12-10'
+    # https://amasty.com/blog/update-amasty-product-feed-extension/
+    severity: high
+    reference: 'https://gist.github.com/JeroenBoersma/87b7c996f66b96b2a24d8977b1b165ac'
+    affected: '<3.3.4'

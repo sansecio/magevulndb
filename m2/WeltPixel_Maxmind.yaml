@@ -1,0 +1,9 @@
+module: WeltPixel_Maxmind
+update_url: 'https://docs.weltpixel.com/MaxmindFraudPrevention/User-Guide-WeltPixel-Maxmind-Fraud-Prevention-Magento2.html'
+advisories:
+  - id: MVD-2026-0134
+    title: 'Missing TLS verification on fraud checks carrying customer data and licence keys'
+    published: '2026-09-17'
+    severity: medium
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
+    affected: '<1.17.5'

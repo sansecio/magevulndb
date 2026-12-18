@@ -1,0 +1,13 @@
+module: Rootways_Authorizecim
+update_url: 'https://www.rootways.com/magento-2-authorize-net-cim-extension'
+advisories:
+  - id: MVD-2026-0229
+    title: 'Rootways_Authorizecim vulnerability, fixed in 4.1.5'
+    published: '2026-11-17'
+    cve: CVE-2026-130583
+    cvss: 'CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N'
+    known_exploited: true
+    uri:
+      - /rootways_authorizecim/applepay/index
+    reference: 'https://sansec.io/research/rootways-authorize-net-apple-pay-ssrf'
+    affected: '<4.1.5'

@@ -1,0 +1,9 @@
+module: Elgentos_PrismicIO
+update_url: 'https://elgentos.github.io/magento2-prismicio/'
+advisories:
+  - id: MVD-2026-0002
+    title: 'Missing secret validation for the cache webhook'
+    published: '2026-01-23'
+    severity: medium
+    reference: 'https://github.com/elgentos/magento2-prismicio/commit/53660929c8c595bfe7b78ba25f266d5a6e1a767d'
+    affected: '<4.1.3'

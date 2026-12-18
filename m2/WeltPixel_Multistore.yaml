@@ -1,0 +1,9 @@
+module: WeltPixel_Multistore
+update_url: 'https://docs.weltpixel.com/Multistore/User-Guide-Multi-Store-Multi-Brand-for-Magento-2.html'
+advisories:
+  - id: MVD-2026-0135
+    title: 'Stored XSS through store switcher settings'
+    published: '2026-09-17'
+    severity: medium
+    reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
+    affected: '<1.17.5'

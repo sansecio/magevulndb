@@ -1,0 +1,10 @@
+module: Facebook_AdsExtension
+update_url: 'https://github.com/facebookincubator/facebook-for-magento'
+advisories:
+  - id: MVD-2019-0035
+    title: 'Stored XSS and unauthorized access to Facebook settings'
+    published: '2019-07-12'
+    # https://github.com/facebookincubator/facebook-for-magento/releases/tag/v2.6.3
+    severity: medium
+    reference: 'https://github.com/sansecio/magevulndb/pull/44'
+    affected: '<2.6.3'

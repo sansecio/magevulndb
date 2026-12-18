@@ -1,0 +1,10 @@
+module: Sns_Quickview
+update_url: 'https://themeforest.net/user/snstheme/portfolio?term=Magento'
+advisories:
+  - id: MVD-2018-0033
+    title: 'SQL injection in Quickview'
+    published: '2018-12-05'
+    # https://magento.com/security/vulnerabilities/sql-injection-vulnerability
+    severity: high
+    reference: 'https://magentary.com/glossary/smartwave-quickview-sql-injection-vulnerability/'
+    affected: '*'

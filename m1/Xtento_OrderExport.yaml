@@ -1,0 +1,9 @@
+module: Xtento_OrderExport
+update_url: 'https://www.xtento.com/magento-extensions/magento-order-export-module.html'
+advisories:
+  - id: MVD-2021-0003
+    title: 'Reflected XSS in the manual export admin page'
+    published: '2021-01-14'
+    severity: low
+    reference: 'https://www.xtento.com/xtcustom/changelog/show/module/Xtento_OrderExport/version/m1'
+    affected: '<1.9.51'

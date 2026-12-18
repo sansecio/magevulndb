@@ -1,0 +1,10 @@
+module: Amasty_Blog
+update_url: 'https://amasty.com/magento-blog-pro.html'
+advisories:
+  - id: MVD-2018-0052
+    title: 'PHP code injection in bundled Magpleasure_Common'
+    published: '2018-12-11'
+    severity: critical
+    access: guest
+    reference: 'https://www.alterweb.nl/techtalk/magpleasure_common-security-issue'
+    affected: '<2.3.4'

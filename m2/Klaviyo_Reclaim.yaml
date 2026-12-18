@@ -1,0 +1,12 @@
+module: Klaviyo_Reclaim
+update_url: 'https://github.com/klaviyo/magento2-klaviyo/releases'
+advisories:
+  - id: MVD-2021-0015
+    title: 'Customer order data disclosure through guest cart recovery'
+    published: '2021-05-26'
+    # https://gist.github.com/JeroenBoersma/f5864a45e3df63b198a57abdff366df2
+    severity: medium
+    uri:
+      - reclaim/checkout/cart
+    reference: 'https://github.com/advisories/GHSA-hvgw-gg3p-295j'
+    affected: '<3.0.0'

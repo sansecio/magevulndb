@@ -1,0 +1,10 @@
+module: Magpleasure_Filesystem
+advisories:
+  - id: MVD-2018-0025
+    title: 'Full filesystem access through a compromised admin account'
+    published: '2018-12-05'
+    # Attackers installed the extension after compromising Magento Connect.
+    severity: high
+    access: admin
+    reference: 'https://www.foregenix.com/blog/magento-malware-brute-force-attack'
+    affected: '*'

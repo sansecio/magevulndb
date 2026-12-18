@@ -1,0 +1,9 @@
+module: Zendesk_Zendesk
+update_url: 'https://github.com/agnostack/magento_extension'
+advisories:
+  - id: MVD-2021-0001
+    title: 'SSO token exposure and autocomplete XSS'
+    published: '2021-01-14'
+    severity: high
+    reference: 'https://github.com/agnostack/magento_extension/releases/tag/v2.4.0'
+    affected: '<2.4.0'

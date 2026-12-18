@@ -1,0 +1,9 @@
+module: Yireo_CheckoutTester2
+update_url: 'https://github.com/yireo/Yireo_CheckoutTester2'
+advisories:
+  - id: MVD-2026-0234
+    title: 'Yireo_CheckoutTester2 vulnerability, fixed in 1.0.5'
+    published: '2026-11-24'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N'
+    reference: 'https://github.com/yireo/Yireo_CheckoutTester2/security/advisories/GHSA-j3v6-wf33-x9rx'
+    affected: '<1.0.5'

@@ -1,0 +1,12 @@
+module: CommerceThemes_GuestToReg
+abandoned: true
+advisories:
+  - id: MVD-2018-0011
+    title: 'SQL injection in guest registration'
+    published: '2018-12-05'
+    severity: high
+    known_exploited: true
+    uri:
+      - /GuestToReg/index/post/
+    reference: 'https://twitter.com/gwillem/status/1065986386795380736'
+    affected: '*'

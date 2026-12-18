@@ -1,0 +1,11 @@
+module: TIG_Buckaroo3Extended
+update_url: 'https://github.com/sansecio/magevulndb/pull/59'
+advisories:
+  - id: MVD-2022-0008
+    title: 'Checkout session overwrite exposing other customers’ quotes'
+    published: '2022-12-22'
+    severity: high
+    uri:
+      - /buckaroo3extended/checkout/saveData
+    reference: 'https://github.com/sansecio/magevulndb/pull/59#issuecomment-527165614'
+    affected: '<4.18.0'

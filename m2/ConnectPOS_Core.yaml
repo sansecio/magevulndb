@@ -1,0 +1,12 @@
+module: ConnectPOS_Core
+advisories:
+  - id: MVD-2023-0001
+    title: 'Unauthenticated access to logs, reports and configuration data'
+    published: '2023-09-06'
+    # The reporter dates the exposed debug APIs to 23.01.07.
+    severity: high
+    access: guest
+    uri:
+      - /rest/V2/connectpos
+    reference: 'https://github.com/sansecio/magevulndb/pull/107'
+    affected: '<23.09.03'

@@ -1,0 +1,12 @@
+module: CommerceExtensions_Productrelationsimportexport
+update_url: 'https://www.commerceextensions.com/magento-import-export-product-related-products-cross-sells-and-upsells.html'
+advisories:
+  - id: MVD-2019-0014
+    title: 'Unauthenticated arbitrary file disclosure through import and export'
+    published: '2019-04-23'
+    severity: high
+    access: guest
+    uri:
+      - /productrelationsimportexport/
+    reference: 'https://www.alterweb.nl/techtalk/commerce-extensions-import-export-security-issue'
+    affected: '<0.2.0'

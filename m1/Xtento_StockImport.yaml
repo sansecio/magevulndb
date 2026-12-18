@@ -1,0 +1,9 @@
+module: Xtento_StockImport
+update_url: 'https://www.xtento.com/magento-extensions/magento-stock-inventory-import-module.html'
+advisories:
+  - id: MVD-2021-0006
+    title: 'Reflected XSS in the manual import admin page'
+    published: '2021-01-14'
+    severity: low
+    reference: 'https://www.xtento.com/xtcustom/changelog/show/module/Xtento_StockImport/version/m1'
+    affected: '<2.8.0'
