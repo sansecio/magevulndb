@@ -1,0 +1,10 @@
+module: Aheadworks_ReviewReminder
+composer:
+  - aheadworks/module-reviewreminder
+update_url: 'https://aheadworks.com/review-reminder-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0397
+    title: 'Security issues in email template processing and admin actions'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.0.13'

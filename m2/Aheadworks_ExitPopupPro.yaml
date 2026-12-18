@@ -1,0 +1,10 @@
+module: Aheadworks_ExitPopupPro
+composer:
+  - aheadworks/module-exit-popup-pro
+update_url: 'https://aheadworks.com/exit-popup-pro-for-magento-2'
+advisories:
+  - id: MVD-2026-0371
+    title: 'Security issues in popup preview, coupon generation and the conditions builder'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.2.0'

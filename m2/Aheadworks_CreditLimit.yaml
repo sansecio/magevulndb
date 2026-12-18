@@ -1,0 +1,15 @@
+module: Aheadworks_CreditLimit
+composer:
+  - aheadworks/module-credit-limit
+update_url: 'https://aheadworks.com/b2b-company-credit-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0358
+    title: 'Insufficient access control for customer credit data and unescaped admin comments'
+    published: '2026-09-04'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'
+    affected: '<1.4.2'
+  - id: MVD-2026-0359
+    title: 'Security issue in the credit limit availability check'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<1.4.3'

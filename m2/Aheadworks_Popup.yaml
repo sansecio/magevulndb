@@ -1,0 +1,10 @@
+module: Aheadworks_Popup
+composer:
+  - aheadworks/module-popup
+update_url: 'https://aheadworks.com/pop-up-pro-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0390
+    title: 'Security issues in popup preview, cookie handling, the conditions builder and admin actions'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<1.4.1'

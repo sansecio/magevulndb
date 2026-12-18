@@ -1,0 +1,10 @@
+module: Aheadworks_RewardPoints
+composer:
+  - aheadworks/module-reward-points
+update_url: 'https://aheadworks.com/points-and-rewards-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0398
+    title: 'Security issues in points balance and order data access, the conditions builder and points import'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<2.6.4'

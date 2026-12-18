@@ -1,0 +1,15 @@
+module: Aheadworks_PaymentRestrictions
+update_url: 'https://aheadworks.com/payment-and-shipping-restrictions-extension-for-magento-2'
+version_scheme: nonstandard
+notes: 'The affected range uses the version of the Payment and Shipping Restrictions pack, which may not match the module version.'
+advisories:
+  - id: MVD-2026-0387
+    title: 'Security issue in the rule conditions builder'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<2.0.3'
+  - id: MVD-2026-0388
+    title: 'Payment restrictions by customer group not enforced when placing an order'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<2.0.4'

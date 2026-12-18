@@ -1,0 +1,10 @@
+module: Aheadworks_Buildify
+composer:
+  - aheadworks/module-buildify
+update_url: 'https://aheadworks.com/buildify-for-magento-2'
+advisories:
+  - id: MVD-2026-0355
+    title: 'Missing authentication check for preview rendering and unsanitized widget filters'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<1.2.7'

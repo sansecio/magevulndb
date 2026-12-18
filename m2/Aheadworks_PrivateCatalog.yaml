@@ -1,0 +1,10 @@
+module: Aheadworks_PrivateCatalog
+composer:
+  - aheadworks/module-private-catalog
+update_url: 'https://aheadworks.com/private-catalogs-for-magento-2'
+advisories:
+  - id: MVD-2026-0392
+    title: 'Insufficient access control for the Web API and direct links to private products'
+    published: '2026-11-03'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
+    affected: '<1.3.1'

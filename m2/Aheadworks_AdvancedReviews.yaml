@@ -1,0 +1,10 @@
+module: Aheadworks_AdvancedReviews
+composer:
+  - aheadworks/module-advanced-reviews
+update_url: 'https://aheadworks.com/advanced-reviews-extension-for-magento-2'
+advisories:
+  - id: MVD-2026-0351
+    title: 'Customer email exposure on review lists and missing attachment upload rate limits'
+    published: '2026-12-01'
+    reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
+    affected: '<2.2.1'
