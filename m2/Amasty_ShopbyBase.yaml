@@ -1,0 +1,11 @@
+module: Amasty_ShopbyBase
+composer:
+  - amasty/module-shop-by-base
+update_url: 'https://amasty.com/shop-by-brand-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0090
+    title: 'Amasty_ShopbyBase vulnerability, fixed in 3.1.2'
+    published: '2026-08-13'
+    severity: medium
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<3.1.2'

@@ -1,0 +1,11 @@
+module: Amasty_Mostviewed
+composer:
+  - amasty/mostviewed
+update_url: 'https://amasty.com/automatic-related-products-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0344
+    title: 'Price manipulation in Amasty Automatic Related Products allows orders without payment'
+    published: '2026-12-16'
+    severity: critical
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.26.3'

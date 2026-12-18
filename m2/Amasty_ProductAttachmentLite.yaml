@@ -1,0 +1,11 @@
+module: Amasty_ProductAttachmentLite
+composer:
+  - amasty/product-attachment-lite
+update_url: 'https://amasty.com/product-attachments-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0025
+    title: 'Amasty_ProductAttachmentLite vulnerability, fixed in 3.7.0'
+    published: '2026-07-01'
+    severity: medium
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<3.7.0'

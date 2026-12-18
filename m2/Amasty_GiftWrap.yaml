@@ -1,0 +1,11 @@
+module: Amasty_GiftWrap
+composer:
+  - amasty/gift-wrap
+update_url: 'https://amasty.com/gift-wrap-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0221
+    title: 'Amasty_GiftWrap vulnerability, fixed in 1.7.3'
+    published: '2026-11-01'
+    severity: high
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<1.7.3'

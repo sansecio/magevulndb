@@ -1,0 +1,11 @@
+module: Amasty_Conf
+composer:
+  - amasty/color-swatches-pro
+update_url: 'https://amasty.com/color-swatches-pro-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0093
+    title: 'Amasty_Conf vulnerability, fixed in 2.11.1'
+    published: '2026-08-13'
+    severity: medium
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.11.1'

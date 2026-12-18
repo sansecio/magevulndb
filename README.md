@@ -1,30 +1,24 @@
 # Magento Vulnerability Database
 
-List of Magento 1 and 2 integrations with known security issues. **Objective: easily identify insecure 3rd party software in your Magento code base.** See our blog for the rationale: [Bad extensions now main source of Magento hacks & a solution](https://sansec.io/research/magento-module-blacklist)
+Browse known vulnerabilities in [Magento 1 extensions](m1/) and [Magento 2 extensions](m2/). Each YAML file lists the advisories for one module and the versions they affect. See [why we track third-party modules](https://sansec.io/research/magento-module-blacklist).
 
 ![n98-magerun dev:module:security](https://buq.eu/screenshots/kUOyTTWeDIUXUrGU1kqAmqu5.png)
 
-# [Magento 1 list](magento1-vulnerable-extensions.csv) / [Magento 2 list](magento2-vulnerable-extensions.csv)
+# Advisory data
 
-The list contains these columns:
+Use the module name from `registration.php` or the Magento configuration to find the file. For example, [Amasty_Mostviewed](m2/Amasty_Mostviewed.yaml) lists `amasty/mostviewed` as its Composer package and `<2.26.3` as the affected range.
 
-1. `Vendor_Name` of the module
-    - Reported under M1 using `n98-magerun dev:module:list` or `Mage::getConfig()->getNode()->modules`
-    - Reported under M2 using `bin/magento module:status`
-1. The earliest safe version to use. Older entries are considered insecure. 
-1. Part of the URL that attackers use to exploit this module. Can be used to search logfiles for malicious activity. (optional)
-1. Reference URL describing the problem. If no public statement is available, then the name of the researcher who discovered it.
-1. URL with upgrade instructions (optional)
+The [Magento 1 CSV](magento1-vulnerable-extensions.csv) and [Magento 2 CSV](magento2-vulnerable-extensions.csv) are frozen for compatibility. They receive no new advisories or corrections. Upgrade eComscan to a version that reads the JSON feed for current detections.
 
 # Context
 
 Magento is an attractive target for payment skimmers and the number of attacks has increased steadily since 2015. In 2018, attackers shifted from Magento core exploits (eg, Shoplift, brute force attacks on admin passwords) to [3rd party software components](https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/). This poses a practical problem: there is no central place where one can (programmatically) find out whether a particular module version has known security issues. This repository solves that!
 
-# Usage
+# Legacy CSV tools
 
-You can quickly scan your site against this repository using a Magerun module or a single-line command. Both require command line or SSH access to the server. Magerun is recommended as it can be easily scheduled or used on an ongoing basis, and provides better output. Both approaches load the latest vulnerability data on every run.
+The Magerun plugins and the standalone command below still use the frozen CSVs. A clean result does not rule out vulnerabilities disclosed after the switch to YAML.
 
-### Magerun module (recommended)
+### Magerun module
 
 1. [Install n98-magerun](https://github.com/netz98/n98-magerun) for Magento 1 or Magento 2.
 2. Install the Magento Vulnerability Database plugin:
@@ -32,13 +26,13 @@ For Magento 1:
 ```
 mkdir -p ~/.n98-magerun/modules
 cd ~/.n98-magerun/modules
-git clone https://github.com/gwillem/magevulndb.git
+git clone https://github.com/sansecio/magevulndb.git
 ```
 For Magento 2:
 ```
 mkdir -p ~/.n98-magerun2/modules
 cd ~/.n98-magerun2/modules
-git clone https://github.com/gwillem/magevulndb.git
+git clone https://github.com/sansecio/magevulndb.git
 ```
 
 
@@ -73,15 +67,17 @@ This script only works under Magento 1. For Magento 2, use Magerun instead.
 
 # Contributing
 
-Contributions welcome. Requirements:
+Submit public advisories as YAML. Add each issue to `advisories` in `m1/<Module_Name>.yaml` or `m2/<Module_Name>.yaml`. Keep the filename and module name identical, including case. See the [schema](schema/module.schema.json) and [XTENTO example](m2/Xtento_PdfCustomizer.yaml).
 
-- Either "name" or "uri" (in case of exploitation in the wild) is required.
-- A reputable, verifiable source is required.
+- Assign a unique `MVD-YYYY-NNNN` ID. Keep existing IDs and ranges. Use the public advisory date for `published`. Imported CSV entries use their first listing date.
+- Cite a verifiable source in `reference` or name the researcher in `credit`. Set `known_exploited: true` only with evidence of exploitation.
+- Use `affected` for vulnerable versions. Join comparisons (`<`, `<=`, `=`, `>=`, `>`) with `,` for AND or `||` for OR. For example, `'>=4.0,<4.4.2 || <3.5.9'`. Use `'*'` for all versions.
+- Supply a full CVSS 3.1 or 4.0 vector when available. For `PR:L`, specify `access: customer`, `admin` or `integration`. Omit `access` for `PR:N` and `PR:H`.
+- Without a vector, use the published severity or assess the impact from the cited source. Omit `severity` when unknown. Do not assign a CVSS score of zero to an unknown issue.
+- List only verified Composer package names. Set `unconfirmed: true` if you cannot verify the registered module name.
 - In case of admin URL disclosure: the issue is not fixed by disabling the [security compatibility mode](https://magento.stackexchange.com/questions/88435/admin-routing-compatibility-mode-for-extensions-enable-or-disable)
 
-Only security issues that have *verified proof* or are being *actively exploited* in the wild should be considered. 
-
-Please consider *responsible disclosure* before submitting zero-day vulnerabilities. If no immediate abuse is likely, please notify the vendor first and allow 30 days for a patch & release statement. 
+Notify the vendor privately before disclosure. If no immediate abuse is likely, allow 30 days for a patch and release statement. Keep unpublished details out of GitHub and the repository history.
 
 # FAQ
 
@@ -91,7 +87,7 @@ There are many good initiatives already, however they either lack a simple web G
 
 ### What if a module has multiple security issues over time?
 
-We register the newest only and advice everybody to upgrade to the latest version. If people want to stick to an older (possible insecure) version, they should study the relevant changelogs. 
+Keep each issue as a separate advisory with its own ID and affected versions. Check all matching advisories before choosing an upgrade.
 
 ### What about modules that are known under several names?
 
@@ -99,31 +95,19 @@ The name as registered in the code (and output by `n98-magerun dev:module:list`)
 
 ### What if I don't know the module name?
 
-If you have a URL that is being attacked but don't know what module it belongs to, submit it but leave the name "`?`". It will be backfilled when the actual module is identified.
+Record the observed request paths in `uri` under `_unknown.yaml` for the relevant platform. Use `module: '?'` until you identify the module. Scanners skip these entries for version checks.
 
 ### There are multiple sources, which should I use?
 
 If the vendor has issued a security statement, that should be leading. Otherwise, a statement by a security researcher (Blog/Twitter) can be used. If a vendor has issued a statement that is false or misleading, an independent statement should take precedence. 
 
-### We could add more information X?
+### How do I record request paths?
 
-Indeed, but the main advantage of a simple CSV with few columns is that it's easy to browse, maintain and extend. Other projects have stalled because there is too much overhead in vulnerability administration. The primary objective of this repository is to support a n98-magerun command. If people want more information, they can look it up via the referenced source. 
+List each path separately under `uri` so log analysis tools can match requests to the vulnerable code.
 
-### What is the Relevant URI column for?
+### What if the vendor does not update the version number?
 
-This can be used by tools to filter "suspicious" web traffic from the logs, for example to check if malicious activity has already taken place. The URI should be enough to uniquely match the module's vulnerable URL(s), if possible.    
-
-### What if there are multiple relevant URLs?
-
-Seperate them with a ";"
-
-### What if a module does not have version numbers?
-
-Use the date of the fix in YYYY-MM-DD notation.
-
-### What if the vendor provides a fix but does not update the version number?
-
-Some Magento 1 modules, such as Mirasvit ([discussion](https://github.com/gwillem/magevulndb/pull/40)) do not use the standard version numbering, so vulnerable versions cannot be automatically detected. To eliminate false alarms, all such modules are prefixed with an underscore, so the automatic module parser will not recognize them. It is suboptimal but better than not storing information at all. 
+Use `version_scheme: nonstandard` when version checks cannot distinguish vulnerable installations from patched ones. See [Mirasvit Helpdesk](m1/Mirasvit_Helpdesk.yaml).
 
 # Acknowledgements
 

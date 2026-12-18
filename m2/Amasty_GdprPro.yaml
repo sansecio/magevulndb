@@ -1,0 +1,11 @@
+module: Amasty_GdprPro
+composer:
+  - amasty/module-gdpr-pro
+update_url: 'https://amasty.com/gdpr-for-magento-2.html'
+advisories:
+  - id: MVD-2026-0014
+    title: 'Amasty_GdprPro vulnerability, fixed in 2.19.2'
+    published: '2026-07-01'
+    severity: medium
+    reference: 'https://sansec.io/research/amasty-mass-disclosure'
+    affected: '<2.19.2'
