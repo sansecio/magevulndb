@@ -4,6 +4,6 @@ advisories:
   - title: 'SQL injection in Quickview'
     published: '2018-12-05'
     # https://magento.com/security/vulnerabilities/sql-injection-vulnerability
-    severity: high
+    severity: low
     reference: 'https://magentary.com/glossary/smartwave-quickview-sql-injection-vulnerability/'
     affected: '*'

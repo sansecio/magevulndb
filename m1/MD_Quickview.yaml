@@ -4,4 +4,4 @@ advisories:
     published: '2018-12-05'
     severity: high
     reference: 'https://web.archive.org/web/20190302095116/https://magento.com/security/vulnerabilities/sql-injection-vulnerability'
-    affected: '*'
+    affected: '<=1.2.3'

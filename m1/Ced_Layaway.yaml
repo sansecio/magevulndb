@@ -3,6 +3,7 @@ abandoned: true
 advisories:
   - title: 'Ced_Layaway vulnerability, unpatched'
     published: '2018-12-05'
+    severity: low
     known_exploited: true
     uri:
       - /layaway/view/add/

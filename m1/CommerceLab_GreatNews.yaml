@@ -6,4 +6,4 @@ advisories:
     uri:
       - /clnews/
     reference: 'https://github.com/sansecio/magevulndb/pull/21#issuecomment-468620145'
-    affected: '*'
+    affected: '<=1.0.6'

@@ -6,4 +6,4 @@ advisories:
     uri:
       - /advancedmedia/index/upload/
     reference: 'https://github.com/sansecio/magevulndb/pull/100'
-    affected: '*'
+    affected: '<=2.0.1'

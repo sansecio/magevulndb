@@ -2,36 +2,42 @@ module: '?'
 advisories:
   - title: 'Unidentified module, /ajax/Showroom/submit/'
     published: '2018-12-05'
+    severity: low
     uri:
       - /ajax/Showroom/submit/
     reference: 'https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/'
     affected: '*'
   - title: 'Unidentified module, /ajaxcart/cart/deleteBuyBackProgram'
     published: '2018-12-05'
+    severity: low
     uri:
       - /ajaxcart/cart/deleteBuyBackProgram
     credit: 'Peter O''Callaghan'
     affected: '*'
   - title: 'Unidentified module, /appointment/index/index/'
     published: '2018-12-05'
+    severity: low
     uri:
       - /appointment/index/index/
     credit: 'Peter O''Callaghan'
     affected: '*'
   - title: 'Unidentified module, /favourites/index/add/'
     published: '2018-12-05'
+    severity: low
     uri:
       - /favourites/index/add/
     credit: 'Peter O''Callaghan'
     affected: '*'
   - title: 'Unidentified module, /freegift/cart/gurlgift/'
     published: '2018-12-05'
+    severity: low
     uri:
       - /freegift/cart/gurlgift/
     reference: 'https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/'
     affected: '*'
   - title: 'Unidentified module, /pdffree/Product/pdfsave/'
     published: '2018-12-05'
+    severity: low
     uri:
       - /pdffree/Product/pdfsave/
     credit: 'Peter O''Callaghan'

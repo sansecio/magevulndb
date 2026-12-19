@@ -2,6 +2,7 @@ module: PO_Prescription
 advisories:
   - title: 'PO_Prescription vulnerability, unpatched'
     published: '2018-12-05'
+    severity: low
     known_exploited: true
     uri:
       - /Prescription/amendQuoteItemQty/

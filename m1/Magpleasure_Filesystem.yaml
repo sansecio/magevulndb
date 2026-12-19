@@ -6,4 +6,4 @@ advisories:
     severity: high
     access: admin
     reference: 'https://www.foregenix.com/blog/magento-malware-brute-force-attack'
-    affected: '*'
+    affected: '<=1.0'

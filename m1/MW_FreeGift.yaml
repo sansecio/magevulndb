@@ -7,4 +7,4 @@ advisories:
     uri:
       - /freegift/cart/gurlgift/
     reference: 'https://github.com/sansecio/magevulndb/issues/88'
-    affected: '*'
+    affected: '<=3.5.4'

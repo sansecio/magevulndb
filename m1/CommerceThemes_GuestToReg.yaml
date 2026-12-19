@@ -8,4 +8,4 @@ advisories:
     uri:
       - /GuestToReg/index/post/
     reference: 'https://twitter.com/gwillem/status/1065986386795380736'
-    affected: '*'
+    affected: '<=1.0'

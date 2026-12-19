@@ -3,6 +3,7 @@ update_url: 'https://www.emthemes.com/em-multideal.html'
 advisories:
   - title: 'EM_Multideal vulnerability, unpatched'
     published: '2018-12-05'
+    severity: low
     known_exploited: true
     uri:
       - /multidealpro/index/edit/

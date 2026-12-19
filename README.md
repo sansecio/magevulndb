@@ -74,7 +74,8 @@ Submit public advisories as YAML. Add each issue to `advisories` in `m1/<Module_
 - Use the public advisory date for `published`. Imported CSV entries use their first listing date.
 - Record the CVE ID in `cve` and the GitHub Security Advisory ID in `ghsa` when available. Both can apply to the same issue. The `cvss` vector describes severity, not identity. See [MageOS_PageBuilderTemplateImportExport](m2/MageOS_PageBuilderTemplateImportExport.yaml).
 - Cite a verifiable source in `reference` or name the researcher in `credit`. Set `known_exploited: true` only with evidence of exploitation.
-- Use `affected` for vulnerable versions. Join comparisons (`<`, `<=`, `=`, `>=`, `>`) with `,` for AND or `||` for OR. For example, `'>=4.0,<4.4.2 || <3.5.9'`. Use `'*'` for all versions.
+- Use `affected` for vulnerable versions. If version 1.2.4 fixes the issue, use `'<1.2.4'`. If the latest release is 1.2.3 and no fix is available, use `'<=1.2.3'`. Avoid `'*'` because it also matches future releases.
+- Join comparisons (`<`, `<=`, `=`, `>=`, `>`) with `,` for AND or `||` for OR. For example, `'>=4.0,<4.4.2 || <3.5.9'`.
 - Supply a full CVSS 3.1 or 4.0 vector when available. For `PR:L`, specify `access: customer`, `admin` or `integration`. Omit `access` for `PR:N` and `PR:H`.
 - Without a vector, use the published severity or assess the impact from the cited source. Omit `severity` when unknown. Do not assign a CVSS score of zero to an unknown issue.
 - List only verified Composer package names. Set `unconfirmed: true` if you cannot verify the registered module name.

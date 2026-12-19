@@ -5,4 +5,4 @@ advisories:
     uri:
       - mw_aref=
     credit: 'martin@magemojo.com to gwillem@gmail.com'
-    affected: '*'
+    affected: '<=4.1.2'

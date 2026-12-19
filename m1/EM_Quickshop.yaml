@@ -7,4 +7,4 @@ advisories:
     uri:
       - /quickshop/index/view/
     reference: 'https://web.archive.org/web/20190302095116/https://magento.com/security/vulnerabilities/sql-injection-vulnerability'
-    affected: '*'
+    affected: '<=0.1.0'

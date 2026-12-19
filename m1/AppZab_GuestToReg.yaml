@@ -7,4 +7,4 @@ advisories:
     uri:
       - /GuestToReg/index/post
     reference: 'https://twitter.com/sansecio/status/1257675676674654209?s=20'
-    affected: '*'
+    affected: '<=1.0'

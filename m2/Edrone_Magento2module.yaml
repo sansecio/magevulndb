@@ -11,4 +11,4 @@ advisories:
       - '/edrone/edroneproduct/'
     reference: 'https://github.com/sansecio/magevulndb/pull/163'
     credit: 'Lukasz Bajsarowicz'
-    affected: '*'
+    affected: '<=0.5.12'

@@ -8,4 +8,4 @@ advisories:
       - /vendors/credit_withdraw/
       - /vendors/credit/withdraw/
     reference: 'https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/'
-    affected: '*'
+    affected: '<=1.1.1.1'

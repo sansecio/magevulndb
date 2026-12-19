@@ -7,4 +7,4 @@ advisories:
     uri:
       - /profiler/
     reference: 'https://github.com/mirasvit/module-profiler/commit/b31b2be417da4e0a2acfd4cf8da80710dc67584f'
-    affected: '*'
+    affected: '<=1.0.8'

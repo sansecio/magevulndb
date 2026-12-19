@@ -12,4 +12,4 @@ advisories:
       - '/sqzl/'
     reference: 'https://github.com/squeezely/magento2-plugin'
     credit: 'Lukasz Bajsarowicz'
-    affected: '*'
+    affected: '<=2.11.5'

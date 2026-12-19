@@ -4,4 +4,4 @@ advisories:
     published: '2022-01-25'
     severity: high
     reference: 'https://github.com/sansecio/magevulndb/issues/89'
-    affected: '*'
+    affected: '<=1.3.2.1'

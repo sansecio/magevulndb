@@ -8,4 +8,4 @@ advisories:
       - /outofstocksubscription/
     reference: 'https://github.com/sansecio/magevulndb/commit/973e1d27e097b86e44c47eb54314fdae5fb4ca7a'
     credit: roland@magehost.pro
-    affected: '*'
+    affected: '<=1.2.1'

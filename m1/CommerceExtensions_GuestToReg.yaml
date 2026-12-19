@@ -6,4 +6,4 @@ advisories:
     uri:
       - /GuestToReg/index/post
     reference: 'https://github.com/sansecio/magevulndb/pull/108'
-    affected: '*'
+    affected: '<=1.0.5'

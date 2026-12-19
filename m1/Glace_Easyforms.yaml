@@ -5,4 +5,4 @@ advisories:
     uri:
       - /js/easyforms/upload/
     credit: roland@magehost.pro
-    affected: '*'
+    affected: '<=2.4.0'

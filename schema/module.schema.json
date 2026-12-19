@@ -63,7 +63,7 @@
         },
         "reference": {"type": "string", "format": "uri", "pattern": "^https?://"},
         "credit": {"description": "Researcher or source when there is no reference URL.", "type": "string", "minLength": 1},
-        "affected": {"description": "Composer version constraint of vulnerable versions. '*' when unpatched.", "type": "string", "minLength": 1}
+        "affected": {"description": "Composer version constraint for vulnerable versions. Use < for the first fixed release or <= for the latest affected release if no fix is known.", "type": "string", "minLength": 1}
       }
     }
   }
