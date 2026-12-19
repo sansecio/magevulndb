@@ -1,6 +1,6 @@
 module: MD_Quickview
 advisories:
-  - id: MVD-2018-0026
+  - id: 24c8961e-13ef-59ac-9dd7-f6f536335157
     title: 'SQL injection in Quickview'
     published: '2018-12-05'
     severity: high

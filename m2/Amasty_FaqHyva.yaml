@@ -3,7 +3,7 @@ composer:
   - amasty/module-faq-hyva
 update_url: 'https://amasty.com/faq-and-product-questions-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0186
+  - id: 19a96724-b353-5d08-bb26-c3f929f7a502
     title: 'Amasty_FaqHyva vulnerability, fixed in 1.0.9'
     published: '2026-10-03'
     severity: high

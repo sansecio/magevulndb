@@ -3,13 +3,13 @@ composer:
   - amasty/module-company-account
 update_url: 'https://amasty.com/b2b-company-account-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0034
+  - id: c2fe4325-7722-5d17-b749-3642ffd2c088
     title: 'Amasty_CompanyAccount vulnerability, fixed in 2.10.3'
     published: '2026-07-03'
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.10.3'
-  - id: MVD-2026-0419
+  - id: 1462ed4f-a19b-5846-b796-dacc8eac6bae
     title: 'Unauthorized company membership via SOAP and REST, customer data exposure and missing admin permission checks'
     published: '2026-12-18'
     severity: high

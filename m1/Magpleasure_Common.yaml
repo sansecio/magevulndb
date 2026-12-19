@@ -1,7 +1,7 @@
 module: Magpleasure_Common
 abandoned: true
 advisories:
-  - id: MVD-2018-0062
+  - id: 9a064a19-b625-52dd-97e6-8bd5f813d442
     title: 'PHP code injection through unsafe deserialization'
     published: '2018-12-19'
     severity: critical

@@ -3,7 +3,7 @@ composer:
   - amasty/module-delivery-date-manager
 update_url: 'https://amasty.com/delivery-date-manager-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0170
+  - id: 4282f987-1cd4-5c5f-b9f7-6b5f001fd1ed
     title: 'Amasty_DeliveryDateManager vulnerability, fixed in 1.2.5'
     published: '2026-09-17'
     severity: high

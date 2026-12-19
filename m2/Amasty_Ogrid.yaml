@@ -3,7 +3,7 @@ composer:
   - amasty/ogrid
 update_url: 'https://amasty.com/extended-order-grid-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0058
+  - id: c1276d73-9fee-52de-b32b-72d4de0c1544
     title: 'Amasty_Ogrid vulnerability, fixed in 1.6.0'
     published: '2026-08-07'
     severity: high

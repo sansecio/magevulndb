@@ -3,7 +3,7 @@ composer:
   - amasty/amcart
 update_url: 'https://amasty.com/abandoned-cart-email-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0154
+  - id: 7bb71a0d-26d9-5593-8959-442ac9373a94
     title: 'Amasty_Acart vulnerability, fixed in 1.21.0'
     published: '2026-09-17'
     severity: high

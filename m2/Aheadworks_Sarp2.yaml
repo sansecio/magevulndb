@@ -3,12 +3,12 @@ composer:
   - aheadworks/module-sarp3
 update_url: 'https://aheadworks.com/subscriptions-and-recurring-payments-for-magento-2'
 advisories:
-  - id: MVD-2026-0400
+  - id: 25226e94-98df-5753-952d-ad04b60fef05
     title: 'Personal customer data exposed in API responses'
     published: '2026-09-04'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'
     affected: '>=3.0,<3.23.0'
-  - id: MVD-2026-0401
+  - id: 5f7f9584-3456-5e38-b0f0-0ce242f2ec65
     title: 'Unspecified security and data protection issues, fixed in 3.23.4'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'

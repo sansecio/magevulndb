@@ -3,13 +3,13 @@ composer:
   - weltpixel/magento2-weltpixel-product-labels
 update_url: 'https://docs.weltpixel.com/ProductLabels/User-Guide-WeltPixel-Product-Labels-Magento2.html'
 advisories:
-  - id: MVD-2026-0140
+  - id: db838572-1984-59f3-b8b1-90d021ad04ad
     title: 'Stored XSS through product label rules and insufficient image validation'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
-  - id: MVD-2026-0347
+  - id: e20a7bb1-f88d-5ae7-9eda-baf9a1308d95
     title: 'Database overload through unauthenticated label requests and missing permission check on mass delete'
     published: '2026-10-29'
     severity: medium

@@ -3,14 +3,14 @@ composer:
   - weltpixel/magento2-weltpixel-speed-optimization
 update_url: 'https://docs.weltpixel.com/SpeedOptimization/User-Guide-WeltPixel-Speed-Optimization-Magento2.html'
 advisories:
-  - id: MVD-2026-0150
+  - id: 4bffed98-cd40-5442-86b1-49f7c979edf8
     title: 'Unauthenticated writes to JS bundles and the media directory'
     published: '2026-09-17'
     severity: high
     access: guest
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
-  - id: MVD-2026-0349
+  - id: 861ae847-9a74-5546-aa09-0e28b288f62b
     title: 'Path traversal in the admin JS bundling tool copies files into a public folder'
     published: '2026-10-29'
     severity: medium

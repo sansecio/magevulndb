@@ -3,7 +3,7 @@ composer:
   - fatchip-gmbh/plugin-magento2-computop
 update_url: 'https://github.com/FATCHIP-GmbH/plugin-magento2-computop'
 advisories:
-  - id: MVD-2026-0409
+  - id: 4d262c0a-4c29-5c6f-929f-5056586c204c
     title: 'Cross-site scripting on the payment return page'
     published: '2026-12-15'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N'

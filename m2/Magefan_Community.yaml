@@ -3,7 +3,7 @@ composer:
   - magefan/module-community
 update_url: 'https://github.com/magefan/module-community/releases/tag/2.4.16'
 advisories:
-  - id: MVD-2026-0280
+  - id: 47db7003-97a2-573f-a1ed-1347a451c738
     title: 'Cross-site request forgery in shared admin actions'
     published: '2026-11-30'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N'

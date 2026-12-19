@@ -3,7 +3,7 @@ composer:
   - amasty/social-login-apple-id
 update_url: 'https://amasty.com/social-login-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0196
+  - id: 34a4ff2e-0cfc-589a-a44b-94c54a5c8723
     title: 'Amasty_SocialLoginAppleId vulnerability, fixed in 3.0.0'
     published: '2026-10-03'
     severity: medium

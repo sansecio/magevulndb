@@ -1,7 +1,7 @@
 module: MageWorx_Locations
 update_url: 'https://www.mageworx.com/magento-2-store-locator-and-pickup.html'
 advisories:
-  - id: MVD-2024-0002
+  - id: 6febc0dd-b5fe-526a-9832-7061597aaca9
     title: 'MageWorx_Locations vulnerability, fixed in 1.9.7'
     published: '2024-07-31'
     reference: 'https://github.com/sansecio/magevulndb/pull/109#issuecomment-2260692684'

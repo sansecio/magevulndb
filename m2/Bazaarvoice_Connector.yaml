@@ -1,7 +1,7 @@
 module: Bazaarvoice_Connector
 update_url: 'https://github.com/bazaarvoice/magento2-extension/releases/tag/9.1.11'
 advisories:
-  - id: MVD-2026-0228
+  - id: 57de7f5a-db61-5ce3-92da-0ea63f0aa29c
     title: 'Unauthorized access to order confirmation data'
     published: '2026-11-10'
     severity: high

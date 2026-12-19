@@ -1,7 +1,7 @@
 module: Ced_Layaway
 abandoned: true
 advisories:
-  - id: MVD-2018-0010
+  - id: 72ad3c21-b385-5fa4-a571-186f985e5466
     title: 'Ced_Layaway vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true

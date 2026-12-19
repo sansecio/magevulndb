@@ -3,7 +3,7 @@ composer:
   - amasty/module-advanced-notifications
 update_url: 'https://amasty.com/abandoned-cart-email-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0157
+  - id: af8c2931-401a-5671-bcf7-6b47f93ca0c3
     title: 'Amasty_AdvancedNotifications vulnerability, fixed in 1.0.1'
     published: '2026-09-17'
     severity: high

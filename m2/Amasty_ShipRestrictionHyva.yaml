@@ -3,7 +3,7 @@ composer:
   - amasty/module-ship-restriction-hyva
 update_url: 'https://amasty.com/shipping-restrictions-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0094
+  - id: 59c87859-4e32-5dde-87c5-ad68054671fa
     title: 'Amasty_ShipRestrictionHyva vulnerability, fixed in 1.1.1'
     published: '2026-08-13'
     severity: low

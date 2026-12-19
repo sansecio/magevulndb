@@ -1,7 +1,7 @@
 module: CommerceExtensions_Wishlistimportexport
 update_url: 'https://www.commerceextensions.com/magento-import-export-bulk-magento-wishlist-items-csv-xml.html'
 advisories:
-  - id: MVD-2019-0019
+  - id: 3af0cf28-619f-531c-b3a7-646b3b96ef41
     title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high

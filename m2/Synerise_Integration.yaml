@@ -3,25 +3,25 @@ composer:
   - synerise/magento2-integration
 update_url: 'https://github.com/Synerise/magento2-integration'
 advisories:
-  - id: MVD-2026-0273
+  - id: 86fc6e2f-a75c-5335-a6e6-9345c1009c93
     title: 'Path traversal allows unauthorized file deletion'
     published: '2026-11-26'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H'
     reference: 'https://github.com/Synerise/magento2-integration/pull/103'
     affected: '<3.4.3'
-  - id: MVD-2026-0274
+  - id: 3b208f9e-0878-5282-9fff-1fb1f4c9fb5d
     title: 'Reflected cross-site scripting in the storefront (finding 2)'
     published: '2026-11-26'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N'
     reference: 'https://github.com/Synerise/magento2-integration/pull/103'
     affected: '<3.4.3'
-  - id: MVD-2026-0275
+  - id: 4e03c91b-0aba-5f5f-b71c-606003e96ddf
     title: 'Reflected cross-site scripting in the storefront (finding 3)'
     published: '2026-11-26'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N'
     reference: 'https://github.com/Synerise/magento2-integration/pull/103'
     affected: '<3.4.3'
-  - id: MVD-2026-0276
+  - id: 5608c2a1-ce67-5e7d-8bb7-8d52597802a9
     title: 'Path traversal allows unauthorized file reads'
     published: '2026-11-26'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'

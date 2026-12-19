@@ -3,7 +3,7 @@ composer:
   - amasty/module-ai-xlanding-content-generator
 update_url: 'https://amasty.com/chatgpt-ai-content-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0159
+  - id: 79f5b6b2-cc81-55e5-a69e-d7b3a07b9ab0
     title: 'Amasty_AiXlandingContentGenerator vulnerability, fixed in 3.2.1'
     published: '2026-09-17'
     severity: high

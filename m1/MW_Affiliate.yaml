@@ -1,6 +1,6 @@
 module: MW_Affiliate
 advisories:
-  - id: MVD-2018-0029
+  - id: cb5d247b-84e6-5017-91c0-d1728c10bc3d
     title: 'MW_Affiliate vulnerability, unpatched'
     published: '2018-12-05'
     uri:

@@ -3,7 +3,7 @@ composer:
   - amasty/module-shop-by-brand-hyva-compatibility
 update_url: 'https://amasty.com/shop-by-brand-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0095
+  - id: 22bed5ec-989d-5a91-aaa1-d55e18cb9cbe
     title: 'Amasty_ShopByBrandHyvaCompatibility vulnerability, fixed in 1.4.0'
     published: '2026-08-13'
     severity: medium

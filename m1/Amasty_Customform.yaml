@@ -1,7 +1,7 @@
 module: Amasty_Customform
 update_url: 'https://amasty.com/magento-form-builder.html'
 advisories:
-  - id: MVD-2018-0050
+  - id: 371cf6b3-521f-553f-ace0-4de9978c6702
     title: 'Amasty_Customform vulnerability, fixed in 1.7.3'
     published: '2018-12-10'
     reference: 'https://amasty.com/magento-form-builder.html'

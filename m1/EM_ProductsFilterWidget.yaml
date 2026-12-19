@@ -1,7 +1,7 @@
 module: EM_ProductsFilterWidget
 update_url: 'https://www.emthemes.com/commercial-magento-extensions/em-filterproductswidget.html'
 advisories:
-  - id: MVD-2018-0015
+  - id: 3f2ba9fc-83e8-57b5-89cc-bc250cef009c
     title: 'EM_ProductsFilterWidget vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true

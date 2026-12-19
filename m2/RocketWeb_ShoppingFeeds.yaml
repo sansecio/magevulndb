@@ -1,7 +1,7 @@
 module: RocketWeb_ShoppingFeeds
 update_url: 'https://commercemarketplace.adobe.com/rocketweb-module-google-shopping.html'
 advisories:
-  - id: MVD-2025-0001
+  - id: 12859aca-bad6-57e4-a3b5-ada95d3e3dde
     title: 'Exposure of product feed logs'
     published: '2025-07-31'
     severity: low

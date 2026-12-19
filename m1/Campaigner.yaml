@@ -1,6 +1,6 @@
 module: Campaigner
 advisories:
-  - id: MVD-2018-0009
+  - id: 5fc4caa7-f05b-5cc3-b615-6367f47d5f73
     title: 'Campaigner vulnerability, fixed in 1.1.6'
     published: '2018-12-05'
     known_exploited: true

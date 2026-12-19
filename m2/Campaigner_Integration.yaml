@@ -1,7 +1,7 @@
 module: Campaigner_Integration
 update_url: 'https://knowledge.campaigner.com/article/407-magento-extensions'
 advisories:
-  - id: MVD-2019-0027
+  - id: 5426fc4b-0b96-5dbc-a263-51b489a492f9
     title: 'Unsafe PHP deserialization in a public controller'
     published: '2019-06-17'
     severity: high

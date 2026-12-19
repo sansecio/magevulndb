@@ -4,7 +4,7 @@ composer:
 update_url: 'https://github.com/outeredge/googlecloudstorage'
 notes: 'Only the outeredge fork is affected. The original auroraextensions/googlecloudstorage package uses the same module name. Both report 1.0.0 in module metadata.'
 advisories:
-  - id: MVD-2026-0271
+  - id: 4f1a94eb-6652-5008-b7c3-b90912f8a723
     title: 'Unbounded cache growth for missing media'
     published: '2026-11-26'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L'

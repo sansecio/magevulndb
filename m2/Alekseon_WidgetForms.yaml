@@ -3,7 +3,7 @@ composer:
   - alekseon/widget-forms
 update_url: 'https://github.com/Alekseon/magento2-widget-forms'
 advisories:
-  - id: MVD-2026-0242
+  - id: ef2af9a9-9bbd-54b3-aef1-eebea4a05ae5
     title: 'Submissions accepted for forms not enabled as widgets'
     published: '2026-11-23'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N'

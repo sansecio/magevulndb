@@ -1,41 +1,41 @@
 module: '?'
 advisories:
-  - id: MVD-2018-0040
+  - id: 532e898b-31e3-51ac-93dd-19a84e9e3e80
     title: 'Unidentified module, /ajax/Showroom/submit/'
     published: '2018-12-05'
     uri:
       - /ajax/Showroom/submit/
     reference: 'https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/'
     affected: '*'
-  - id: MVD-2018-0041
+  - id: 2aef014b-dca3-5b34-b1e2-724bb35d7dc5
     title: 'Unidentified module, /ajaxcart/cart/deleteBuyBackProgram'
     published: '2018-12-05'
     uri:
       - /ajaxcart/cart/deleteBuyBackProgram
     credit: 'Peter O''Callaghan'
     affected: '*'
-  - id: MVD-2018-0042
+  - id: 3888f107-304a-5acc-8b26-1a938920c5af
     title: 'Unidentified module, /appointment/index/index/'
     published: '2018-12-05'
     uri:
       - /appointment/index/index/
     credit: 'Peter O''Callaghan'
     affected: '*'
-  - id: MVD-2018-0043
+  - id: 439554f3-0d9d-5ca7-a8ac-537f00c2a329
     title: 'Unidentified module, /favourites/index/add/'
     published: '2018-12-05'
     uri:
       - /favourites/index/add/
     credit: 'Peter O''Callaghan'
     affected: '*'
-  - id: MVD-2018-0044
+  - id: a25c9fc7-9f5e-5a93-978a-0b278c510621
     title: 'Unidentified module, /freegift/cart/gurlgift/'
     published: '2018-12-05'
     uri:
       - /freegift/cart/gurlgift/
     reference: 'https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/'
     affected: '*'
-  - id: MVD-2018-0045
+  - id: 8d093d58-5fce-5a38-bdd0-3942389bdb94
     title: 'Unidentified module, /pdffree/Product/pdfsave/'
     published: '2018-12-05'
     uri:

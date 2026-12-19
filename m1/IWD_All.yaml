@@ -1,7 +1,7 @@
 module: IWD_All
 update_url: 'https://www.iwdagency.com/help/getting-started/installing-iwd-all'
 advisories:
-  - id: MVD-2018-0021
+  - id: 13db49dc-e10c-5cf8-b1b2-1e549a6aef64
     title: 'IWD_All vulnerability, fixed in 2.2.4'
     published: '2018-12-05'
     uri:

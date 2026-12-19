@@ -3,13 +3,13 @@ composer:
   - weltpixel/magento2-weltpixel-social-login
 update_url: 'https://docs.weltpixel.com/SocialLogin/User-Guide-WeltPixel-Social-Login-Magento2.html'
 advisories:
-  - id: MVD-2026-0149
+  - id: 444657df-7c15-5465-958d-984b8f597cca
     title: 'Account impersonation via unverified TLS and unauthenticated account unlinking'
     published: '2026-09-17'
     severity: high
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'
     affected: '<1.17.5'
-  - id: MVD-2026-0348
+  - id: 36706b31-8860-5944-bf1f-dadee2b353a8
     title: 'Open redirect after social login'
     published: '2026-10-29'
     severity: medium

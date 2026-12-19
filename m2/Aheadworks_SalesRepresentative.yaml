@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-sales-representative
 update_url: 'https://aheadworks.com/sales-representative-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0399
+  - id: 2e17fc80-dfa5-5b1d-8b30-53cac9a23fed
     title: 'Insufficient isolation of orders and customers between sales managers'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/resources/sales-representative/changelog-sales-representative'

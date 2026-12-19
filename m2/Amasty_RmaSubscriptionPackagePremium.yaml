@@ -3,7 +3,7 @@ composer:
   - amasty/module-rma-subscription-package-premium
 update_url: 'https://amasty.com/rma-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0040
+  - id: a0656a8d-331f-5f0a-a936-4a90f005d322
     title: 'Amasty_RmaSubscriptionPackagePremium vulnerability, fixed in 1.6.0'
     published: '2026-07-03'
     severity: low

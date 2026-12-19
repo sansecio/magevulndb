@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-ga4
 update_url: 'https://aheadworks.com/google-analytics-for-magento-2'
 advisories:
-  - id: MVD-2026-0375
+  - id: 0c526085-5584-50f7-bf99-1dd23f3fddb9
     title: 'Security issues in Measurement Protocol requests and GTM settings'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'

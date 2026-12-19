@@ -3,7 +3,7 @@ composer:
   - amasty/module-ai-content-generator-lite
 update_url: 'https://amasty.com/chatgpt-ai-content-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0009
+  - id: 5647af04-7068-57f3-a7fd-5ffe59eb55a9
     title: 'Amasty_AiContentGeneratorLite vulnerability, fixed in 6.3.2'
     published: '2026-07-01'
     severity: medium

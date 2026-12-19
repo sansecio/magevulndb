@@ -3,7 +3,7 @@ composer:
   - amasty/securityauth
 update_url: 'https://amasty.com/two-factor-authentication-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0223
+  - id: 319b5fe9-5904-57f2-9fcf-fc2124f14475
     title: 'Amasty_SecurityAuth vulnerability, fixed in 1.1.9'
     published: '2026-11-01'
     severity: high

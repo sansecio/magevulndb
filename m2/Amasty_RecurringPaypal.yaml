@@ -3,7 +3,7 @@ composer:
   - amasty/module-recurring-payments-paypal
 update_url: 'https://amasty.com/subscriptions-recurring-payments-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0064
+  - id: 3df0b844-a218-5c72-9e6c-fb851afd3d0a
     title: 'Amasty_RecurringPaypal vulnerability, fixed in 2.4.1'
     published: '2026-08-07'
     severity: high

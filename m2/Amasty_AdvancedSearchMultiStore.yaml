@@ -3,7 +3,7 @@ composer:
   - amasty/module-advanced-search-multi-store
 update_url: 'https://amasty.com/advanced-search-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0180
+  - id: bcb53322-f8b4-5eb8-9f03-93c6907477d1
     title: 'Amasty_AdvancedSearchMultiStore vulnerability, fixed in 1.0.3'
     published: '2026-10-03'
     severity: high

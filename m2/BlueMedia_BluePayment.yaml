@@ -4,9 +4,10 @@ composer:
 update_url: 'https://github.com/bluepayment-plugin/magento-2.x-plugin/releases/tag/v2.34.6-p1'
 notes: 'Use the installed Composer version. The module does not declare a version in its own metadata.'
 advisories:
-  - id: MVD-2026-0287
+  - id: 5fc75db4-6524-51eb-b8a5-9abcd92e7717
     title: 'Insufficient verification of payment notifications'
     published: '2026-12-06'
+    ghsa: GHSA-hxfv-8rg4-9wxm
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N'
     uri:
       - '/bluepayment/processing/status'

@@ -3,7 +3,7 @@ composer:
   - amasty/module-shop-by-brand
 update_url: 'https://amasty.com/shop-by-brand-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0091
+  - id: e6ce07da-cc4e-5978-9d4b-36f22db95f38
     title: 'Amasty_ShopbyBrand vulnerability, fixed in 3.3.2'
     published: '2026-08-13'
     severity: medium

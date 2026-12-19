@@ -1,7 +1,7 @@
 module: Ves_VendorsCredit
 update_url: 'https://www.vnecoms.com/magento-marketplace/plugins/vendor-credit.html'
 advisories:
-  - id: MVD-2018-0036
+  - id: 183daea6-a8f6-57d8-842c-11f9935e4153
     title: 'Ves_VendorsCredit vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true

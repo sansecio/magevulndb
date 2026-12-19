@@ -1,6 +1,6 @@
 module: CommerceLab_GreatNews
 advisories:
-  - id: MVD-2019-0006
+  - id: 76b150f5-3b81-5e33-8dc3-1743ccb9544a
     title: 'SQL injection in GreatNews'
     published: '2019-03-01'
     severity: high

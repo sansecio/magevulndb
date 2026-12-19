@@ -1,7 +1,7 @@
 module: MiniOrange_SF
 update_url: 'https://commercemarketplace.adobe.com/miniorange-inc-miniorange-sf-sso.html'
 advisories:
-  - id: MVD-2025-0009
+  - id: a4b69073-3d78-599b-addd-65e93a8f920c
     title: 'MiniOrange_SF vulnerability, fixed in 2.0.1'
     published: '2025-09-15'
     reference: 'https://commercemarketplace.adobe.com/miniorange-inc-miniorange-sf-sso.html'

@@ -3,7 +3,7 @@ composer:
   - amasty/module-acart-hyva-checkout
 update_url: 'https://amasty.com/abandoned-cart-email-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0155
+  - id: e111fd15-959b-51d2-9ffc-0c1d358fe36e
     title: 'Amasty_AcartHyvaCheckoutCompatibility vulnerability, fixed in 1.0.1'
     published: '2026-09-17'
     severity: high

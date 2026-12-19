@@ -3,7 +3,7 @@ composer:
   - amasty/module-pixel-core
 update_url: 'https://amasty.com/tik-tok-pixel-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0216
+  - id: 5c91be95-919e-5166-a844-7822bf0ffcd1
     title: 'Amasty_PixelCore vulnerability, fixed in 1.1.2'
     published: '2026-10-19'
     severity: high

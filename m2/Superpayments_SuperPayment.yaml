@@ -3,7 +3,7 @@ composer:
   - superpayments/superpayment
 update_url: 'https://github.com/superpayments/magento-plugin-public'
 advisories:
-  - id: MVD-2026-0410
+  - id: 9d13b039-7df4-5b34-9d5f-1f206002c85c
     title: 'Missing order ownership check in GraphQL payment cancellations'
     published: '2026-12-11'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L'

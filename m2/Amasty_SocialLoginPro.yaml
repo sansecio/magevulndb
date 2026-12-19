@@ -3,7 +3,7 @@ composer:
   - amasty/module-social-login-pro
 update_url: 'https://amasty.com/social-login-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0033
+  - id: 743d964a-0238-5b1e-8e22-cf7d44b5b464
     title: 'Amasty_SocialLoginPro vulnerability, fixed in 2.1.0'
     published: '2026-07-02'
     severity: medium

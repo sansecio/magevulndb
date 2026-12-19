@@ -1,7 +1,7 @@
 module: WeltPixel_AdvancedWishlist
 update_url: 'https://docs.weltpixel.com/AdvancedWishlist/User-Guide-WeltPixel-AdvancedWishlist.html'
 advisories:
-  - id: MVD-2026-0106
+  - id: 2aaea693-9acb-5704-a9d7-37ac3f8e93b0
     title: 'Unauthorized access to other customers’ private wishlists'
     published: '2026-09-17'
     severity: medium

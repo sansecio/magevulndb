@@ -1,7 +1,7 @@
 module: Amasty_RequestQuoteLite
 update_url: 'https://amasty.com/request-a-quote-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0019
+  - id: 1b9a4ba9-5082-5c78-a677-a662358c2f54
     title: 'Amasty_RequestQuoteLite vulnerability, fixed in 2.13.4'
     published: '2026-07-01'
     severity: medium

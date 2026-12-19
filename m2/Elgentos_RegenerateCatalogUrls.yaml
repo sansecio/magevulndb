@@ -3,9 +3,10 @@ composer:
   - elgentos/regenerate-catalog-urls
 update_url: 'https://github.com/elgentos/magento2-regenerate-catalog-urls/releases/tag/0.4.10'
 advisories:
-  - id: MVD-2026-0266
+  - id: e9256df3-225a-5358-85bd-79c572749226
     title: 'Missing role checks for catalog URL regeneration'
     published: '2026-11-27'
+    ghsa: GHSA-3638-7rg3-q5xf
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
     reference: 'https://github.com/elgentos/magento2-regenerate-catalog-urls/security/advisories/GHSA-3638-7rg3-q5xf'
     affected: '<0.4.10'

@@ -3,7 +3,7 @@ composer:
   - amasty/module-search-rate-limiter
 update_url: 'https://amasty.com/advanced-search-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0195
+  - id: 9ceaebdc-c614-5810-9cf6-72ae35943bd1
     title: 'Amasty_SearchRateLimiter vulnerability, fixed in 1.0.2'
     published: '2026-10-03'
     severity: high

@@ -1,7 +1,7 @@
 module: Mgt_DeveloperToolbar
 update_url: 'https://www.mgt.io/docs/mgt-developer-toolbar/magento2/installation'
 advisories:
-  - id: MVD-2025-0013
+  - id: 7029092e-1cff-5cd2-87f7-24507c1d95cd
     title: 'Mgt_DeveloperToolbar vulnerability, fixed in 1.0.5'
     published: '2025-12-16'
     severity: critical

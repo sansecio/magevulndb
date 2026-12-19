@@ -1,7 +1,7 @@
 module: WeltPixel_GoogleAutomatedDiscounts
 update_url: 'https://docs.weltpixel.com/GoogleAutomatedDiscounts/User-Guide-WeltPixel-Google-Automated-Discounts.html'
 advisories:
-  - id: MVD-2026-0128
+  - id: 25b2448b-76d5-5fde-8eb4-e87e9628845d
     title: 'Discount tokens reusable across products at checkout'
     published: '2026-09-17'
     severity: high

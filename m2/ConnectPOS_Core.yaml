@@ -1,6 +1,6 @@
 module: ConnectPOS_Core
 advisories:
-  - id: MVD-2023-0001
+  - id: 7ff1d98f-ed6f-52f3-8920-a9deda603211
     title: 'Unauthenticated access to logs, reports and configuration data'
     published: '2023-09-06'
     # The reporter dates the exposed debug APIs to 23.01.07.

@@ -3,12 +3,12 @@ composer:
   - aheadworks/module-email-templates
 update_url: 'https://aheadworks.com/email-templates-for-magento-2'
 advisories:
-  - id: MVD-2026-0368
+  - id: 7f617bfa-b070-5ecc-8840-ebaad7f955bd
     title: 'Security issues in ZIP archive imports, email template rendering and attachment management'
     published: '2026-09-04'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'
     affected: '<1.0.1'
-  - id: MVD-2026-0369
+  - id: d75ee753-b8a3-5152-b31a-8c32767f96eb
     title: 'Security issue in email template rendering'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'

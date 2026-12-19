@@ -1,7 +1,7 @@
 module: Webkul_OrderApproval
 update_url: 'https://store.webkul.com/magento2-order-approval.html'
 advisories:
-  - id: MVD-2025-0011
+  - id: ea9385fa-cd90-5ed7-88cf-4ccc01670c01
     title: 'Unauthenticated disclosure of order data via GraphQL'
     published: '2025-11-20'
     severity: high

@@ -1,7 +1,7 @@
 module: WeltPixel_Quickview
 update_url: 'https://docs.weltpixel.com/QuickViewAjaxCart/User-Guide-WeltPixel-Quick-View-Ajax-Cart-Magento2.html'
 advisories:
-  - id: MVD-2026-0143
+  - id: 5e6b145c-41b1-5b71-9243-48bca0a639a5
     title: 'Stored XSS through custom messages and styles'
     published: '2026-09-17'
     severity: medium

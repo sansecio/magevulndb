@@ -2,7 +2,7 @@ module: Amasty_Adminbookmarks
 unconfirmed: true
 update_url: 'https://amasty.com/magento-admin-bookmarks-for-magento-2.html'
 advisories:
-  - id: MVD-2019-0021
+  - id: d23227aa-52ae-5f9d-be05-b247bef13e1f
     title: 'Amasty_Adminbookmarks vulnerability, fixed in 1.0.5'
     published: '2019-06-17'
     affected: '<1.0.5'

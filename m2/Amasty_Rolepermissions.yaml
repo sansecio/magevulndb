@@ -3,7 +3,7 @@ composer:
   - amasty/module-advanced-permissions
 update_url: 'https://amasty.com/advanced-permissions-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0426
+  - id: f745cabe-67c5-5d5a-9810-97a29834db19
     title: 'Admins can remove restrictions from their own role and access sites outside their assigned scope'
     published: '2026-12-18'
     severity: high

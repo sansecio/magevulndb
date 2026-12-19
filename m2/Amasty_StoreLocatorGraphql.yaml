@@ -3,7 +3,7 @@ composer:
   - amasty/module-store-locator-graphql
 update_url: 'https://amasty.com/store-locator-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0436
+  - id: 8373735a-edf6-5481-8c6e-31fb2721dcce
     title: 'Public Store Locator reviews expose customer IDs through GraphQL'
     published: '2026-12-18'
     severity: high

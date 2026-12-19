@@ -3,7 +3,7 @@ composer:
   - amasty/module-customer-attributes
 update_url: 'https://amasty.com/customer-attributes-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0219
+  - id: 12f7fe3b-837b-57b4-b63d-bf976739761f
     title: 'Amasty_CustomerAttributes vulnerability, fixed in 2.6.4'
     published: '2026-11-01'
     severity: high

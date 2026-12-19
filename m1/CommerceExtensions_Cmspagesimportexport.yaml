@@ -1,7 +1,7 @@
 module: CommerceExtensions_Cmspagesimportexport
 update_url: 'https://www.commerceextensions.com/bulk-import-export-bulk-cms-pages-csv-xml.html'
 advisories:
-  - id: MVD-2019-0010
+  - id: 3d72138c-9af6-5aa3-80dc-ab18589d74ab
     title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high

@@ -3,9 +3,10 @@ composer:
   - multisafepay/magento2-graphql
 update_url: 'https://github.com/MultiSafepay/magento2-graphql'
 advisories:
-  - id: MVD-2026-0285
+  - id: d8d59861-09d3-5cea-ba35-f8c46b343611
     title: 'Missing cart ownership checks in GraphQL payment requests'
     published: '2026-12-03'
+    ghsa: GHSA-rr4w-pm2p-3gm8
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N'
     reference: 'https://github.com/MultiSafepay/magento2-graphql/security/advisories/GHSA-rr4w-pm2p-3gm8'
     affected: '>=3.4.0,<4.2.1'

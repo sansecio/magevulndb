@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-ca
 update_url: 'https://aheadworks.com/company-accounts-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0356
+  - id: b0849436-4d82-53eb-b742-8e2a59dcb296
     title: 'Insufficient access control for company data'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'

@@ -1,7 +1,7 @@
 module: WeltPixel_OwlCarouselSlider
 update_url: 'https://docs.weltpixel.com/OWLCarouselSlider/User-Guide-WeltPixel-Banner-Slider-OWL-Carousel-Magento2.html'
 advisories:
-  - id: MVD-2026-0138
+  - id: af2ccbb0-13f5-58af-bd76-7da9785acaf2
     title: 'Stored XSS through banner fields'
     published: '2026-09-17'
     severity: medium

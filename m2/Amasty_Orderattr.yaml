@@ -3,10 +3,11 @@ composer:
   - amasty/orderattr
 update_url: 'https://amasty.com/order-attributes-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0003
+  - id: bd34adc9-8b03-5bca-8d31-bbbed8933abe
     title: 'Amasty_Orderattr vulnerability, fixed in 4.0.0'
     published: '2026-06-12'
     cve: CVE-2026-53787
+    ghsa: GHSA-mgg8-gq8g-gq88
     known_exploited: true
     reference: 'https://sansec.io/research/amasty-order-attributes-file-upload'
     affected: '<4.0.0'

@@ -3,7 +3,7 @@ composer:
   - amasty/module-storelocator-subscription-functionality
 update_url: 'https://amasty.com/store-locator-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0434
+  - id: e90ca7da-1021-5315-a04a-e2254dd1e6fa
     title: 'Stored XSS and insufficient access controls in Store Locator'
     published: '2026-12-18'
     severity: high

@@ -1,7 +1,7 @@
 module: CommerceExtensions_Categoriesimportexport
 update_url: 'https://www.commerceextensions.com/magento-bulk-categories-import-export-csv-xml.html'
 advisories:
-  - id: MVD-2019-0009
+  - id: b1e2954e-439b-5adc-bbaa-7adf61e23e3c
     title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-03-27'
     severity: high

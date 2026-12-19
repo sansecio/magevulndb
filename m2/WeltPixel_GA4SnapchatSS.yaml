@@ -1,7 +1,7 @@
 module: WeltPixel_GA4SnapchatSS
 update_url: 'https://docs.weltpixel.com/SnapchatAddon/User-Guide-WeltPixel-Snapchat-Addon.html'
 advisories:
-  - id: MVD-2026-0125
+  - id: 5faa0131-052e-5268-a859-e17efbef891c
     title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
     published: '2026-09-17'
     severity: medium

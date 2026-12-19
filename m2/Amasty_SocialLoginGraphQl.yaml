@@ -3,7 +3,7 @@ composer:
   - amasty/social-login-graphql
 update_url: 'https://amasty.com/social-login-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0197
+  - id: b13053b0-f8a8-55c1-846f-0aacb14ac10d
     title: 'Amasty_SocialLoginGraphQl vulnerability, fixed in 1.0.6'
     published: '2026-10-03'
     severity: medium

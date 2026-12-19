@@ -1,7 +1,7 @@
 module: WeltPixel_RecentlyViewedBar
 update_url: 'https://docs.weltpixel.com/RecentlyViewed/User-Guide-WeltPixel-Recently-Viewed-Magento2.html'
 advisories:
-  - id: MVD-2026-0144
+  - id: 4c66af06-7c6a-5a7f-b7c4-713ceaf53afa
     title: 'Unescaped label, tooltip and product data in the recently viewed bar'
     published: '2026-09-17'
     severity: medium

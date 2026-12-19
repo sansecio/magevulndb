@@ -1,7 +1,7 @@
 module: CommerceExtensions_Orderimportexport
 update_url: 'https://www.commerceextensions.com/magento-import-export-orders-to-csv.html'
 advisories:
-  - id: MVD-2019-0013
+  - id: 9d6f8750-7143-5891-8dbd-31cb1e13bde2
     title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high

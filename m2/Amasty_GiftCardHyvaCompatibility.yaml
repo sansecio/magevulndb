@@ -3,7 +3,7 @@ composer:
   - amasty/module-giftcard-hyva-compatibility
 update_url: 'https://amasty.com/gift-card-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0425
+  - id: f5e030d6-2c1e-5c86-9749-d34955744e1e
     title: 'HTML injection through custom images in the Hyvä gift card email preview'
     published: '2026-12-18'
     severity: high

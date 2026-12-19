@@ -4,7 +4,7 @@ composer:
 update_url: 'https://github.com/outeredge/magento-layout-module'
 notes: 'Use the installed Composer version. Even fixed releases declare 1.0.4 in module.xml.'
 advisories:
-  - id: MVD-2026-0272
+  - id: a6e41868-e1bd-5694-8693-6c79b630f6ab
     title: 'SQL injection in layout group management'
     published: '2026-11-26'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'

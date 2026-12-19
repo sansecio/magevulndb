@@ -1,7 +1,7 @@
 module: Made_Cache
 update_url: 'https://github.com/madepeople/Made_Cache'
 advisories:
-  - id: MVD-2018-0022
+  - id: be7b77dc-ba80-5d1a-817b-acba45967547
     title: 'PHP object injection in ESI block parameters'
     published: '2018-12-05'
     severity: high

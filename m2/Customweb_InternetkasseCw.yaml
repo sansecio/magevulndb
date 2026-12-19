@@ -1,6 +1,6 @@
 module: Customweb_InternetkasseCw
 advisories:
-  - id: MVD-2021-0002
+  - id: 708976e5-5750-5abc-9429-4b7f5d6ad325
     title: 'Potential information disclosure in the payment extension'
     published: '2021-01-14'
     severity: low

@@ -3,7 +3,7 @@ composer:
   - tradetracker-com/magento2
 update_url: 'https://github.com/tradetracker-com/magento2/releases/tag/v1.10.1'
 advisories:
-  - id: MVD-2026-0303
+  - id: 2ddef667-d063-58cd-90f6-cfcce05b3b15
     title: 'Cleartext transmission exposes TradeTracker credentials'
     published: '2026-12-09'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N'

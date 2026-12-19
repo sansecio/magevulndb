@@ -1,7 +1,7 @@
 module: Afterpay_Afterpay
 update_url: 'https://github.com/afterpay/afterpay-magento-2/releases/tag/v5.4.7'
 advisories:
-  - id: MVD-2026-0227
+  - id: 4d89ce3b-12fe-55b5-ad89-b99a11c9a387
     title: 'Public exposure of checkout contact and address data'
     published: '2026-11-09'
     severity: high

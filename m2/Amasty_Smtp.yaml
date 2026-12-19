@@ -3,7 +3,7 @@ composer:
   - amasty/smtp
 update_url: 'https://amasty.com/smtp-email-settings-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0103
+  - id: d8d93cab-7a53-500c-bbae-24dfcff306ea
     title: 'Amasty_Smtp vulnerability, fixed in 2.3.4'
     published: '2026-08-25'
     severity: high

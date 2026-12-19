@@ -1,7 +1,7 @@
 module: Amasty_Promo
 update_url: 'https://amasty.com/promo-banners.html'
 advisories:
-  - id: MVD-2018-0056
+  - id: db5cf25e-c5cd-5b79-b9c9-bbc20746a19f
     title: 'Amasty_Promo vulnerability, fixed in 1.3.7'
     published: '2018-12-11'
     reference: 'https://web.archive.org/web/20191113205904/https://amasty.com/promo-banners.html'

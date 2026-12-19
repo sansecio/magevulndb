@@ -1,7 +1,7 @@
 module: AW_Blog
 update_url: 'https://ecommerce.aheadworks.com/magento-extensions/blog.html'
 advisories:
-  - id: MVD-2018-0006
+  - id: 9a1c7cbd-b6f5-5991-a308-19e625b1e4b0
     title: 'SQL injection in Blog'
     published: '2018-12-05'
     severity: high

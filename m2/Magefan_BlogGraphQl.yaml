@@ -3,7 +3,7 @@ composer:
   - magefan/module-blog-graph-ql
 update_url: 'https://github.com/magefan/module-blog-graph-ql/releases/tag/2.3.1'
 advisories:
-  - id: MVD-2026-0261
+  - id: f0425f7a-1a72-577e-bf35-ec8c58ba8904
     title: 'Disclosure of scheduled posts and posts from other store views'
     published: '2026-11-24'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'

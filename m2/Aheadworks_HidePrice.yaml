@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-hide-price
 update_url: 'https://aheadworks.com/hide-price-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0378
+  - id: b86c4a06-e240-5c62-a3e4-2e956f0f3b2f
     title: 'Insufficient access control in the public API exposes product configuration'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'

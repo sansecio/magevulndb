@@ -1,7 +1,7 @@
 module: EM_Ajaxcart
 update_url: 'https://www.emthemes.com/em-ajaxcart.html'
 advisories:
-  - id: MVD-2018-0012
+  - id: 7b226101-3444-5cc6-b330-8a4dc7be221f
     title: 'SQL injection in Ajaxcart'
     published: '2018-12-05'
     severity: high

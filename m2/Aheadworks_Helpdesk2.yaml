@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-helpdesk
 update_url: 'https://aheadworks.com/help-desk-ultimate-magento-2'
 advisories:
-  - id: MVD-2026-0377
+  - id: 2d488341-3670-5fbb-870d-b4d32e5fdac2
     title: 'Security issues in API endpoints, guest access, file uploads, redirects and admin permissions'
     published: '2026-09-04'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'

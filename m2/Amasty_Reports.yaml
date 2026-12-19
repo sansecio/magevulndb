@@ -3,7 +3,7 @@ composer:
   - amasty/module-advanced-reports
 update_url: 'https://amasty.com/advanced-reports-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0068
+  - id: f08f9f18-22de-513b-a4c0-dfe0dfc0a911
     title: 'Amasty_Reports vulnerability, fixed in 1.11.1'
     published: '2026-08-07'
     severity: high

@@ -3,7 +3,7 @@ composer:
   - amasty/geoip
 update_url: 'https://amasty.com/geo-ip-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0053
+  - id: a657a1fa-67b7-5f9e-8904-ee0ec54be372
     title: 'Amasty_Geoip vulnerability, fixed in 1.7.4'
     published: '2026-08-07'
     severity: high

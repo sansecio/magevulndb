@@ -43,10 +43,11 @@
       "required": ["id", "title", "published", "affected"],
       "dependencies": {"cvss": {"properties": {"severity": false}}},
       "properties": {
-        "id": {"description": "Stable, never reused.", "type": "string", "pattern": "^MVD-[0-9]{4}-[0-9]{4,}$"},
+        "id": {"description": "UUIDv5 generated once from platform, module and original title. Never change or reuse it.", "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
         "title": {"type": "string", "minLength": 1},
         "published": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
-        "cve": {"type": "string", "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"},
+        "cve": {"description": "Common Vulnerabilities and Exposures ID.", "type": "string", "pattern": "^CVE-[0-9]{4}-[0-9]{4,}$"},
+        "ghsa": {"description": "GitHub Security Advisory ID.", "type": "string", "pattern": "^GHSA-[23456789cfghjmpqrvwx]{4}-[23456789cfghjmpqrvwx]{4}-[23456789cfghjmpqrvwx]{4}$"},
         "cvss": {"description": "Full CVSS 3.1 or 4.0 vector, when available.", "type": "string", "pattern": "^CVSS:(3\\.1|4\\.0)/"},
         "severity": {"description": "Published or assessed severity when there is no CVSS vector. Omit if unknown.", "enum": ["low", "medium", "high", "critical"]},
         "access": {

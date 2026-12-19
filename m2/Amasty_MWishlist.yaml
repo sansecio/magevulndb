@@ -3,7 +3,7 @@ composer:
   - amasty/module-multiple-wishlist
 update_url: 'https://amasty.com/multiple-wishlist-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0075
+  - id: 12114080-4b47-5f8e-b440-26422375855d
     title: 'Amasty_MWishlist vulnerability, fixed in 2.2.2'
     published: '2026-08-07'
     severity: high

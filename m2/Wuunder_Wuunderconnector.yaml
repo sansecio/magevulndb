@@ -1,7 +1,7 @@
 module: Wuunder_Wuunderconnector
 update_url: 'https://github.com/wuunder/wuunder-webshopplugin-magento2/releases'
 advisories:
-  - id: MVD-2020-0009
+  - id: 9fae0335-9bf6-536e-bd25-f345068e9142
     title: 'SQL injection in the parcel shop controller'
     published: '2020-07-09'
     severity: high

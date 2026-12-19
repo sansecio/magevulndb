@@ -1,7 +1,7 @@
 module: Amasty_RecurringPayments
 update_url: 'https://amasty.com/subscriptions-recurring-payments-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0062
+  - id: 2ec9c3e2-5251-5594-8ee2-c1d4a3363ffb
     title: 'Amasty_RecurringPayments vulnerability, fixed in 2.5.0'
     published: '2026-08-07'
     severity: high

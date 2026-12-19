@@ -5,7 +5,7 @@ update_url: 'https://github.com/squeezely/magento2-hyva-plugin'
 abandoned: true
 notes: 'Spotler archived this package and does not plan a fix.'
 advisories:
-  - id: MVD-2026-0408
+  - id: 5ed5cb61-a828-53d7-833c-c3292272348c
     title: 'Cross-site scripting in the Squeezely Hyvä integration'
     published: '2026-12-15'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N'

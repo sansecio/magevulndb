@@ -3,7 +3,7 @@ composer:
   - amasty/module-ai-content-translator
 update_url: 'https://amasty.com/chatgpt-ai-content-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0158
+  - id: 929a5d11-6aba-53a4-9ffc-58f7b0d0fc90
     title: 'Amasty_AiContentTranslator vulnerability, fixed in 1.0.2'
     published: '2026-09-17'
     severity: high

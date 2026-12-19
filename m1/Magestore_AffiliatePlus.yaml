@@ -1,7 +1,7 @@
 module: Magestore_AffiliatePlus
 update_url: 'https://www.magestore.com/affiliateplus.html'
 advisories:
-  - id: MVD-2019-0001
+  - id: 011759cd-4291-59ef-acb3-eb31d74afb6f
     title: 'Reflected XSS and SQL error disclosure in affiliate search'
     published: '2019-01-17'
     severity: medium

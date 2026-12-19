@@ -1,7 +1,7 @@
 module: Wyomind_Elasticsearch
 update_url: 'https://www.wyomind.com/elastic-search-magento.html'
 advisories:
-  - id: MVD-2020-0010
+  - id: f4653061-2306-5c69-8108-e3d3ae3c62fc
     title: 'Cross-site scripting in Elasticsearch'
     published: '2020-07-22'
     severity: medium

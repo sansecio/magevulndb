@@ -3,13 +3,13 @@ composer:
   - amasty/adminactionslog
 update_url: 'https://amasty.com/admin-actions-log-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0179
+  - id: 947e3a15-a837-528c-99d8-321c12218ab6
     title: 'Amasty_AdminActionsLog vulnerability, fixed in 2.8.1'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.8.1'
-  - id: MVD-2026-0432
+  - id: 8cf06fdb-32ef-5bc2-b655-c79827b8a987
     title: 'SQL injection through product SKUs exposes the admin action log to admins without log access'
     published: '2026-12-18'
     severity: high

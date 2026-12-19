@@ -3,7 +3,7 @@ composer:
   - amasty/module-stripe-hyva
 update_url: 'https://amasty.com/app-for-payments-with-stripe-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0200
+  - id: f4252239-5861-574c-9948-7ec0d6761065
     title: 'Amasty_StripeHyva vulnerability, fixed in 1.0.3'
     published: '2026-10-03'
     severity: critical

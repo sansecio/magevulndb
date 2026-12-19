@@ -1,7 +1,7 @@
 module: AW_Followupemail
 update_url: 'https://ecommerce.aheadworks.com/magento-extensions/follow-up-email.html'
 advisories:
-  - id: MVD-2018-0007
+  - id: 5fe4a2a8-2d7f-5fbd-95b2-c64f626d2b0e
     title: 'File disclosure and creation via email controllers'
     published: '2018-12-05'
     # Aheadworks identifies 3.5.8 as the first affected release.

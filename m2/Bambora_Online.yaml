@@ -4,13 +4,13 @@ composer:
 update_url: 'https://github.com/bambora/checkout-magento-v2.x'
 notes: 'Before upgrading, configure the same MD5 key in every Magento store view and in Worldline.'
 advisories:
-  - id: MVD-2026-0335
+  - id: 7dfb967f-570e-5a97-89db-c7496455b637
     title: 'Unauthorized access to orders belonging to other customers'
     published: '2026-12-09'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N'
     reference: 'https://github.com/bambora/checkout-magento-v2.x/blob/v5.0.0/CHANGELOG.md'
     affected: '<5.0.0'
-  - id: MVD-2026-0336
+  - id: 7664d9a9-8b4c-5a7b-ae7a-ea9bcefd24f0
     title: 'Improper authorization of payment actions'
     published: '2026-12-09'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:L'

@@ -3,7 +3,7 @@ update_url: 'https://aheadworks.com/payment-and-shipping-restrictions-extension-
 version_scheme: nonstandard
 notes: 'The affected range uses the version of the Payment and Shipping Restrictions pack, which may not match the module version.'
 advisories:
-  - id: MVD-2026-0403
+  - id: 6ab3c745-44f2-5f6c-91b5-bb927570f93b
     title: 'Public API access to shipping restriction rules'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/payment-and-shipping-restrictions-extension-for-magento-2#changelog'

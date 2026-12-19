@@ -1,7 +1,7 @@
 module: WeltPixel_CustomHeader
 update_url: 'https://docs.weltpixel.com/PearlTheme/User-Guide-WeltPixel-Pearl-Theme-Magento2.html#change-log'
 advisories:
-  - id: MVD-2026-0113
+  - id: 97324839-7419-51db-ad63-b432742fc32c
     title: 'Stored XSS through custom header configuration'
     published: '2026-09-17'
     severity: medium

@@ -3,7 +3,7 @@ composer:
   - amasty/module-prot-hyva
 update_url: 'https://amasty.com/custom-product-option-templates-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0345
+  - id: eae2b88a-a65d-51f4-a53a-aa6afdb5358a
     title: 'Amasty_ProtHyva vulnerability, fixed in 1.1.1'
     published: '2026-08-07'
     severity: high

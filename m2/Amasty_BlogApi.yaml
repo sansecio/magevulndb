@@ -3,7 +3,7 @@ composer:
   - amasty/module-blog-api
 update_url: 'https://amasty.com/blog-pro-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0206
+  - id: f2faea77-9c5d-55ed-8dd5-87c2c97c57fe
     title: 'Amasty_BlogApi vulnerability, fixed in 1.0.2'
     published: '2026-10-05'
     severity: high

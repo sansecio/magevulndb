@@ -3,7 +3,7 @@ composer:
   - amasty/module-page-speed-tools
 update_url: 'https://amasty.com/google-page-speed-optimizer-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0215
+  - id: e008d44e-7cf0-5165-9444-1535aa9f659f
     title: 'Amasty_PageSpeedTools vulnerability, fixed in 2.2.1'
     published: '2026-10-19'
     severity: high

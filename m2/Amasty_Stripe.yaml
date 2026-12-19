@@ -3,13 +3,13 @@ composer:
   - amasty/module-stripe
 update_url: 'https://amasty.com/app-for-payments-with-stripe-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0078
+  - id: 2a504808-9adc-5485-acd6-db07e9a825bd
     title: 'Amasty_Stripe vulnerability, fixed in 3.3.2'
     published: '2026-08-07'
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<3.3.2'
-  - id: MVD-2026-0417
+  - id: df6799be-f552-56d1-93f8-e44f438e5e41
     title: 'Missing rate limits on Stripe PaymentIntents allow card testing at checkout'
     published: '2026-12-18'
     severity: high

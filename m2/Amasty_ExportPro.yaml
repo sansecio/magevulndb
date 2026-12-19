@@ -3,13 +3,13 @@ composer:
   - amasty/module-export-pro
 update_url: 'https://amasty.com/export-orders-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0051
+  - id: 18a92a66-bf2f-5397-8a94-15fa789143a7
     title: 'Amasty_ExportPro vulnerability, fixed in 2.2.2'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.2.2'
-  - id: MVD-2026-0429
+  - id: e0f2343f-43e7-59f2-8522-aed35a3e71fa
     title: 'Server file disclosure and SSRF in Amasty Import and Export'
     published: '2026-12-18'
     severity: high

@@ -1,7 +1,7 @@
 module: Magmi
 update_url: 'http://wiki.magmi.org/index.php?title=Magmi_Wiki'
 advisories:
-  - id: MVD-2018-0024
+  - id: 474d345b-ffa8-5895-8421-0fe251ebbae1
     title: 'Missing authentication on the importer interface'
     published: '2018-12-05'
     severity: high

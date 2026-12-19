@@ -3,7 +3,7 @@ composer:
   - amasty/module-pre-order-hyva-compatibility
 update_url: 'https://amasty.com/pre-order-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0173
+  - id: aaef2fdb-83f0-51b1-9b58-0dc7e31bd342
     title: 'Amasty_PreOrderHyvaCompatibility vulnerability, fixed in 1.1.2'
     published: '2026-09-17'
     severity: high

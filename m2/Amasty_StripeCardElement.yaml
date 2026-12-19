@@ -3,7 +3,7 @@ composer:
   - amasty/module-stripe-card-element
 update_url: 'https://amasty.com/app-for-payments-with-stripe-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0199
+  - id: 6a922825-890e-51c9-a4e3-d177692712c6
     title: 'Amasty_StripeCardElement vulnerability, fixed in 1.0.4'
     published: '2026-10-03'
     severity: critical

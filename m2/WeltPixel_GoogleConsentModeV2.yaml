@@ -1,7 +1,7 @@
 module: WeltPixel_GoogleConsentModeV2
 update_url: 'https://docs.weltpixel.com/GoogleConsentModeV2/User-Guide-WeltPixel-Google-Consent-Mode-V2.html'
 advisories:
-  - id: MVD-2026-0130
+  - id: 95646a80-409d-5530-80bc-1e18ad47899c
     title: 'Stored XSS through the consent description'
     published: '2026-09-17'
     severity: medium

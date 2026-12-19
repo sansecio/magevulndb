@@ -1,7 +1,7 @@
 module: WeltPixel_GA4PinterestSS
 update_url: 'https://docs.weltpixel.com/PinterestAddon/User-Guide-WeltPixel-Pinterest-Addon.html'
 advisories:
-  - id: MVD-2026-0123
+  - id: 8dd6f374-3a37-554b-8720-be721c85c084
     title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
     published: '2026-09-17'
     severity: medium

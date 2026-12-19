@@ -3,7 +3,7 @@ composer:
   - amasty/affiliate
 update_url: 'https://amasty.com/affiliate-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0096
+  - id: b3be2b65-eb7a-5ae8-8469-7e6a05bdffc7
     title: 'Amasty_Affiliate vulnerability, fixed in 2.6.2'
     published: '2026-08-25'
     severity: critical

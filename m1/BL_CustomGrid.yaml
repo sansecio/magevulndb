@@ -1,7 +1,7 @@
 module: BL_CustomGrid
 update_url: 'https://github.com/Niko9911/mage-enhanced-admin-grids/releases/tag/0.9.3.0'
 advisories:
-  - id: MVD-2019-0038
+  - id: 6441ae6d-1a0b-58a6-b3b4-59b094f40942
     title: 'BL_CustomGrid vulnerability, fixed in 0.9.3.0'
     published: '2019-08-05'
     known_exploited: true

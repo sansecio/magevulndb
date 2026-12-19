@@ -1,7 +1,7 @@
 module: Mirasvit_Giftr
 update_url: 'https://mirasvit.com/magento-2-extensions/gift-registry.html'
 advisories:
-  - id: MVD-2019-0034
+  - id: 34552ba9-4193-521e-a40c-648980f83af9
     title: 'SQL injection in Gift Registry'
     published: '2019-06-20'
     # The vendor dates the SQL injection to 1.2.11. An earlier release fixed XSS.

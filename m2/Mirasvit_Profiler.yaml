@@ -1,7 +1,7 @@
 module: Mirasvit_Profiler
 update_url: 'https://github.com/mirasvit/module-profiler'
 advisories:
-  - id: MVD-2026-0232
+  - id: 048751c6-f87b-56ec-8c30-58a84fe2cae7
     title: 'Mirasvit_Profiler vulnerability, unpatched'
     published: '2026-11-23'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N'

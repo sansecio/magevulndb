@@ -1,7 +1,7 @@
 module: Amasty_Acart
 update_url: 'https://amasty.com/magento-abandoned-cart-email.html'
 advisories:
-  - id: MVD-2018-0047
+  - id: b0b024e8-ca93-5fbe-82ea-c8e986027dba
     title: 'Amasty_Acart vulnerability, fixed in 1.17.4'
     published: '2018-12-10'
     reference: 'https://amasty.com/magento-abandoned-cart-email.html'

@@ -1,7 +1,7 @@
 module: Raveinfosys_Deleteorder
 update_url: 'https://marketplace.magento.com/raveinfosys-raveinfosys-deleteorder.html'
 advisories:
-  - id: MVD-2019-0036
+  - id: 7740de73-0b34-5aa9-86d2-38a498813491
     title: 'SQL injection in admin order deletion'
     published: '2019-07-15'
     severity: high

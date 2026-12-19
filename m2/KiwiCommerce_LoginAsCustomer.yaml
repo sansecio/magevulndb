@@ -5,14 +5,14 @@ update_url: 'https://github.com/kiwicommerce/magento2-login-as-customer'
 abandoned: true
 notes: 'KiwiCommerce discontinued the extension. Magento includes a separate Login as Customer feature.'
 advisories:
-  - id: MVD-2026-0251
+  - id: ec5eb39a-fd6c-5007-8267-4769600a99f1
     title: 'Unauthorized customer impersonation and audit log deletion'
     published: '2026-11-24'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:N'
     reference: 'https://github.com/sansecio/magevulndb/pull/177'
     credit: 'Lukasz Bajsarowicz'
     affected: '*'
-  - id: MVD-2026-0252
+  - id: 9829d48f-cd75-5d5b-bbf4-09dc338c84a2
     title: 'Improper authentication of pending customer logins'
     published: '2026-11-24'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N'

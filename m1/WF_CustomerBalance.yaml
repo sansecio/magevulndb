@@ -1,6 +1,6 @@
 module: WF_CustomerBalance
 advisories:
-  - id: MVD-2022-0001
+  - id: c7c1e1e2-c0b2-58e5-ae3b-60d09e74bc8a
     title: 'Admin pages load scripts from a re-registered vendor domain'
     published: '2022-01-25'
     severity: high

@@ -3,13 +3,13 @@ composer:
   - amasty/module-stripe-hyva-checkout
 update_url: 'https://amasty.com/app-for-payments-with-stripe-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0201
+  - id: 166a9981-985a-5acb-b2fb-240317022356
     title: 'Amasty_StripeHyvaCheckout vulnerability, fixed in 1.0.4'
     published: '2026-10-03'
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<1.0.4'
-  - id: MVD-2026-0418
+  - id: c56006db-369f-598d-bf18-76ce64cf7511
     title: 'Missing rate limits on Stripe PaymentIntents allow card testing at Hyvä Checkout'
     published: '2026-12-18'
     severity: high

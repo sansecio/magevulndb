@@ -1,7 +1,7 @@
 module: StripeIntegration_Payments
 update_url: 'https://github.com/stripe/stripe-magento2-releases/blob/master/stripe-magento2-4.4.2.tgz'
 advisories:
-  - id: MVD-2020-0008
+  - id: 24cfc1d1-b42c-5f21-b2ec-21aa49ce733e
     title: 'Critical security issue in Stripe payments, fixed in 4.4.2'
     published: '2020-07-09'
     # Stripe published the 4.4.2 fix on 2025-04-11. The original entry dates from an earlier fix.

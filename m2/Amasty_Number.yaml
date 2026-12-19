@@ -3,7 +3,7 @@ composer:
   - amasty/number
 update_url: 'https://amasty.com/custom-order-number-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0057
+  - id: 4f09f51c-3085-52cd-be4a-c9e399c2916b
     title: 'Amasty_Number vulnerability, fixed in 1.2.0'
     published: '2026-08-07'
     severity: high

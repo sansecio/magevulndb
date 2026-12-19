@@ -1,7 +1,7 @@
 module: WeltPixel_AjaxInfiniteScroll
 update_url: 'https://docs.weltpixel.com/AjaxCatalog/User-Guide-Ajax-Catalog-Infinite-Scroll-Magento-2.html'
 advisories:
-  - id: MVD-2026-0107
+  - id: b0f9a786-374e-5465-bc6b-2efd95cd9271
     title: 'Unvalidated canonical URLs and exposed pagination errors'
     published: '2026-09-17'
     severity: medium

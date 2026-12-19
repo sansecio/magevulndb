@@ -3,7 +3,7 @@ composer:
   - amasty/module-xml-google-sitemap
 update_url: 'https://amasty.com/xml-google-sitemap-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0092
+  - id: efa394c7-bb60-5bcc-8337-d5f5eecf3a73
     title: 'Amasty_XmlSitemap vulnerability, fixed in 2.5.0'
     published: '2026-08-13'
     severity: medium

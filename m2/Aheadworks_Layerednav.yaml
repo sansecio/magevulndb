@@ -3,13 +3,13 @@ composer:
   - aheadworks/module-layered-navigation
 update_url: 'https://aheadworks.com/layered-navigation-extension-for-magento-2#changelog'
 advisories:
-  - id: MVD-2022-0003
+  - id: 02f1c322-a1c9-5ef3-a972-173633d118a7
     title: 'Arbitrary code execution affecting Layered Navigation'
     published: '2022-03-15'
     severity: critical
     reference: 'https://github.com/sansecio/magevulndb/issues/93'
     affected: '<2.3.1'
-  - id: MVD-2026-0379
+  - id: b61b1ccf-3493-5642-8d92-284dd2fd2725
     title: 'Unescaped filter labels and swatches, and insufficient CSRF protection'
     published: '2026-09-04'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'

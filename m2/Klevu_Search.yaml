@@ -4,19 +4,19 @@ composer:
 update_url: 'https://github.com/klevu/productsearch'
 notes: 'Use the installed Composer version. The module still reports 2.11.3 in module.xml.'
 advisories:
-  - id: MVD-2026-0341
+  - id: a9f6eb0e-dba7-5133-a776-89cd0f7de2aa
     title: 'Path traversal during index lock cleanup'
     published: '2026-12-14'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H'
     reference: 'https://github.com/klevu/productsearch/releases/tag/3.10.0'
     affected: '<3.10.0'
-  - id: MVD-2026-0342
+  - id: bcaefff7-c672-57de-95c9-353452ef6058
     title: 'Missing authentication for search synchronization'
     published: '2026-12-14'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L'
     reference: 'https://github.com/klevu/productsearch/releases/tag/3.10.0'
     affected: '<3.10.0'
-  - id: MVD-2026-0343
+  - id: af2238f4-96a0-540b-889a-5c4f4f292ac3
     title: 'Missing role checks for search administration'
     published: '2026-12-14'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'

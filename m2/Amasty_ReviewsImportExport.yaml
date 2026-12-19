@@ -3,7 +3,7 @@ composer:
   - amasty/reviews_import_export
 update_url: 'https://amasty.com/import-export-add-on-for-advanced-product-reviews-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0088
+  - id: 27421e3a-3590-5ab4-903b-2371588cf70e
     title: 'Amasty_ReviewsImportExport vulnerability, fixed in 1.1.1'
     published: '2026-08-13'
     severity: low

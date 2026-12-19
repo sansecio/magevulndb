@@ -3,7 +3,7 @@ composer:
   - amasty/shiprestriction
 update_url: 'https://amasty.com/shipping-restrictions-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0089
+  - id: 5aeda052-1e01-51de-9f2c-b5ff90c2b78c
     title: 'Amasty_Shiprestriction vulnerability, fixed in 2.13.1'
     published: '2026-08-13'
     severity: low

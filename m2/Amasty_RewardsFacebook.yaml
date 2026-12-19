@@ -3,7 +3,7 @@ composer:
   - amasty/module-rewards-facebook
 update_url: 'https://amasty.com/reward-points-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0069
+  - id: 02e88844-74fc-520f-93f6-18bbd63bf665
     title: 'Amasty_RewardsFacebook vulnerability, fixed in 1.3.0'
     published: '2026-08-07'
     severity: high

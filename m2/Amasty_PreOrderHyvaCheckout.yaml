@@ -3,7 +3,7 @@ composer:
   - amasty/module-pre-order-hyva-checkout
 update_url: 'https://amasty.com/pre-order-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0172
+  - id: 1c3d7fad-fb51-5872-a321-85260f9113d7
     title: 'Amasty_PreOrderHyvaCheckout vulnerability, fixed in 1.0.3'
     published: '2026-09-17'
     severity: high

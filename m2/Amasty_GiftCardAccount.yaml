@@ -3,7 +3,7 @@ composer:
   - amasty/module-gift-card-account
 update_url: 'https://amasty.com/gift-card-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0054
+  - id: d7d6c41c-f0ac-5e5e-b62d-33358435cd0b
     title: 'Amasty_GiftCardAccount vulnerability, fixed in 1.10.3'
     published: '2026-08-07'
     severity: critical

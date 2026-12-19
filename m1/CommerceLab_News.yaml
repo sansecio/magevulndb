@@ -1,6 +1,6 @@
 module: CommerceLab_News
 advisories:
-  - id: MVD-2019-0005
+  - id: f1b2a1c2-69fe-5686-ab2a-81f6b2b93c8d
     title: 'SQL injection allowing creation of admin accounts'
     published: '2019-03-01'
     severity: high

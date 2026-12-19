@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-customer-attributes
 update_url: 'https://aheadworks.com/customer-attributes-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0363
+  - id: 45b6f719-d913-514d-9835-228e561d8e95
     title: 'Security issues in customer attribute file downloads and attribute value output'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'

@@ -3,7 +3,7 @@ composer:
   - amasty/module-request-a-quote-pro-subscription-package
 update_url: 'https://amasty.com/request-a-quote-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0191
+  - id: bfb583e6-b3bc-5359-b286-ec1ff99e17e0
     title: 'Amasty_RequestAQuoteProSubscriptionPackage vulnerability, fixed in 1.10.0'
     published: '2026-10-03'
     severity: medium

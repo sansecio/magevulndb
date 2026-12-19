@@ -3,7 +3,7 @@ composer:
   - amasty/custom-stock-status-msi
 update_url: 'https://amasty.com/custom-stock-status-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0169
+  - id: bc00e0c0-ac57-5a1f-a449-825ce1d84aea
     title: 'Amasty_CustomStockStatusMsi vulnerability, fixed in 1.0.4'
     published: '2026-09-17'
     severity: high

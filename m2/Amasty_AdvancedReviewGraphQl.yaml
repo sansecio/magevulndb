@@ -3,7 +3,7 @@ composer:
   - amasty/advanced-review-graphql
 update_url: 'https://amasty.com/advanced-product-reviews-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0030
+  - id: 574d67c5-9faf-52c0-8751-bc8168b73178
     title: 'Amasty_AdvancedReviewGraphQl vulnerability, fixed in 1.0.6'
     published: '2026-07-02'
     severity: critical

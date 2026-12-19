@@ -1,7 +1,7 @@
 module: Hyva_Admin
 update_url: 'https://github.com/hyva-themes/magento2-hyva-admin/releases/tag/1.1.29'
 advisories:
-  - id: MVD-2026-0236
+  - id: 61daf7ab-e24e-5524-ba36-c4c0b37a01cc
     title: 'Hyva_Admin vulnerability, fixed in 1.1.29'
     published: '2026-11-27'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N'

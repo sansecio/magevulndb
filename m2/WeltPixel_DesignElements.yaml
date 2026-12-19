@@ -1,7 +1,7 @@
 module: WeltPixel_DesignElements
 update_url: 'https://docs.weltpixel.com/PearlTheme/User-Guide-WeltPixel-Pearl-Theme-Magento2.html#change-log'
 advisories:
-  - id: MVD-2026-0114
+  - id: dccf0fca-4484-5ad3-ae3b-a5736a9673b1
     title: 'User-controlled selection of CMS page scripts and styles'
     published: '2026-09-17'
     severity: medium

@@ -4,13 +4,13 @@ composer:
 update_url: 'https://github.com/Getnet-Brasil/payment-magento/tree/105.0.4'
 notes: 'Merchants using API V2 must register the new callback URL after updating.'
 advisories:
-  - id: MVD-2026-0301
+  - id: 429a3ce1-9cc3-5916-9e73-f3ecbe32a0a3
     title: 'Insufficient verification of Pix and Boleto payment notifications'
     published: '2026-12-08'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N'
     reference: 'https://github.com/Getnet-Brasil/payment-magento/commit/ccbfef03503f30fb91729b560ec981562a008fd4'
     affected: '<105.0.4'
-  - id: MVD-2026-0411
+  - id: 7a431cbf-9e1f-5395-9de5-5bd8dbdc811a
     title: 'Insufficient validation of interest amounts for two-card payments'
     published: '2026-12-08'
     severity: medium

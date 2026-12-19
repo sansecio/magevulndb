@@ -1,7 +1,7 @@
 module: Amasty_RewardPointsLite
 update_url: 'https://amasty.com/reward-points-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0020
+  - id: 959a075e-b7db-53c7-b141-e15224bf56c3
     title: 'Amasty_RewardPointsLite vulnerability, fixed in 2.7.0'
     published: '2026-07-01'
     severity: medium

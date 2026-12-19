@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-nmi
 update_url: 'https://aheadworks.com/catalog/product/view/id/362/s/nmi-payment-extension-for-magento-2/'
 advisories:
-  - id: MVD-2026-0381
+  - id: bc31f028-8131-5ae2-b0c9-4cceacce6eae
     title: 'Security issue in connections to the NMI payment gateway'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'

@@ -1,7 +1,7 @@
 module: WeltPixel_ReviewsWidget
 update_url: 'https://docs.weltpixel.com/CMSProductReviewsWidget/User-Guide-WeltPixel-CMS-Product-Review-Widget-Magento2.html'
 advisories:
-  - id: MVD-2026-0145
+  - id: b87bed4e-9f22-5760-a88d-92046a77bdc5
     title: 'Unvalidated numeric widget settings in markup and inline scripts'
     published: '2026-09-17'
     severity: low

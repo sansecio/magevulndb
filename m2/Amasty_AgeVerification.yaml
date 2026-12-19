@@ -3,7 +3,7 @@ composer:
   - amasty/module-age-verification
 update_url: 'https://amasty.com/age-verification-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0098
+  - id: a10e873d-fd64-50ba-bfc7-a24027cfa61e
     title: 'Amasty_AgeVerification vulnerability, fixed in 1.0.3'
     published: '2026-08-25'
     severity: high

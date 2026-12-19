@@ -1,7 +1,7 @@
 module: Amasty_GeoipRedirect
 update_url: 'https://amasty.com/magento-geoip-redirect.html'
 advisories:
-  - id: MVD-2018-0002
+  - id: 78da088d-621e-53cb-86d1-9df8d98fe138
     title: 'Amasty_GeoipRedirect vulnerability, fixed in 1.0.23'
     published: '2018-12-05'
     reference: 'https://amasty.com/magento-geoip-redirect.html'

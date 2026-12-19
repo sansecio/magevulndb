@@ -3,9 +3,10 @@ composer:
   - smile/module-custom-entity
 update_url: 'https://github.com/Smile-SA/magento2-module-custom-entity'
 advisories:
-  - id: MVD-2026-0256
+  - id: 59b7e8bd-e839-5054-ac3f-04ee9b200ec1
     title: 'Missing role checks for bulk deletion of custom entities'
     published: '2026-11-24'
+    ghsa: GHSA-wfv9-fj98-wjph
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N'
     reference: 'https://github.com/Smile-SA/magento2-module-custom-entity/security/advisories/GHSA-wfv9-fj98-wjph'
     affected: '>=1.3.14,<1.3.16'

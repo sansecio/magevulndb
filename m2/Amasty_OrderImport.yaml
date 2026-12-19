@@ -3,7 +3,7 @@ composer:
   - amasty/module-order-import
 update_url: 'https://amasty.com/import-orders-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0060
+  - id: e15c76db-2272-53f0-a1ed-1d6fcfe02f49
     title: 'Amasty_OrderImport vulnerability, fixed in 2.2.3'
     published: '2026-08-07'
     severity: high

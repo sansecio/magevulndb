@@ -3,7 +3,7 @@ composer:
   - amasty/module-company-account-order-approval-functionality-hyva
 update_url: 'https://amasty.com/b2b-company-account-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0162
+  - id: 128376d3-dc97-58e2-8fa2-08eb76d243dd
     title: 'Amasty_CompanyAccountApprovalHyva vulnerability, fixed in 1.0.4'
     published: '2026-09-17'
     severity: critical

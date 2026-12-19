@@ -3,7 +3,7 @@ composer:
   - amasty/module-recurring-payments-stripe
 update_url: 'https://amasty.com/subscriptions-recurring-payments-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0065
+  - id: c63633c1-bf37-57cd-93a9-e06aa80e2cec
     title: 'Amasty_RecurringStripe vulnerability, fixed in 1.9.3'
     published: '2026-08-07'
     severity: high

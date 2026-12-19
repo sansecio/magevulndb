@@ -1,7 +1,7 @@
 module: WeltPixel_AdvanceCategorySorting
 update_url: 'https://docs.weltpixel.com/AdvanceCategorySorting/User-Guide-WeltPixel-Advance-Category-Sorting-Magento2.html'
 advisories:
-  - id: MVD-2026-0105
+  - id: a242f64c-8078-5739-aa9e-46bd7a562d73
     title: 'Category and search errors from malformed sorting parameters'
     published: '2026-09-17'
     severity: low

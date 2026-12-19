@@ -1,7 +1,7 @@
 module: Webcooking_SimpleBundle
 update_url: 'https://restaurant.web-cooking.net/marketing/magento-simple-bundle.html'
 advisories:
-  - id: MVD-2018-0038
+  - id: 797bcf7f-2aac-56f9-9546-fc5858045149
     title: 'Webcooking_SimpleBundle vulnerability, fixed in 1.6.9'
     published: '2018-12-05'
     known_exploited: true

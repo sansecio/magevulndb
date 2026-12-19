@@ -3,7 +3,7 @@ composer:
   - amasty/xlanding
 update_url: 'https://amasty.com/landing-pages-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0006
+  - id: b6e05303-0880-5787-be48-3dc8be23b7d2
     title: 'Amasty_Xlanding vulnerability, fixed in 2.0.4'
     published: '2026-06-30'
     severity: medium

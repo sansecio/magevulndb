@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-order-attributes
 update_url: 'https://aheadworks.com/order-attributes-for-magento-2'
 advisories:
-  - id: MVD-2026-0383
+  - id: e4b0da55-176b-576a-99df-296723679d0e
     title: 'Insufficient validation of file uploads, attributes and guest carts'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'

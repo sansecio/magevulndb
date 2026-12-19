@@ -1,7 +1,7 @@
 module: Mico_Mupload
 update_url: 'https://www.micosolutions.com/upload-ultimate-for-magento'
 advisories:
-  - id: MVD-2020-0002
+  - id: 77253bcd-1077-5179-a33e-4b835f11142b
     title: 'Mico_Mupload vulnerability, fixed in 2.0.0'
     published: '2020-03-12'
     known_exploited: true

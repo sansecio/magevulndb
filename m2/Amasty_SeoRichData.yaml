@@ -3,7 +3,7 @@ composer:
   - amasty/module-google-rich-snippets
 update_url: 'https://amasty.com/google-rich-snippets-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0041
+  - id: 5677eea3-cca8-5972-88f2-4606e0bde639
     title: 'Amasty_SeoRichData vulnerability, fixed in 1.10.1'
     published: '2026-07-03'
     severity: low

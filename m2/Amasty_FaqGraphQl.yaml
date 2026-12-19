@@ -3,7 +3,7 @@ composer:
   - amasty/module-faq-graphql
 update_url: 'https://amasty.com/faq-and-product-questions-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0185
+  - id: 0698f31f-14b2-5e9b-9623-bba0b3735b1c
     title: 'Amasty_FaqGraphQl vulnerability, fixed in 1.0.7'
     published: '2026-10-03'
     severity: high

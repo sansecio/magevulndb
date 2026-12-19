@@ -3,9 +3,10 @@ composer:
   - smile/module-scoped-eav
 update_url: 'https://github.com/Smile-SA/magento2-module-scoped-eav'
 advisories:
-  - id: MVD-2026-0257
+  - id: a176f882-336e-510a-bd71-b496386130f2
     title: 'Unauthorized changes to scoped attribute settings'
     published: '2026-11-24'
+    ghsa: GHSA-vphw-6xj5-r7g5
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
     reference: 'https://github.com/Smile-SA/magento2-module-scoped-eav/security/advisories/GHSA-vphw-6xj5-r7g5'
     affected: '>=1.0.0,<1.3.10'

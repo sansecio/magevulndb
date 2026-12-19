@@ -3,7 +3,7 @@ composer:
   - amasty/store-credit
 update_url: 'https://amasty.com/store-credit-and-refund-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0043
+  - id: 351b2285-1eac-524d-b3b8-f30622e2c95a
     title: 'Amasty_StoreCredit vulnerability, fixed in 1.5.2'
     published: '2026-07-03'
     severity: low

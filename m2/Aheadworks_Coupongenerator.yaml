@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-coupongenerator
 update_url: 'https://aheadworks.com/coupon-code-generator-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0357
+  - id: c33dd5aa-3aa6-55d9-9838-5044ba497748
     title: 'Missing permission check on coupon generation'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'

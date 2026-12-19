@@ -3,7 +3,7 @@ composer:
   - amasty/module-customer-attributes-hyva-compatibility
 update_url: 'https://amasty.com/customer-attributes-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0220
+  - id: be911382-5f8f-5744-87c6-8efa9329a31c
     title: 'Amasty_CustomerAttributesHyvaCompatibility vulnerability, fixed in 1.0.10'
     published: '2026-11-01'
     severity: high

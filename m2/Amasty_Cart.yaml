@@ -3,7 +3,7 @@ composer:
   - amasty/cart
 update_url: 'https://amasty.com/ajax-shopping-cart-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0012
+  - id: 2214aebf-aabf-5613-a23a-3de48c47e437
     title: 'Amasty_Cart vulnerability, fixed in 1.11.6'
     published: '2026-07-01'
     severity: medium

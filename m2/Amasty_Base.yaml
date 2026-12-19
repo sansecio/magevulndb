@@ -3,7 +3,7 @@ composer:
   - amasty/base
 update_url: 'https://support.amasty.com/portal/en/kb/articles/how-to-proceed-if-i-see-the-message-to-complete-product-verification-please-update-the-amasty-base-extension-to-the-latest-version-in-my-admin-area'
 advisories:
-  - id: MVD-2026-0427
+  - id: cd65a0a5-d018-53db-980c-5859e98ab584
     title: 'Insufficient URL validation in Amasty Base allows SSRF during remote imports'
     published: '2026-12-18'
     severity: high

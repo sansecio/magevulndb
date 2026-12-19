@@ -3,7 +3,7 @@ composer:
   - amasty/module-company-account-quote
 update_url: 'https://amasty.com/request-a-quote-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0164
+  - id: 2b920a07-bbbd-5921-aca7-62ce64704a2d
     title: 'Amasty_CompanyAccountQuote vulnerability, fixed in 1.2.2'
     published: '2026-09-17'
     severity: critical

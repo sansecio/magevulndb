@@ -1,7 +1,7 @@
 module: Ophirah_Qquoteadv
 update_url: 'https://www.cart2quote.com/'
 advisories:
-  - id: MVD-2022-0006
+  - id: d09318a8-943a-5683-821d-af445ad7d9f3
     title: 'Ophirah_Qquoteadv vulnerability, fixed in 5.4.5'
     published: '2022-09-07'
     known_exploited: true

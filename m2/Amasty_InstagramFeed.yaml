@@ -3,7 +3,7 @@ composer:
   - amasty/instagram-feed
 update_url: 'https://amasty.com/instagram-feed-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0100
+  - id: 0a8fde15-4fc1-5a44-a9ad-e9ccb482fe0f
     title: 'Amasty_InstagramFeed vulnerability, fixed in 3.3.0'
     published: '2026-08-25'
     severity: high

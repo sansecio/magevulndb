@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-buildify
 update_url: 'https://aheadworks.com/buildify-for-magento-2'
 advisories:
-  - id: MVD-2026-0355
+  - id: db1aa8a1-80b0-53ee-95fa-a0e9b690b0c5
     title: 'Security issues in preview authentication and widget filter sanitization'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'

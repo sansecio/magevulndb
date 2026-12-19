@@ -3,7 +3,7 @@ composer:
   - amasty/module-store-pickup
 update_url: 'https://amasty.com/store-pickup-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0224
+  - id: 6d89dd0c-c38d-544a-a5b5-c91b3fbd7894
     title: 'Amasty_StorePickup vulnerability, fixed in 1.2.1'
     published: '2026-11-01'
     severity: high

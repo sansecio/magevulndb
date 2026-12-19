@@ -3,7 +3,7 @@ composer:
   - amasty/module-blog-hyva
 update_url: 'https://amasty.com/blog-pro-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0208
+  - id: 2d1eb88f-5a3b-5192-928f-054eae26ba7e
     title: 'Amasty_BlogHyva vulnerability, fixed in 1.5.2'
     published: '2026-10-05'
     severity: high

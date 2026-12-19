@@ -3,7 +3,7 @@ composer:
   - magefan/module-crowdin-integration
 update_url: 'https://github.com/magefan/module-crowdin-integration/releases/tag/2.0.8'
 advisories:
-  - id: MVD-2026-0295
+  - id: c12bdc5a-c789-5e89-8464-2b1a3d9a59c9
     title: 'Unauthorized changes to non-translatable attributes'
     published: '2026-12-07'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N'

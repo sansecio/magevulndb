@@ -1,7 +1,7 @@
 module: CommerceExtensions_Urlrewritesimportexport
 update_url: 'https://www.commerceextensions.com/import-export-bulk-magento-url-rewrites-csv-xml.html'
 advisories:
-  - id: MVD-2019-0018
+  - id: 7560afe1-b803-549f-9bc9-b270413bcda3
     title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high

@@ -1,7 +1,7 @@
 module: CommerceExtensions_Cmsstaticblocksimportexport
 update_url: 'https://www.commerceextensions.com/bulk-import-export-bulk-cms-static-blocks-csv-xml.html'
 advisories:
-  - id: MVD-2019-0011
+  - id: a5d4691f-eb10-5dbf-96e6-286f7237051b
     title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high

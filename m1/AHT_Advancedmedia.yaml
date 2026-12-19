@@ -1,6 +1,6 @@
 module: AHT_Advancedmedia
 advisories:
-  - id: MVD-2022-0007
+  - id: 06319ea4-fa44-5133-aafe-3b62e5236268
     title: 'AHT_Advancedmedia vulnerability, unpatched'
     published: '2022-11-01'
     known_exploited: true

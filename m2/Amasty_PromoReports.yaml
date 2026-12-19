@@ -3,7 +3,7 @@ composer:
   - amasty/promo-reports
 update_url: 'https://amasty.com/free-gift-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0102
+  - id: d5a60323-f4fc-52f9-b43e-f15dc78b1569
     title: 'Amasty_PromoReports vulnerability, fixed in 1.0.4'
     published: '2026-08-25'
     severity: high

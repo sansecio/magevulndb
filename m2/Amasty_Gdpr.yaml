@@ -3,7 +3,7 @@ composer:
   - amasty/module-gdpr
 update_url: 'https://amasty.com/gdpr-for-magento-2.html'
 advisories:
-  - id: MVD-2021-0014
+  - id: 32a7e02e-780f-5693-bfa4-f3bd98054d4e
     title: 'Amasty_Gdpr vulnerability, fixed in 2.15.3'
     published: '2021-04-16'
     severity: critical

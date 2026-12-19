@@ -3,7 +3,7 @@ composer:
   - amasty/module-quote-attributes
 update_url: 'https://amasty.com/request-a-quote-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0175
+  - id: eaa1d279-a73b-5130-a6b4-b70538f8d8e6
     title: 'Amasty_QuoteAttributes vulnerability, fixed in 1.2.1'
     published: '2026-09-17'
     severity: high

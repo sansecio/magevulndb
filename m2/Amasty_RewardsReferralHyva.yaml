@@ -3,7 +3,7 @@ composer:
   - amasty/module-rewards-referral-hyva
 update_url: 'https://amasty.com/reward-points-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0193
+  - id: edc4e9bd-3167-5991-aa0e-17506e1bea10
     title: 'Amasty_RewardsReferralHyva vulnerability, fixed in 1.0.5'
     published: '2026-10-03'
     severity: medium

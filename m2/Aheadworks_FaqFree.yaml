@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-faq-free
 update_url: 'https://aheadworks.com/faq-free-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0373
+  - id: 45d87279-3017-5e8e-8cfb-fcb3abed33a6
     title: 'Stored XSS via the referer URL and missing permission checks'
     published: '2026-12-01'
     severity: medium

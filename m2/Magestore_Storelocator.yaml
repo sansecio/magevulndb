@@ -1,7 +1,7 @@
 module: Magestore_Storelocator
 update_url: 'https://blog.magestore.com/store-locator-extension-patch/'
 advisories:
-  - id: MVD-2019-0031
+  - id: e244a2bf-abb3-5329-9944-f6ac8d1dc376
     title: 'Unauthorized access to sensitive information through Store Locator'
     published: '2019-06-17'
     severity: critical

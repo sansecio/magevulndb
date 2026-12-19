@@ -1,7 +1,7 @@
 module: WeltPixel_ProductFeed
 update_url: 'https://docs.weltpixel.com/ProductFeed/User-Guide-WeltPixel-Product-Feed.html'
 advisories:
-  - id: MVD-2026-0139
+  - id: 6f1a69b9-b6fd-50bc-827b-13c636e8804d
     title: 'Feed files readable and writable outside the feed directory by any admin'
     published: '2026-09-17'
     severity: high

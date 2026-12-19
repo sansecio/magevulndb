@@ -4,15 +4,17 @@ composer:
 update_url: 'https://github.com/yireo/Yireo_AdminSimpleSearchFields'
 abandoned: true
 advisories:
-  - id: MVD-2026-0244
+  - id: 0f581dbc-0970-5466-b5ea-30b5ace1f8ee
     title: 'Unauthenticated access to customer, order and product data'
     published: '2026-11-23'
+    ghsa: GHSA-f852-hxfg-c4m6
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N'
     reference: 'https://github.com/yireo/Yireo_AdminSimpleSearchFields/security/advisories/GHSA-f852-hxfg-c4m6'
     affected: '<1.0.9'
-  - id: MVD-2026-0245
+  - id: 0c1c0182-fb5e-550e-859e-4c7640579a7b
     title: 'Reflected and stored cross-site scripting in admin search and preview labels'
     published: '2026-11-23'
+    ghsa: GHSA-c48c-jw67-wg7j
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N'
     reference: 'https://github.com/yireo/Yireo_AdminSimpleSearchFields/security/advisories/GHSA-c48c-jw67-wg7j'
     affected: '<1.0.9'

@@ -1,7 +1,7 @@
 module: ChannelEngine_Magento2
 update_url: 'https://github.com/channelengine/magento2'
 advisories:
-  - id: MVD-2024-0003
+  - id: 234a7693-6707-5a7c-b44d-077a951dcec8
     title: 'Missing API authorization for price changes'
     published: '2024-12-09'
     severity: high

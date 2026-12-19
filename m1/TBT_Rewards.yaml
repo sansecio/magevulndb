@@ -1,7 +1,7 @@
 module: TBT_Rewards
 update_url: 'https://www.magerewards.com/'
 advisories:
-  - id: MVD-2018-0034
+  - id: 3a79b5c1-94ef-515c-8037-8fe5488d4aab
     title: 'TBT_Rewards vulnerability, fixed in 1.12.1'
     published: '2018-12-05'
     known_exploited: true

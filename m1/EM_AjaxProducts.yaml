@@ -1,7 +1,7 @@
 module: EM_AjaxProducts
 update_url: 'https://www.emthemes.com/free-magento-extensions/ajax-products-load-more-magento-extension.html'
 advisories:
-  - id: MVD-2018-0013
+  - id: d4dbba32-283e-525f-8368-792bf69859b9
     title: 'EM_AjaxProducts vulnerability, fixed in 1.0.0'
     published: '2018-12-05'
     known_exploited: true

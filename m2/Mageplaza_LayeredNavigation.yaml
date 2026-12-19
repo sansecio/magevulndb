@@ -1,7 +1,7 @@
 module: Mageplaza_LayeredNavigation
 update_url: 'https://www.mageplaza.com/magento-2-layered-navigation-extension/'
 advisories:
-  - id: MVD-2019-0030
+  - id: ac4386e7-0cbf-5548-9912-044641149f1c
     title: 'SQL injection in the category ID filter'
     published: '2019-06-17'
     severity: high

@@ -3,7 +3,7 @@ composer:
   - amasty/module-import-export-core
 update_url: 'https://amasty.com/import-and-export-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0083
+  - id: 1d6c269d-2ce0-581d-81f9-d1882b6d56f1
     title: 'Amasty_ImportExportCore vulnerability, fixed in 1.4.4'
     published: '2026-08-13'
     severity: medium

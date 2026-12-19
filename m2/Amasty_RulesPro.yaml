@@ -3,7 +3,7 @@ composer:
   - amasty/module-special-promo-pro
 update_url: 'https://amasty.com/special-promotions-pro-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0029
+  - id: e0e69587-93c1-5cc8-9edb-f8558a93e7d3
     title: 'Amasty_RulesPro vulnerability, fixed in 2.20.1'
     published: '2026-07-01'
     severity: low

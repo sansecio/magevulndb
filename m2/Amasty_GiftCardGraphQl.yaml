@@ -3,7 +3,7 @@ composer:
   - amasty/module-gift-card-graph-ql
 update_url: 'https://amasty.com/gift-card-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0046
+  - id: 35e81de4-5d86-5cb4-8b35-6c25699a3fe0
     title: 'Amasty_GiftCardGraphQl vulnerability, fixed in 1.0.11'
     published: '2026-07-16'
     severity: critical

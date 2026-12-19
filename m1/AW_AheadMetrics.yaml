@@ -1,7 +1,7 @@
 module: AW_AheadMetrics
 abandoned: true
 advisories:
-  - id: MVD-2018-0005
+  - id: 9f6123b7-8039-53aa-aa0d-bc9098e9030f
     title: 'AW_AheadMetrics vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true

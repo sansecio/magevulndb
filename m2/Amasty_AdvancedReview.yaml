@@ -3,7 +3,7 @@ composer:
   - amasty/advanced-review
 update_url: 'https://amasty.com/advanced-product-reviews-for-magento-2.html'
 advisories:
-  - id: MVD-2026-0044
+  - id: 61f369da-dcdb-50da-9705-43e96dd20a01
     title: 'Amasty_AdvancedReview vulnerability, fixed in 1.17.2'
     published: '2026-07-03'
     severity: critical

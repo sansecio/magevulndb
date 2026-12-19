@@ -3,7 +3,7 @@ composer:
   - aheadworks/module-easy-reorder
 update_url: 'https://aheadworks.com/easy-reorder-extension-for-magento-2'
 advisories:
-  - id: MVD-2026-0367
+  - id: edc5a428-7d7f-5a41-bd22-32e7564d7a6f
     title: 'Security issues in reorder actions and order item access through REST and GraphQL'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
