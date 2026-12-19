@@ -1,5 +1,3 @@
-"""Recover the feed UUID before correcting an advisory's platform, module or title."""
-
 import argparse
 from uuid import NAMESPACE_URL, UUID, uuid5
 

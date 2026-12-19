@@ -20,7 +20,7 @@ Edit `m1/<Module_Name>.yaml` or `m2/<Module_Name>.yaml`. Match the registered na
 - Append a new issue under `advisories` with a distinct `title`. Omit `id`. The feed generates a UUIDv5 from the platform (`m1` or `m2`), module name and title. Case matters. Extra whitespace in the title does not distinguish issues.
 - Keep an existing `id`. Before renaming a published issue or moving it to another module or platform, preserve its feed UUID in `id`. If the feed is unavailable and the entry has no `id`, run `python3 scripts/advisory_id.py m2 Vendor_Module 'Original advisory title'` with the original values.
 - Set `published` to the disclosure date. Give a public `reference` or researcher `credit`. Record `cve` and `ghsa` when available. Set `known_exploited: true` only with evidence of exploitation.
-- Quote `affected`. Use `,` for AND and `||` for OR, for example `'>=2.0,<2.3.1 || <1.9.4'`. Use `'*'` only when all versions are affected. If the evidence leaves a boundary unclear, report the gap instead of guessing.
+- Quote `affected`. Use `,` for AND and `||` for OR, for example `'>=2.0,<2.3.1 || <1.9.4'`. Do not use `*`, as that means all versions (so, even versions that might contain a fix for the vulnerability in the future).
 - Use the full CVSS 3.1 or 4.0 vector in `cvss` when available. Omit `severity` and derived scores. For `PR:L`, specify `access` as `customer`, `admin` or `integration`. Omit `access` for `PR:N` and `PR:H`. Without a vector, use a supported `severity` or leave it unset.
 
 ## Verification
