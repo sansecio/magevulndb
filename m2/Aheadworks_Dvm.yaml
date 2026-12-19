@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-dvm
 update_url: 'https://aheadworks.com/purchase-order-and-dropshipping-for-magento-2'
 advisories:
-  - id: eccaeee8-0c21-5f2f-87d7-dad91b55f62e
-    title: 'Security issue in purchase order status and dispatch updates'
+  - title: 'Security issue in purchase order status and dispatch updates'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
     affected: '<1.0.5'

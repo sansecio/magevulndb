@@ -3,8 +3,7 @@ composer:
   - amasty/module-ccpa
 update_url: 'https://amasty.com/california-consumer-privacy-act-for-magento-2.html'
 advisories:
-  - id: b2f95462-631a-5115-bfdc-ba92cff28c4e
-    title: 'Amasty_Ccpa vulnerability, fixed in 1.3.11'
+  - title: 'Amasty_Ccpa vulnerability, fixed in 1.3.11'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

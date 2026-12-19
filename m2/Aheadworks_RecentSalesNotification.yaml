@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-recent-sales-notification
 update_url: 'https://aheadworks.com/recent-sales-notification-for-magento-2'
 advisories:
-  - id: ee0e58d3-1b82-5e8c-8bfe-cfa2c004ca2f
-    title: 'Security issue in storefront notification content'
+  - title: 'Security issue in storefront notification content'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.1.1'

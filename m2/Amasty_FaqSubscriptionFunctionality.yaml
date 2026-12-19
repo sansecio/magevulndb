@@ -3,8 +3,7 @@ composer:
   - amasty/module-faq-subscription-functionality
 update_url: 'https://amasty.com/faq-and-product-questions-for-magento-2.html'
 advisories:
-  - id: f91d1444-7b51-596d-b052-a81093b5ef28
-    title: 'Amasty_FaqSubscriptionFunctionality vulnerability, fixed in 1.2.0'
+  - title: 'Amasty_FaqSubscriptionFunctionality vulnerability, fixed in 1.2.0'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

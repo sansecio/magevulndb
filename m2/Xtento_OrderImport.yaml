@@ -1,8 +1,7 @@
 module: Xtento_OrderImport
 update_url: 'https://www.xtento.com/magento-extensions/magento-order-import-extension.html'
 advisories:
-  - id: 734cd8df-1ebd-5072-a798-61ca26e28fa5
-    title: 'Reflected XSS in the manual import admin page'
+  - title: 'Reflected XSS in the manual import admin page'
     published: '2021-01-14'
     severity: low
     reference: 'https://www.xtento.com/xtcustom/changelog/show/module/Xtento_OrderImport/version/m2'

@@ -3,8 +3,7 @@ composer:
   - amasty/xnotif
 update_url: 'https://amasty.com/out-of-stock-notification-for-magento-2.html'
 advisories:
-  - id: b350bc47-40d1-527a-9450-eaf1b98b8113
-    title: 'Amasty_Xnotif vulnerability, fixed in 1.20.0'
+  - title: 'Amasty_Xnotif vulnerability, fixed in 1.20.0'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

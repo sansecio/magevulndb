@@ -1,7 +1,6 @@
 module: PO_Prescription
 advisories:
-  - id: 7c308ea3-9f59-5243-8d28-87bba8bd55cf
-    title: 'PO_Prescription vulnerability, unpatched'
+  - title: 'PO_Prescription vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true
     uri:

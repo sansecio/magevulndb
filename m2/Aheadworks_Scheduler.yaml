@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-scheduler
 update_url: 'https://aheadworks.com/scheduler-for-magento-2'
 advisories:
-  - id: 72be2e37-771e-5533-a1a5-678437f2979a
-    title: 'Security issues in the conditions builder and the run, revert and duplicate schedule actions'
+  - title: 'Security issues in the conditions builder and the run, revert and duplicate schedule actions'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.0.2'

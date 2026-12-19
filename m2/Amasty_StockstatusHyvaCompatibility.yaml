@@ -3,8 +3,7 @@ composer:
   - amasty/module-stockstatus-hyva-compatibility
 update_url: 'https://amasty.com/custom-stock-status-for-magento-2.html'
 advisories:
-  - id: 9f066c5c-ee17-55e7-a7f7-eaa12da5497e
-    title: 'Amasty_StockstatusHyvaCompatibility vulnerability, fixed in 1.1.0'
+  - title: 'Amasty_StockstatusHyvaCompatibility vulnerability, fixed in 1.1.0'
     published: '2026-09-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

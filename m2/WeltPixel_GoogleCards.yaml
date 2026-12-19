@@ -1,8 +1,7 @@
 module: WeltPixel_GoogleCards
 update_url: 'https://docs.weltpixel.com/RichSnippets/User-Guide-WeltPixel-Rich-Snippets-Schema.html'
 advisories:
-  - id: 59fe6ef0-c0b5-50ab-899f-af370c7edcc0
-    title: 'Unescaped catalog data in structured data and social cards'
+  - title: 'Unescaped catalog data in structured data and social cards'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

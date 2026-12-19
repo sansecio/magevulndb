@@ -1,8 +1,7 @@
 module: Mirasvit_CacheWarmer
 update_url: 'https://mirasvit.com/magento-2-extensions/full-page-cache-warmer.html'
 advisories:
-  - id: fe685267-4586-5ecf-95d8-3af901a2b366
-    title: 'Mirasvit_CacheWarmer vulnerability, fixed in 1.11.12'
+  - title: 'Mirasvit_CacheWarmer vulnerability, fixed in 1.11.12'
     published: '2020-12-02'
     cve: CVE-2026-45247
     ghsa: GHSA-rg8p-9rpg-r32p

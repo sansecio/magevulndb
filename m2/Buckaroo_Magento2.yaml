@@ -1,8 +1,7 @@
 module: Buckaroo_Magento2
 update_url: 'https://github.com/buckaroo-it/Magento2/releases/tag/v2.7.2'
 advisories:
-  - id: fd56dc01-6ccf-58ba-ab14-8d7d9db58eb1
-    title: 'Unescaped output and authorization issues in payment handling'
+  - title: 'Unescaped output and authorization issues in payment handling'
     published: '2026-10-06'
     severity: medium
     reference: 'https://github.com/buckaroo-it/Magento2/releases/tag/v2.7.2'

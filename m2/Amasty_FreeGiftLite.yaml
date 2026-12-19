@@ -3,8 +3,7 @@ composer:
   - amasty/module-free-gift-lite-package
 update_url: 'https://amasty.com/free-gift-for-magento-2.html'
 advisories:
-  - id: 2c2aff84-4148-5f44-a817-f80960b0bdaf
-    title: 'Amasty_FreeGiftLite vulnerability, fixed in 1.8.0'
+  - title: 'Amasty_FreeGiftLite vulnerability, fixed in 1.8.0'
     published: '2026-07-01'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

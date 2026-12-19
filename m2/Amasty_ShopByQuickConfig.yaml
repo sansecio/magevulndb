@@ -3,8 +3,7 @@ composer:
   - amasty/module-shop-by-quick-config
 update_url: 'https://amasty.com/premium-custom-layered-navigation-for-magento-2.html'
 advisories:
-  - id: 7a6c22d3-d2fc-5ed8-91ea-09f315c1f0a9
-    title: 'Amasty_ShopByQuickConfig vulnerability, fixed in 1.1.7'
+  - title: 'Amasty_ShopByQuickConfig vulnerability, fixed in 1.1.7'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

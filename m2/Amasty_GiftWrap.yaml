@@ -3,8 +3,7 @@ composer:
   - amasty/gift-wrap
 update_url: 'https://amasty.com/gift-wrap-for-magento-2.html'
 advisories:
-  - id: ffce96fe-e5ff-51d4-b698-bcdf1616e2ce
-    title: 'Amasty_GiftWrap vulnerability, fixed in 1.7.3'
+  - title: 'Amasty_GiftWrap vulnerability, fixed in 1.7.3'
     published: '2026-11-01'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

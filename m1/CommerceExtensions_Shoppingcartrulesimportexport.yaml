@@ -1,8 +1,7 @@
 module: CommerceExtensions_Shoppingcartrulesimportexport
 update_url: 'https://www.commerceextensions.com/bulk-coupon-codes-shopping-cart-price-rules-import-export.html'
 advisories:
-  - id: e152986c-4409-5edd-abe8-a39e90bfd646
-    title: 'Unauthenticated arbitrary file disclosure through import and export'
+  - title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high
     access: guest

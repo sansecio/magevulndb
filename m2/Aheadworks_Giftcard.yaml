@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-giftcard
 update_url: 'https://aheadworks.com/gift-card-for-magento-2'
 advisories:
-  - id: 28c9f710-07aa-5683-8fe4-c6f9f7f84143
-    title: 'Unauthorized gift card access in anonymous carts and missing condition class validation'
+  - title: 'Unauthorized gift card access in anonymous carts and missing condition class validation'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.10.4'

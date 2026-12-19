@@ -1,7 +1,6 @@
 module: AppZab_GuestToReg
 advisories:
-  - id: ed0630fc-be05-5685-a1cb-b59ccbfb9caf
-    title: 'SQL injection in guest registration'
+  - title: 'SQL injection in guest registration'
     published: '2020-05-05'
     severity: high
     known_exploited: true

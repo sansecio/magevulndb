@@ -1,8 +1,7 @@
 module: Netreviews_Avisverifies
 update_url: 'https://marketplace.magento.com/netreviews-verifiedreviews.html'
 advisories:
-  - id: 15177ce4-4457-558b-8754-dd25db5e5cc1
-    title: 'Object injection in older versions and cross-site scripting in product reviews'
+  - title: 'Object injection in older versions and cross-site scripting in product reviews'
     published: '2019-07-21'
     # The researcher reports the object injection fixed by 2.16.5, with XSS still present.
     severity: high

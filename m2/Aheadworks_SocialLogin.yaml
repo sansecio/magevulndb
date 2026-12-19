@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-social-login
 update_url: 'https://aheadworks.com/social-login-for-magento-2'
 advisories:
-  - id: f8d19dbd-34c8-574d-8b91-1dd9c3d10f59
-    title: 'Security issues in linking social accounts to existing customers and PayPal sign-in'
+  - title: 'Security issues in linking social accounts to existing customers and PayPal sign-in'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.8.1'

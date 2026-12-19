@@ -1,8 +1,7 @@
 module: Amasty_Feed
 update_url: 'https://amasty.com/product-feed.html'
 advisories:
-  - id: 985ce52a-bd60-57cf-b7e1-78f4cb0a785c
-    title: 'Arbitrary file disclosure through product feeds'
+  - title: 'Arbitrary file disclosure through product feeds'
     published: '2018-12-10'
     # https://amasty.com/blog/update-amasty-product-feed-extension/
     severity: high

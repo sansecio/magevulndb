@@ -3,8 +3,7 @@ composer:
   - amasty/module-rma-automatic-shipping-label
 update_url: 'https://amasty.com/rma-for-magento-2.html'
 advisories:
-  - id: 2ce3eb0e-8a71-53ee-bc5b-70d5cca24bc2
-    title: 'Amasty_RmaAutomaticShippingLabel vulnerability, fixed in 1.0.5'
+  - title: 'Amasty_RmaAutomaticShippingLabel vulnerability, fixed in 1.0.5'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

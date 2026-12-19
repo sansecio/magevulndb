@@ -3,8 +3,7 @@ composer:
   - amasty/module-rma-hyva
 update_url: 'https://amasty.com/rma-for-magento-2.html'
 advisories:
-  - id: 7339065a-0170-5a8a-beb7-ef34628175cf
-    title: 'Amasty_RmaHyva vulnerability, fixed in 1.4.0'
+  - title: 'Amasty_RmaHyva vulnerability, fixed in 1.4.0'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -1,8 +1,7 @@
 module: Amasty_Reviews
 update_url: 'https://amasty.com/magento-ajax-reviews.html'
 advisories:
-  - id: 1bfaf989-bd6a-5d7c-82f7-dcb54a6497f7
-    title: 'PHP code injection in bundled Magpleasure_Common'
+  - title: 'PHP code injection in bundled Magpleasure_Common'
     published: '2018-12-11'
     severity: critical
     access: guest

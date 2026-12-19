@@ -1,7 +1,6 @@
 module: Ves_Tabshome
 advisories:
-  - id: a523c628-f838-5851-b474-869799482a7e
-    title: 'Ves_Tabshome vulnerability, unpatched'
+  - title: 'Ves_Tabshome vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true
     uri:

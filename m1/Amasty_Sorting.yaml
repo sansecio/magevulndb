@@ -1,8 +1,7 @@
 module: Amasty_Sorting
 update_url: 'https://amasty.com/improved-sorting.html'
 advisories:
-  - id: 96fc5f05-6ec5-53d0-973a-546b0c09bd95
-    title: 'Amasty_Sorting vulnerability, fixed in 1.4.9'
+  - title: 'Amasty_Sorting vulnerability, fixed in 1.4.9'
     published: '2018-12-11'
     reference: 'https://amasty.com/improved-sorting.html'
     affected: '<1.4.9'

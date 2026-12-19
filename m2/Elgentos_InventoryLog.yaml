@@ -3,8 +3,7 @@ composer:
   - elgentos/magento2-inventory-log
 update_url: 'https://github.com/elgentos/magento2-inventory-log/releases/tag/1.2.2'
 advisories:
-  - id: 60e46864-bd9f-5a5d-a146-112918acfdeb
-    title: 'Missing ACL check on inventory log admin controllers'
+  - title: 'Missing ACL check on inventory log admin controllers'
     published: '2026-11-27'
     ghsa: GHSA-cvx9-cq2w-3h3p
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N'

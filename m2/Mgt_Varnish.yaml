@@ -1,8 +1,7 @@
 module: Mgt_Varnish
 update_url: 'https://www.mgt-commerce.com/mgt-varnish-cache-for-magento-performance'
 advisories:
-  - id: c8879ad6-55b1-5675-bdf1-9457682cc238
-    title: 'Mgt_Varnish vulnerability, fixed in 1.1.0'
+  - title: 'Mgt_Varnish vulnerability, fixed in 1.1.0'
     published: '2025-12-15'
     severity: critical
     uri:

@@ -4,8 +4,7 @@ composer:
 update_url: 'https://github.com/bigbridge-nl/product-import/releases/tag/1.8.2'
 notes: 'Use the installed Composer version. Even fixed releases declare 1.0.0 in module.xml.'
 advisories:
-  - id: c8dc78dc-1af7-5ad6-adda-ec7187f8b83f
-    title: 'Unrestricted file uploads during product import'
+  - title: 'Unrestricted file uploads during product import'
     published: '2026-11-26'
     ghsa: GHSA-243g-fjgc-p572
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H'
@@ -13,8 +12,7 @@ advisories:
       - '/V1/bigbridge/products'
     reference: 'https://github.com/bigbridge-nl/product-import/security/advisories/GHSA-243g-fjgc-p572'
     affected: '>=1.0.0,<1.7.9 || >=1.8.0,<1.8.2'
-  - id: 2cfa262d-6d80-5d4c-80f9-e2ae5ee46c97
-    title: 'Path traversal allows unauthorized file reads during product import'
+  - title: 'Path traversal allows unauthorized file reads during product import'
     published: '2026-11-26'
     ghsa: GHSA-243g-fjgc-p572
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'

@@ -3,15 +3,13 @@ composer:
   - owebia/magento2-module-shared-php-config
 update_url: 'https://github.com/owebia/magento2-module-shared-php-config'
 advisories:
-  - id: 44633f81-687b-5b62-8369-d5771daa28a5
-    title: 'Code execution through shipping method configuration'
+  - title: 'Code execution through shipping method configuration'
     published: '2026-12-02'
     ghsa: GHSA-p758-j7pp-9335
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H'
     reference: 'https://github.com/owebia/magento2-module-shared-php-config/security/advisories/GHSA-p758-j7pp-9335'
     affected: '<6.1.6'
-  - id: 0546d93e-99f9-56a6-b528-2f4a501bc529
-    title: 'Unauthorized access to the debug log'
+  - title: 'Unauthorized access to the debug log'
     published: '2026-12-02'
     ghsa: GHSA-55v4-gjmf-q38j
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N'

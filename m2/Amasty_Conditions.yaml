@@ -3,8 +3,7 @@ composer:
   - amasty/module-advanced-conditions
 update_url: 'https://amasty.com/custom-options-conditions-for-magento-2.html'
 advisories:
-  - id: 40ec5f4d-5390-5e5c-b559-705a9fbb6d5b
-    title: 'Amasty_Conditions vulnerability, fixed in 1.6.1'
+  - title: 'Amasty_Conditions vulnerability, fixed in 1.6.1'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

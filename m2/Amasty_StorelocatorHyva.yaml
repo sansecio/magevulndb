@@ -3,8 +3,7 @@ composer:
   - amasty/module-storelocator-hyva
 update_url: 'https://amasty.com/store-locator-for-magento-2.html'
 advisories:
-  - id: e2d97a11-a471-56f1-afe1-9b4358139e01
-    title: 'CSRF in the Hyvä store review form'
+  - title: 'CSRF in the Hyvä store review form'
     published: '2026-12-18'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

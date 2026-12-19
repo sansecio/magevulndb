@@ -3,8 +3,7 @@ composer:
   - amasty/product-tabs
 update_url: 'https://amasty.com/product-tabs-for-magento-2.html'
 advisories:
-  - id: fbff1949-b7eb-5b28-b69a-f530234f7245
-    title: 'Amasty_CustomTabs vulnerability, fixed in 1.6.0'
+  - title: 'Amasty_CustomTabs vulnerability, fixed in 1.6.0'
     published: '2026-10-19'
     severity: high
     access: admin

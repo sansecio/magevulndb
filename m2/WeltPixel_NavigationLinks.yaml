@@ -1,8 +1,7 @@
 module: WeltPixel_NavigationLinks
 update_url: 'https://docs.weltpixel.com/MegaMenu/User-Guide-WeltPixel-MegaMenu-Magento2.html'
 advisories:
-  - id: 66e5ac8d-7141-50c6-a59f-7c077d61986f
-    title: 'Stored XSS through category fields in the mega menu'
+  - title: 'Stored XSS through category fields in the mega menu'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

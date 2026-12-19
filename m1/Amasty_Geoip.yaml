@@ -1,8 +1,7 @@
 module: Amasty_Geoip
 update_url: 'https://amasty.com/'
 advisories:
-  - id: 218a6836-474d-514a-9b70-f62a4c005be0
-    title: 'Amasty_Geoip vulnerability, fixed in 1.1.6'
+  - title: 'Amasty_Geoip vulnerability, fixed in 1.1.6'
     published: '2018-12-05'
     credit: 'pavel.barbarich@amasty.com to gwillem@gmail.com'
     affected: '<1.1.6'

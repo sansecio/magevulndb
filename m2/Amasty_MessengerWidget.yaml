@@ -3,8 +3,7 @@ composer:
   - amasty/module-messenger-widget
 update_url: 'https://amasty.com/chat-for-magento-2.html'
 advisories:
-  - id: 3283372d-86c6-5aa2-b333-ffcad3f7ffad
-    title: 'Amasty_MessengerWidget vulnerability, fixed in 1.0.3'
+  - title: 'Amasty_MessengerWidget vulnerability, fixed in 1.0.3'
     published: '2026-11-01'
     severity: high
     access: admin

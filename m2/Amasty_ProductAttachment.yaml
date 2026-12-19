@@ -3,8 +3,7 @@ composer:
   - amasty/product-attachment
 update_url: 'https://amasty.com/product-attachments-for-magento-2.html'
 advisories:
-  - id: d253412f-8a2d-5e8f-a51f-1b41648e593a
-    title: 'Amasty_ProductAttachment vulnerability, fixed in 3.6.0'
+  - title: 'Amasty_ProductAttachment vulnerability, fixed in 3.6.0'
     published: '2026-06-30'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

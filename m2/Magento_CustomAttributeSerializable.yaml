@@ -1,8 +1,7 @@
 module: Magento_CustomAttributeSerializable
 update_url: 'https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-27397'
 advisories:
-  - id: a2c82e5e-2ac4-5179-8cb6-dc9d32dd80f5
-    title: 'Magento_CustomAttributeSerializable vulnerability, fixed in 0.4.0'
+  - title: 'Magento_CustomAttributeSerializable vulnerability, fixed in 0.4.0'
     published: '2025-09-09'
     cve: CVE-2025-54236
     ghsa: GHSA-wh92-6q6g-px7j

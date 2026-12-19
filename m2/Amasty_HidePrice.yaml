@@ -3,8 +3,7 @@ composer:
   - amasty/module-hide-price
 update_url: 'https://amasty.com/hide-price-for-magento-2.html'
 advisories:
-  - id: 455a5361-88cd-5436-a70e-0ff661bb69a4
-    title: 'Anonymous visitors can overwrite existing quote requests through the Hide Price form'
+  - title: 'Anonymous visitors can overwrite existing quote requests through the Hide Price form'
     published: '2026-12-18'
     severity: high
     access: guest

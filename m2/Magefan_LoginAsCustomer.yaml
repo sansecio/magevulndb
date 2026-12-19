@@ -1,8 +1,7 @@
 module: Magefan_LoginAsCustomer
 update_url: 'https://github.com/magefan/module-login-as-customer/releases/tag/2.2.3'
 advisories:
-  - id: c8fb9129-71f5-5011-8cda-ac83ddccbd02
-    title: 'Critical security issue in Login as Customer'
+  - title: 'Critical security issue in Login as Customer'
     published: '2020-02-14'
     severity: critical
     reference: 'https://github.com/magefan/module-login-as-customer/commit/1da0bcef0f811a27aa1783c1e9e3595aa065f4e9'

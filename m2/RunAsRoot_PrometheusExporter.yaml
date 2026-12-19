@@ -3,8 +3,7 @@ composer:
   - run-as-root/magento2-prometheus-exporter
 update_url: 'https://github.com/run-as-root/magento2-prometheus-exporter/releases/tag/4.4.0'
 advisories:
-  - id: 5872a79f-8f82-58f2-a8ff-b1c66a424207
-    title: 'Store metrics exposed by default'
+  - title: 'Store metrics exposed by default'
     published: '2026-11-25'
     ghsa: GHSA-f839-c954-vr6x
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'

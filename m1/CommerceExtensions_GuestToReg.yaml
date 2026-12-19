@@ -1,7 +1,6 @@
 module: CommerceExtensions_GuestToReg
 advisories:
-  - id: 91882bc2-1f34-514c-94de-8b9d6c5243e4
-    title: 'Unsafe PHP deserialization in guest registration'
+  - title: 'Unsafe PHP deserialization in guest registration'
     published: '2024-01-12'
     severity: high
     uri:

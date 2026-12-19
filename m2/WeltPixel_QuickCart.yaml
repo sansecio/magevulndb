@@ -1,8 +1,7 @@
 module: WeltPixel_QuickCart
 update_url: 'https://docs.weltpixel.com/QuickCart/User-Guide-WeltPixel-Quick-Cart-Magento2.html'
 advisories:
-  - id: 9a9da23c-4395-5930-aed4-7eaf5e005880
-    title: 'Unsafe rendering of minicart settings and messages'
+  - title: 'Unsafe rendering of minicart settings and messages'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

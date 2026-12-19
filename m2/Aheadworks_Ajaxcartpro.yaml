@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-ajaxcartpro
 update_url: 'https://aheadworks.com/ajax-cart-pro-extension-for-magento-2'
 advisories:
-  - id: dc847f26-f47a-5e17-a525-641216df6f57
-    title: 'Security issues in AJAX requests and popup content'
+  - title: 'Security issues in AJAX requests and popup content'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.4.0'

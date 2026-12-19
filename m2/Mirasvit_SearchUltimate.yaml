@@ -1,8 +1,7 @@
 module: Mirasvit_SearchUltimate
 update_url: 'https://mirasvit.com/magento-2-extensions/elastic-search-ultimate.html'
 advisories:
-  - id: 3088c7b5-e0f8-59dd-85fd-3c5151c71469
-    title: 'Mirasvit_SearchUltimate vulnerability, fixed in 2.9.3'
+  - title: 'Mirasvit_SearchUltimate vulnerability, fixed in 2.9.3'
     published: '2026-11-19'
     reference: 'https://mirasvit.com/manual/magento-2-search-ultimate/changelog'
     affected: '<2.9.3'

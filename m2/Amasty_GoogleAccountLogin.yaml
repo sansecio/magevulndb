@@ -3,8 +3,7 @@ composer:
   - amasty/google-account-login
 update_url: 'https://amasty.com/google-account-login-for-magento-2.html'
 advisories:
-  - id: 9124afd9-34bf-5dcb-9065-7c57733debc5
-    title: 'Amasty_GoogleAccountLogin vulnerability, fixed in 1.0.3'
+  - title: 'Amasty_GoogleAccountLogin vulnerability, fixed in 1.0.3'
     published: '2026-10-03'
     severity: critical
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

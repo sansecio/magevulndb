@@ -1,7 +1,6 @@
 module: BlueFormBuilder_Core
 advisories:
-  - id: 4ef86b3c-271e-5bc3-b367-9d28a33ec403
-    title: 'Cross-site scripting in form submissions'
+  - title: 'Cross-site scripting in form submissions'
     published: '2020-05-28'
     severity: medium
     reference: 'https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/'

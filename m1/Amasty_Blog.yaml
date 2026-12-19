@@ -1,8 +1,7 @@
 module: Amasty_Blog
 update_url: 'https://amasty.com/magento-blog-pro.html'
 advisories:
-  - id: f01d3fc5-6fc5-5c98-bee9-e14c2006869b
-    title: 'PHP code injection in bundled Magpleasure_Common'
+  - title: 'PHP code injection in bundled Magpleasure_Common'
     published: '2018-12-11'
     severity: critical
     access: guest

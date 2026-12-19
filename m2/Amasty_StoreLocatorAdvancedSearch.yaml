@@ -3,8 +3,7 @@ composer:
   - amasty/module-store-locator-advanced-search
 update_url: 'https://amasty.com/advanced-search-for-magento-2.html'
 advisories:
-  - id: f08c11b2-2c04-56d0-b038-044032cae564
-    title: 'Amasty_StoreLocatorAdvancedSearch vulnerability, fixed in 1.0.2'
+  - title: 'Amasty_StoreLocatorAdvancedSearch vulnerability, fixed in 1.0.2'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

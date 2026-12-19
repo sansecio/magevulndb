@@ -3,8 +3,7 @@ composer:
   - amasty/xsearch
 update_url: 'https://amasty.com/advanced-search-for-magento-2.html'
 advisories:
-  - id: fe6c995d-5982-5957-af35-b4758b4491ea
-    title: 'Amasty_Xsearch vulnerability, fixed in 1.27.1'
+  - title: 'Amasty_Xsearch vulnerability, fixed in 1.27.1'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

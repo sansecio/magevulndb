@@ -3,8 +3,7 @@ composer:
   - amasty/module-out-of-stock-hyva-compatibility
 update_url: 'https://amasty.com/out-of-stock-notification-for-magento-2.html'
 advisories:
-  - id: 01a4c448-0016-5a0c-a318-e3e802b816d5
-    title: 'Amasty_OutofstockHyvaCompatibility vulnerability, fixed in 1.1.0'
+  - title: 'Amasty_OutofstockHyvaCompatibility vulnerability, fixed in 1.1.0'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

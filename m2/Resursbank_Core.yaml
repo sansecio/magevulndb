@@ -3,8 +3,7 @@ composer:
   - resursbank/magento-core
 update_url: 'https://packagist.org/packages/resursbank/magento-core'
 advisories:
-  - id: 7e0468f8-db0c-5482-beef-6acb9b0b482e
-    title: 'Missing order ownership checks during checkout'
+  - title: 'Missing order ownership checks during checkout'
     published: '2026-12-09'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L'
     reference: 'https://bitbucket.org/resursbankplugins/magento-core/src/2.3.10/CHANGELOG.md'

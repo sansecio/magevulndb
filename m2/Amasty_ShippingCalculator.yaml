@@ -3,8 +3,7 @@ composer:
   - amasty/module-shipping-calculator
 update_url: 'https://amasty.com/shipping-cost-calculator-for-magento-2.html'
 advisories:
-  - id: 7778e0a5-8e60-5ac1-97c1-3983c5250d3b
-    title: 'Amasty_ShippingCalculator vulnerability, fixed in 1.1.2'
+  - title: 'Amasty_ShippingCalculator vulnerability, fixed in 1.1.2'
     published: '2026-07-03'
     severity: low
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

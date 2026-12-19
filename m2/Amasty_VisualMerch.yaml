@@ -3,8 +3,7 @@ composer:
   - amasty/module-visual-merchandiser
 update_url: 'https://amasty.com/visual-merchandiser-for-magento-2.html'
 advisories:
-  - id: 3b834f70-2451-5b56-952b-4272ab08876f
-    title: 'Amasty_VisualMerch vulnerability, fixed in 3.1.3'
+  - title: 'Amasty_VisualMerch vulnerability, fixed in 3.1.3'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

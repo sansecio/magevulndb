@@ -3,8 +3,7 @@ composer:
   - amasty/module-instagram-feed-hyva
 update_url: 'https://amasty.com/instagram-feed-for-magento-2.html'
 advisories:
-  - id: 360e7e31-74a1-54e2-975a-26e2afad95f5
-    title: 'Amasty_InstagramFeedHyva vulnerability, fixed in 1.2.0'
+  - title: 'Amasty_InstagramFeedHyva vulnerability, fixed in 1.2.0'
     published: '2026-08-25'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

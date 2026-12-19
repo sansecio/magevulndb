@@ -1,8 +1,7 @@
 module: WeltPixel_GA4RedditSS
 update_url: 'https://docs.weltpixel.com/RedditPixelAddon/User-Guide-WeltPixel-Reddit-Pixel-Addon.html'
 advisories:
-  - id: c985312e-6297-595f-aa99-18f47f4c519e
-    title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
+  - title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
     published: '2026-09-17'
     severity: medium
     access: guest

@@ -4,8 +4,7 @@ composer:
 unconfirmed: true
 update_url: 'https://amasty.com/product-attachments-for-magento-2.html'
 advisories:
-  - id: 97d2e2f6-28f2-57a3-9db5-321df8732511
-    title: 'Insufficient file extension checks on imported product attachments'
+  - title: 'Insufficient file extension checks on imported product attachments'
     published: '2026-12-18'
     severity: high
     access: admin

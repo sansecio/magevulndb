@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-acr
 update_url: 'https://aheadworks.com/abandoned-cart-extension-for-magento-2'
 advisories:
-  - id: a9def179-c5ec-5dd6-9fda-906adc590891
-    title: 'Security issues in email template processing and cart restore links'
+  - title: 'Security issues in email template processing and cart restore links'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-october-updates-2026'
     affected: '<2.1.2'

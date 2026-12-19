@@ -3,8 +3,7 @@ composer:
   - amasty/module-blog-pro-to-advanced-reports
 update_url: 'https://amasty.com/blog-pro-for-magento-2.html'
 advisories:
-  - id: b46f673c-7c1e-537a-936e-3410017c66ca
-    title: 'Amasty_BlogProToAdvancedReports vulnerability, fixed in 1.0.1'
+  - title: 'Amasty_BlogProToAdvancedReports vulnerability, fixed in 1.0.1'
     published: '2026-10-05'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

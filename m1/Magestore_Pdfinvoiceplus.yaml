@@ -1,8 +1,7 @@
 module: Magestore_Pdfinvoiceplus
 update_url: 'https://www.magestore.com/magento-pdf-invoice-extension.html'
 advisories:
-  - id: 914a42ee-6a3b-5d70-aaa9-51b142b02e2d
-    title: 'Unauthenticated access to customer invoices'
+  - title: 'Unauthenticated access to customer invoices'
     published: '2018-12-05'
     severity: high
     access: guest

@@ -3,13 +3,11 @@ composer:
   - aheadworks/module-product-question
 update_url: 'https://aheadworks.com/product-questions-for-magento-2'
 advisories:
-  - id: 32042b1e-2d7e-5aaa-9f11-8d854032cd95
-    title: 'Security issue in the admin conditions builder'
+  - title: 'Security issue in the admin conditions builder'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/product-questions-for-magento-2#changelog'
     affected: '<2.5.3'
-  - id: a19d5307-54e5-57a3-a194-857f62ae1f06
-    title: 'Security issue in question and answer submission'
+  - title: 'Security issue in question and answer submission'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/product-questions-for-magento-2#changelog'
     affected: '<2.6.0'

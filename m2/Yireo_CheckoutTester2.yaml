@@ -1,8 +1,7 @@
 module: Yireo_CheckoutTester2
 update_url: 'https://github.com/yireo/Yireo_CheckoutTester2'
 advisories:
-  - id: 15196acf-deea-57ad-8671-c2adabc7675c
-    title: 'Yireo_CheckoutTester2 vulnerability, fixed in 1.0.5'
+  - title: 'Yireo_CheckoutTester2 vulnerability, fixed in 1.0.5'
     published: '2026-11-24'
     ghsa: GHSA-j3v6-wf33-x9rx
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N'

@@ -3,20 +3,17 @@ composer:
   - instantsearch/instantsearchplus
 update_url: 'https://github.com/instantsearchplus/isp_magento2_extension'
 advisories:
-  - id: 7124cb52-052e-5df7-b9a5-218c7b1d30c7
-    title: 'Unauthenticated export of restricted catalog data'
+  - title: 'Unauthenticated export of restricted catalog data'
     published: '2026-12-07'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L'
     reference: 'https://github.com/instantsearchplus/isp_magento2_extension/releases/tag/4.91.55'
     affected: '>=4.0.7,<4.91.55'
-  - id: 57154899-8222-5632-b4fc-f3f979522c83
-    title: 'Unauthenticated changes to search settings'
+  - title: 'Unauthenticated changes to search settings'
     published: '2026-12-07'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L'
     reference: 'https://github.com/instantsearchplus/isp_magento2_extension/releases/tag/4.91.55'
     affected: '>=4.0.7,<4.91.55'
-  - id: 869464e0-657f-57ae-8c38-1c615a6b0360
-    title: 'Improper authentication of integration callbacks'
+  - title: 'Improper authentication of integration callbacks'
     published: '2026-12-07'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L'
     reference: 'https://github.com/instantsearchplus/isp_magento2_extension/releases/tag/4.91.55'

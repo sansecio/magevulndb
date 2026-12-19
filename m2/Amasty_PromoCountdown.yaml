@@ -3,8 +3,7 @@ composer:
   - amasty/module-promo-countdown
 update_url: 'https://amasty.com/countdown-timer-for-magento-2.html'
 advisories:
-  - id: ba14ceb2-ddcc-58f9-b97b-75fb3a0abf9f
-    title: 'Amasty_PromoCountdown vulnerability, fixed in 1.3.1'
+  - title: 'Amasty_PromoCountdown vulnerability, fixed in 1.3.1'
     published: '2026-08-13'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

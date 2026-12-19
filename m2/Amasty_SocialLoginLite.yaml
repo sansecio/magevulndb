@@ -1,8 +1,7 @@
 module: Amasty_SocialLoginLite
 update_url: 'https://amasty.com/social-login-for-magento-2.html'
 advisories:
-  - id: d9e6e4d1-2aa4-544f-bf90-786dd70962fa
-    title: 'Amasty_SocialLoginLite vulnerability, fixed in 1.12.13'
+  - title: 'Amasty_SocialLoginLite vulnerability, fixed in 1.12.13'
     published: '2026-07-02'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

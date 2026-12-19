@@ -1,8 +1,7 @@
 module: WeltPixel_Sitemap
 update_url: 'https://docs.weltpixel.com/GoogleXMLSitemap/User-Guide-WeltPixel-Google-XML-Sitemap-Magento2.html'
 advisories:
-  - id: 6482e6db-f1fc-5bcd-a6c8-eaf43279ba20
-    title: 'Missing role check on bulk sitemap URL deletion'
+  - title: 'Missing role check on bulk sitemap URL deletion'
     published: '2026-09-17'
     severity: low
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

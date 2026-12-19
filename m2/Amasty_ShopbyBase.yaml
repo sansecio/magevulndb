@@ -3,8 +3,7 @@ composer:
   - amasty/module-shop-by-base
 update_url: 'https://amasty.com/shop-by-brand-for-magento-2.html'
 advisories:
-  - id: 8c42b3c6-d2d8-5c20-a726-e8fc7de3a815
-    title: 'Amasty_ShopbyBase vulnerability, fixed in 3.1.2'
+  - title: 'Amasty_ShopbyBase vulnerability, fixed in 3.1.2'
     published: '2026-08-13'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

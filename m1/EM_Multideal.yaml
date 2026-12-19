@@ -1,8 +1,7 @@
 module: EM_Multideal
 update_url: 'https://www.emthemes.com/em-multideal.html'
 advisories:
-  - id: 1250b049-1581-512d-afa7-69081c264a04
-    title: 'EM_Multideal vulnerability, unpatched'
+  - title: 'EM_Multideal vulnerability, unpatched'
     published: '2018-12-05'
     known_exploited: true
     uri:

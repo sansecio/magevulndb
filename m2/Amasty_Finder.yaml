@@ -3,8 +3,7 @@ composer:
   - amasty/finder
 update_url: 'https://amasty.com/product-parts-finder-for-magento-2.html'
 advisories:
-  - id: fdccc7b5-d711-5297-8ef9-589283855d1d
-    title: 'Amasty_Finder vulnerability, fixed in 1.15.0'
+  - title: 'Amasty_Finder vulnerability, fixed in 1.15.0'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

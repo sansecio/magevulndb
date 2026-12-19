@@ -1,8 +1,7 @@
 module: EM_Quickshop
 update_url: 'https://www.emthemes.com/em-quickshop.html'
 advisories:
-  - id: e91898ca-c356-5b26-97d0-0d0e9c74d522
-    title: 'SQL injection in Quickshop'
+  - title: 'SQL injection in Quickshop'
     published: '2018-12-05'
     severity: high
     uri:

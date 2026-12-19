@@ -1,8 +1,7 @@
 module: Amasty_Table
 update_url: 'https://amasty.com/shipping-table-rates.html'
 advisories:
-  - id: 399b143a-9e41-5f02-9cd8-3d9eb4ea85eb
-    title: 'Amasty_Table vulnerability, fixed in 2.5.4'
+  - title: 'Amasty_Table vulnerability, fixed in 2.5.4'
     published: '2019-02-08'
     reference: 'https://amasty.com/shipping-table-rates.html'
     affected: '<2.5.4'

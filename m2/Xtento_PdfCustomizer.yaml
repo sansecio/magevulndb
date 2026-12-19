@@ -3,8 +3,7 @@ composer:
   - xtento/pdfcustomizer
 update_url: 'https://www.xtento.com/magento-extensions/magento-pdf-customizer-extension.html'
 advisories:
-  - id: 34a40255-bd9f-5361-8387-52a4dfc4b6f8
-    title: 'Remote code execution in XTENTO PDF Customizer'
+  - title: 'Remote code execution in XTENTO PDF Customizer'
     published: '2026-12-14'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H'
     reference: 'https://www.xtento.com/security.html#XT-SA-2026-01'

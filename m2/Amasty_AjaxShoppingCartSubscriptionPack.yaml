@@ -3,8 +3,7 @@ composer:
   - amasty/module-ajax-shopping-cart-subscription-pack
 update_url: 'https://amasty.com/ajax-shopping-cart-for-magento-2.html'
 advisories:
-  - id: 5e8d7c80-1dd2-5e9c-9375-3c0a6d780b41
-    title: 'Amasty_AjaxShoppingCartSubscriptionPack vulnerability, fixed in 1.12.3'
+  - title: 'Amasty_AjaxShoppingCartSubscriptionPack vulnerability, fixed in 1.12.3'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

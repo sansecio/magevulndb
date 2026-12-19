@@ -1,8 +1,7 @@
 module: BSS_ReorderProduct
 update_url: 'https://bsscommerce.com/magento-reorder-product-extension.html'
 advisories:
-  - id: edc48031-df63-5990-9537-8a130125920a
-    title: 'BSS_ReorderProduct vulnerability, fixed in 1.2.4'
+  - title: 'BSS_ReorderProduct vulnerability, fixed in 1.2.4'
     published: '2018-12-05'
     known_exploited: true
     uri:

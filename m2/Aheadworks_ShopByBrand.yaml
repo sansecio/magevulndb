@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-shop-by-brand
 update_url: 'https://aheadworks.com/shop-by-brand-for-magento-2'
 advisories:
-  - id: 35f054b6-5b86-5100-a129-302894a0a74a
-    title: 'Security issues in the conditions builder and WYSIWYG content'
+  - title: 'Security issues in the conditions builder and WYSIWYG content'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.5.2'

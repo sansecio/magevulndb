@@ -3,8 +3,7 @@ composer:
   - amasty/module-ai-xlanding-content-translator
 update_url: 'https://amasty.com/chatgpt-ai-content-for-magento-2.html'
 advisories:
-  - id: 7149aa3b-09d4-5d28-bbc6-b469c7c83a73
-    title: 'Amasty_AiXlandingContentTranslator vulnerability, fixed in 1.1.1'
+  - title: 'Amasty_AiXlandingContentTranslator vulnerability, fixed in 1.1.1'
     published: '2026-09-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

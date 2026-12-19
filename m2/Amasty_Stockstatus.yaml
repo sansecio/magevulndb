@@ -3,8 +3,7 @@ composer:
   - amasty/stockstatus
 update_url: 'https://amasty.com/custom-stock-status-for-magento-2.html'
 advisories:
-  - id: 5b3c302c-59fe-5b3a-88b0-40b3f5b3216c
-    title: 'Amasty_Stockstatus vulnerability, fixed in 2.7.3'
+  - title: 'Amasty_Stockstatus vulnerability, fixed in 2.7.3'
     published: '2026-09-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

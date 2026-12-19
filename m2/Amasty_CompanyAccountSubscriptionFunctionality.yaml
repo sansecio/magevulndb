@@ -3,8 +3,7 @@ composer:
   - amasty/module-company-account-subscription-functionality
 update_url: 'https://amasty.com/b2b-company-account-for-magento-2.html'
 advisories:
-  - id: 0b7a2f25-b451-5564-980d-9e115604a5d5
-    title: 'Unauthorized access to company accounts and customer data in B2B Company Account'
+  - title: 'Unauthorized access to company accounts and customer data in B2B Company Account'
     published: '2026-12-18'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -3,8 +3,7 @@ composer:
   - amasty/module-company-account-subaccount
 update_url: 'https://amasty.com/b2b-company-account-for-magento-2.html'
 advisories:
-  - id: 431bef9a-1e9f-5db9-820e-38072fd14922
-    title: 'Company users with the Users > Edit permission can deactivate the company administrator'
+  - title: 'Company users with the Users > Edit permission can deactivate the company administrator'
     published: '2026-12-18'
     severity: high
     access: customer

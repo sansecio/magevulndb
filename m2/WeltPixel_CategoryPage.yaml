@@ -1,8 +1,7 @@
 module: WeltPixel_CategoryPage
 update_url: 'https://docs.weltpixel.com/PearlTheme/User-Guide-WeltPixel-Pearl-Theme-Magento2.html#change-log'
 advisories:
-  - id: 8d82b7d6-57c1-5220-ad3b-cd813a8cdbb3
-    title: 'Stylesheet injection through category page settings'
+  - title: 'Stylesheet injection through category page settings'
     published: '2026-09-17'
     severity: low
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

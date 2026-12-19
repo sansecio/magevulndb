@@ -3,8 +3,7 @@ composer:
   - amasty/module-exit-popup
 update_url: 'https://amasty.com/exit-intent-popup-for-magento-2.html'
 advisories:
-  - id: 27e1ddf3-5061-5a9d-b10d-c15ffeed2f7e
-    title: 'Amasty_ExitPopup vulnerability, fixed in 1.3.0'
+  - title: 'Amasty_ExitPopup vulnerability, fixed in 1.3.0'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

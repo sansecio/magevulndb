@@ -1,8 +1,7 @@
 module: WeltPixel_Newsletter
 update_url: 'https://docs.weltpixel.com/Newsletter/User-Guide-WeltPixel-Newsletter-Popup-Magento2.html'
 advisories:
-  - id: b38cdee5-3ec3-5526-b553-d4f6a2d44ccc
-    title: 'Stored XSS through newsletter popup configuration'
+  - title: 'Stored XSS through newsletter popup configuration'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

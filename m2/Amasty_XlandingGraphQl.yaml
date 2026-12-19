@@ -3,8 +3,7 @@ composer:
   - amasty/xlanding-graphql
 update_url: 'https://amasty.com/landing-pages-for-magento-2.html'
 advisories:
-  - id: 1c79f89c-5972-530a-83b2-f19b1c5a4933
-    title: 'Amasty_XlandingGraphQl vulnerability, fixed in 2.0.3'
+  - title: 'Amasty_XlandingGraphQl vulnerability, fixed in 2.0.3'
     published: '2026-10-03'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

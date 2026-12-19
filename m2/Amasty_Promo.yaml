@@ -3,8 +3,7 @@ composer:
   - amasty/promo
 update_url: 'https://amasty.com/free-gift-for-magento-2.html'
 advisories:
-  - id: e35e4bc7-e8c9-577a-97d3-99afb8cffffd
-    title: 'Amasty_Promo vulnerability, fixed in 2.19.0'
+  - title: 'Amasty_Promo vulnerability, fixed in 2.19.0'
     published: '2026-07-01'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -1,8 +1,7 @@
 module: CommerceExtensions_Subscriberimportexport
 update_url: 'https://www.commerceextensions.com/import-export-newsletter-subscribers-csv-xml.html'
 advisories:
-  - id: f7c49b4e-77dd-53ad-a803-1ac3b5f3d000
-    title: 'Unauthenticated arbitrary file disclosure through import and export'
+  - title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high
     access: guest

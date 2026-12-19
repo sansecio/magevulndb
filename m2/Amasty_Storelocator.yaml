@@ -3,13 +3,11 @@ composer:
   - amasty/module-store-locator
 update_url: 'https://amasty.com/store-locator-for-magento-2.html'
 advisories:
-  - id: afb8a2af-4eca-518e-8d43-c703d19cf71a
-    title: 'Amasty_Storelocator vulnerability, fixed in 1.4.7'
+  - title: 'Amasty_Storelocator vulnerability, fixed in 1.4.7'
     published: '2019-06-17'
     credit: 'Francis M. Gallagher'
     affected: '<1.4.7'
-  - id: ead28029-3487-5fc9-a5f1-df07757dbbb7
-    title: 'CSRF in store reviews, stored XSS in location details and missing admin permission checks'
+  - title: 'CSRF in store reviews, stored XSS in location details and missing admin permission checks'
     published: '2026-12-18'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -1,7 +1,6 @@
 module: Magpleasure_Filesystem
 advisories:
-  - id: 2b33dbbc-8d15-5f0d-99ca-713dc52c505a
-    title: 'Full filesystem access through a compromised admin account'
+  - title: 'Full filesystem access through a compromised admin account'
     published: '2018-12-05'
     # Attackers installed the extension after compromising Magento Connect.
     severity: high

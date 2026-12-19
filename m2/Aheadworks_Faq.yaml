@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-faq
 update_url: 'https://aheadworks.com/faq-extension-for-magento-2'
 advisories:
-  - id: 2598c376-4d32-545a-bf38-43768c571eaa
-    title: 'Restricted FAQ content exposed to guests through the chatbot and security issues in search and question emails'
+  - title: 'Restricted FAQ content exposed to guests through the chatbot and security issues in search and question emails'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.8.2'

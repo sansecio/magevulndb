@@ -3,8 +3,7 @@ composer:
   - amasty/yotpo
 update_url: 'https://amasty.com/improved-sorting-for-magento-2.html'
 advisories:
-  - id: dff791c7-20a9-5b7b-b9a3-68ddd85a4b71
-    title: 'Amasty_Yotpo vulnerability, fixed in 1.0.6'
+  - title: 'Amasty_Yotpo vulnerability, fixed in 1.0.6'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

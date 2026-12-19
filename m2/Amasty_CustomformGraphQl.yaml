@@ -3,8 +3,7 @@ composer:
   - amasty/module-magento-custom-form-graphql
 update_url: 'https://amasty.com/custom-form-for-magento-2.html'
 advisories:
-  - id: 7a56a756-f224-530d-8a04-207b1611656f
-    title: 'Amasty_CustomformGraphQl vulnerability, fixed in 1.0.7'
+  - title: 'Amasty_CustomformGraphQl vulnerability, fixed in 1.0.7'
     published: '2026-09-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

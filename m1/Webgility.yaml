@@ -1,8 +1,7 @@
 module: Webgility
 update_url: 'https://marketplace.magento.com/webgility-webgility-ecc.html'
 advisories:
-  - id: d8a106db-d9e2-557b-a221-203ca20e0b93
-    title: 'Upgrade handler code execution and a subsequent security update'
+  - title: 'Upgrade handler code execution and a subsequent security update'
     published: '2018-12-05'
     # Version 345 fixed the file upload. Webgility recommended 346 for a second issue.
     severity: critical

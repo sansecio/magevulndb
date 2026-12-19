@@ -3,8 +3,7 @@ composer:
   - amasty/module-ai-elastic-search-synonyms-content-generator
 update_url: 'https://amasty.com/elasticsearch-for-magento-2.html'
 advisories:
-  - id: b05735a4-c65b-50cd-9e53-2802173872f6
-    title: 'Amasty_AiElasticSearchSynonymsContentGenerator vulnerability, fixed in 1.1.2'
+  - title: 'Amasty_AiElasticSearchSynonymsContentGenerator vulnerability, fixed in 1.1.2'
     published: '2026-10-05'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

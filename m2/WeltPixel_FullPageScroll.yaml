@@ -1,8 +1,7 @@
 module: WeltPixel_FullPageScroll
 update_url: 'https://docs.weltpixel.com/FullPageScroll/User-Guide-WeltPixel-Full-Page-Scroll-Magento2.html'
 advisories:
-  - id: cf0c62f9-3c5f-5577-854b-5a87a0135f17
-    title: 'Page section selection controlled by the request URL'
+  - title: 'Page section selection controlled by the request URL'
     published: '2026-09-17'
     severity: low
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

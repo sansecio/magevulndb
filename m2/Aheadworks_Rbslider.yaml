@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-rbslider
 update_url: 'https://aheadworks.com/rich-banner-slider-extension-for-magento-2'
 advisories:
-  - id: 6d36cf1d-2102-5c8f-8f2a-27343dd9ea23
-    title: 'Security issues in database queries, the conditions builder and slide content'
+  - title: 'Security issues in database queries, the conditions builder and slide content'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.6.2'

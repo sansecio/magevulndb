@@ -1,8 +1,7 @@
 module: Aheadworks_Rma
 update_url: 'https://ecommerce.aheadworks.com/magento-2-extensions/rma'
 advisories:
-  - id: be4ed0a8-db39-5747-9be2-aaff39b14aa0
-    title: 'Aheadworks_Rma vulnerability, fixed in 1.10.5'
+  - title: 'Aheadworks_Rma vulnerability, fixed in 1.10.5'
     published: '2026-11-19'
     known_exploited: true
     reference: 'https://ecommerce.aheadworks.com/magento-extension-updates/rma'

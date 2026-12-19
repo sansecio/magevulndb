@@ -3,8 +3,7 @@ composer:
   - amasty/feed
 update_url: 'https://amasty.com/product-feed-for-magento-2.html'
 advisories:
-  - id: 881380af-9980-5f91-a26f-0047ac9fc4f5
-    title: 'Amasty_Feed vulnerability, fixed in 2.6.7'
+  - title: 'Amasty_Feed vulnerability, fixed in 2.6.7'
     published: '2021-09-27'
     reference: 'https://amasty.com/product-feed-for-magento-2.html'
     affected: '<2.6.7'

@@ -1,7 +1,6 @@
 module: VladimirPopov_WebForms
 advisories:
-  - id: e6ac14bf-6ccf-5de5-86a5-56362a5b1f42
-    title: 'Stored cross-site scripting in form fields and usernames'
+  - title: 'Stored cross-site scripting in form fields and usernames'
     published: '2020-05-28'
     severity: medium
     reference: 'https://web.archive.org/web/20210320101040/https://anothernetsecblog.com/magento-2-extension-security/'

@@ -1,7 +1,6 @@
 module: Glace_Easyforms
 advisories:
-  - id: e0a7dc4c-77fd-5dbc-b7c7-ac929378193b
-    title: 'Glace_Easyforms vulnerability, unpatched'
+  - title: 'Glace_Easyforms vulnerability, unpatched'
     published: '2018-12-20'
     uri:
       - /js/easyforms/upload/

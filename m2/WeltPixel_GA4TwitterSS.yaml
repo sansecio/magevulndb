@@ -1,8 +1,7 @@
 module: WeltPixel_GA4TwitterSS
 update_url: 'https://docs.weltpixel.com/TwitterAddon/User-Guide-WeltPixel-Twitter-Addon.html'
 advisories:
-  - id: 7e7f386a-8bb2-5ab9-9b6a-19fdddaa93c9
-    title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
+  - title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
     published: '2026-09-17'
     severity: medium
     access: guest

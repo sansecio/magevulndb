@@ -1,8 +1,7 @@
 module: Amasty_StoreCredit
 update_url: 'https://amasty.com/magento-store-credit.html'
 advisories:
-  - id: 566075ae-85d3-5f56-89f5-a4c8fa4e1fb3
-    title: 'Amasty_StoreCredit vulnerability, fixed in 1.2.2'
+  - title: 'Amasty_StoreCredit vulnerability, fixed in 1.2.2'
     published: '2018-12-11'
     reference: 'https://amasty.com/magento-store-credit.html'
     affected: '<1.2.2'

@@ -3,26 +3,22 @@ composer:
   - hipay/hipay-fullservice-sdk-magento2
 update_url: 'https://github.com/hipay/hipay-fullservice-sdk-magento2'
 advisories:
-  - id: b939fda4-d417-5922-bf91-0562951a8cb7
-    title: 'Insufficient verification of payment signatures'
+  - title: 'Insufficient verification of payment signatures'
     published: '2026-12-08'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N'
     reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
     affected: '<1.36.1'
-  - id: 76872daf-5517-550d-9703-68c3d933a71a
-    title: 'Cross-site request forgery affecting integrity and availability'
+  - title: 'Cross-site request forgery affecting integrity and availability'
     published: '2026-12-08'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L'
     reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
     affected: '<1.36.1'
-  - id: 4e92ede0-f690-5631-a9c3-ed9063865f63
-    title: 'Cross-site request forgery affecting integrity'
+  - title: 'Cross-site request forgery affecting integrity'
     published: '2026-12-08'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N'
     reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'
     affected: '<1.36.1'
-  - id: 2cffae28-99f9-5146-b518-eaefcd6d1f1c
-    title: 'Missing role checks for HiPay admin actions'
+  - title: 'Missing role checks for HiPay admin actions'
     published: '2026-12-08'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N'
     reference: 'https://github.com/hipay/hipay-fullservice-sdk-magento2/releases/tag/1.36.1'

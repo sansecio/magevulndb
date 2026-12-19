@@ -1,8 +1,7 @@
 module: Xtento_ProductExport
 update_url: 'https://www.xtento.com/magento-extensions/magento-product-feed-export-module.html'
 advisories:
-  - id: 473d9414-27ac-5cb1-b389-33033fc01d8c
-    title: 'Reflected XSS in the manual export admin page'
+  - title: 'Reflected XSS in the manual export admin page'
     published: '2021-01-14'
     severity: low
     reference: 'https://www.xtento.com/xtcustom/changelog/show/module/Xtento_ProductExport/version/m1'

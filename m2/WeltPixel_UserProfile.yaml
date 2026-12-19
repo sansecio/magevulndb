@@ -1,8 +1,7 @@
 module: WeltPixel_UserProfile
 update_url: 'https://docs.weltpixel.com/UserProfile/User-Guide-WeltPixel-User-Profile-Magento2.html'
 advisories:
-  - id: a299c22b-e6b8-5c55-ab45-a4e3c9fc4e0d
-    title: 'Unauthenticated profile edits and insufficient profile image validation'
+  - title: 'Unauthenticated profile edits and insufficient profile image validation'
     published: '2026-09-17'
     severity: high
     access: guest

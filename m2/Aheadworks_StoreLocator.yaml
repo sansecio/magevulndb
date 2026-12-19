@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-store-locator
 update_url: 'https://aheadworks.com/store-locator-for-magento-2'
 advisories:
-  - id: 1d6255a7-02be-5730-9caf-c7552758fcc3
-    title: 'Unescaped storefront output and security issues in location APIs, file uploads and admin rights'
+  - title: 'Unescaped storefront output and security issues in location APIs, file uploads and admin rights'
     published: '2026-09-04'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-august-updates-2026'
     affected: '<1.4.0'

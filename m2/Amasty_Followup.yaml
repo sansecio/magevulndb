@@ -3,8 +3,7 @@ composer:
   - amasty/followup
 update_url: 'https://amasty.com/follow-up-email-for-magento-2.html'
 advisories:
-  - id: f3a63916-e35b-515f-a348-44a454bf5c2d
-    title: 'Amasty_Followup vulnerability, fixed in 1.5.0'
+  - title: 'Amasty_Followup vulnerability, fixed in 1.5.0'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

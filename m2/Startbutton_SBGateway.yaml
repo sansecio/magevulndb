@@ -1,8 +1,7 @@
 module: Startbutton_SBGateway
 update_url: 'https://commercemarketplace.adobe.com/startbutton-module-sbgateway.html'
 advisories:
-  - id: ed7b6c75-ec86-5493-9a67-5a4d8e94ca67
-    title: 'Startbutton_SBGateway vulnerability, fixed in 1.0.1'
+  - title: 'Startbutton_SBGateway vulnerability, fixed in 1.0.1'
     published: '2025-09-17'
     reference: 'https://commercemarketplace.adobe.com/startbutton-module-sbgateway.html'
     affected: '<1.0.1'

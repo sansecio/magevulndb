@@ -3,8 +3,7 @@ composer:
   - amasty/module-gift-card-rate-limiter
 update_url: 'https://amasty.com/gift-card-for-magento-2.html'
 advisories:
-  - id: 58edaeff-4f78-55d7-8bc5-60317841b291
-    title: 'Unsafe cache deserialization and gift card rate limit bypass via spoofed IP headers'
+  - title: 'Unsafe cache deserialization and gift card rate limit bypass via spoofed IP headers'
     published: '2026-12-18'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -3,8 +3,7 @@ composer:
   - algolia/algoliasearch-magento-2
 update_url: 'https://github.com/algolia/algoliasearch-magento-2'
 advisories:
-  - id: 0cdaa16c-1756-5ec7-9f55-7e03ea3a2f7f
-    title: 'Algolia_AlgoliaSearch vulnerability, fixed in 3.17.2'
+  - title: 'Algolia_AlgoliaSearch vulnerability, fixed in 3.17.2'
     published: '2026-01-20'
     ghsa: GHSA-595p-g7xc-c333
     cvss: 'CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N'

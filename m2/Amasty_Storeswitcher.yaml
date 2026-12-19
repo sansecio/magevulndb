@@ -2,7 +2,6 @@ module: Amasty_Storeswitcher
 unconfirmed: true
 update_url: 'https://amasty.com/store-switcher-for-magento-2.html'
 advisories:
-  - id: f88439ee-160e-52a8-a9b4-e67d12f0678b
-    title: 'Amasty_Storeswitcher vulnerability, fixed in 1.0.13'
+  - title: 'Amasty_Storeswitcher vulnerability, fixed in 1.0.13'
     published: '2019-06-17'
     affected: '<1.0.13'

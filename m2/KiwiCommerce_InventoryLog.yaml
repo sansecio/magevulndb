@@ -4,8 +4,7 @@ composer:
 update_url: 'https://kiwicommerce.co.uk/product/inventory-log/'
 notes: 'The vendor distributes the fixed release on its website, not Packagist.'
 advisories:
-  - id: cd0343cb-83d5-5ac2-9fc9-71ca5dec0135
-    title: 'Missing role checks for inventory history'
+  - title: 'Missing role checks for inventory history'
     published: '2026-11-24'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N'
     reference: 'https://kiwicommerce.co.uk/product/inventory-log/'

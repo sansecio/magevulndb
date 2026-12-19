@@ -3,8 +3,7 @@ composer:
   - amasty/module-thank-you-page
 update_url: 'https://amasty.com/thank-you-page-for-magento-2.html'
 advisories:
-  - id: a53a5c2b-47f7-52f8-abc6-25f62a6b909d
-    title: 'Amasty_ThankYouPage vulnerability, fixed in 1.5.0'
+  - title: 'Amasty_ThankYouPage vulnerability, fixed in 1.5.0'
     published: '2026-08-25'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

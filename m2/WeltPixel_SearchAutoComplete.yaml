@@ -1,8 +1,7 @@
 module: WeltPixel_SearchAutoComplete
 update_url: 'https://docs.weltpixel.com/AjaxSearch/User-Guide-Ajax-Search-Autocomplete-Magento-2.html'
 advisories:
-  - id: de87c79f-d4c1-5eae-8edd-bf4fe308cb8e
-    title: 'Stored XSS through search dropdown texts'
+  - title: 'Stored XSS through search dropdown texts'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

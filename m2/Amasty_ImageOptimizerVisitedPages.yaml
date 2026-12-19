@@ -3,8 +3,7 @@ composer:
   - amasty/module-image-optimizer-visited-pages
 update_url: 'https://amasty.com/google-page-speed-optimizer-lite-for-magento-2.html'
 advisories:
-  - id: 88f3fb1d-d2ee-5977-bd48-5392b403720d
-    title: 'Amasty_ImageOptimizerVisitedPages vulnerability, fixed in 1.0.1'
+  - title: 'Amasty_ImageOptimizerVisitedPages vulnerability, fixed in 1.0.1'
     published: '2026-07-03'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -1,8 +1,7 @@
 module: Yireo_EmailTester2
 update_url: 'https://github.com/yireo/Yireo_EmailTester2'
 advisories:
-  - id: d846b10e-147a-5ef3-8ff5-972500e3b7d2
-    title: 'Yireo_EmailTester2 vulnerability, fixed in 1.8.3'
+  - title: 'Yireo_EmailTester2 vulnerability, fixed in 1.8.3'
     published: '2026-11-24'
     ghsa: GHSA-53xf-vx4x-pr96
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N'

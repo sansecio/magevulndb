@@ -3,14 +3,12 @@ composer:
   - amasty/module-import-core
 update_url: 'https://amasty.com/import-orders-for-magento-2.html'
 advisories:
-  - id: ff934ccc-5f79-5370-93ed-ddc60ec5e5fb
-    title: 'Amasty_ImportCore vulnerability, fixed in 1.14.1'
+  - title: 'Amasty_ImportCore vulnerability, fixed in 1.14.1'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<1.14.1'
-  - id: ea98835a-bf76-5298-982d-1d5977f66d06
-    title: 'Unrestricted import directories expose server files and remote import sources allow SSRF'
+  - title: 'Unrestricted import directories expose server files and remote import sources allow SSRF'
     published: '2026-12-18'
     severity: high
     access: admin

@@ -1,8 +1,7 @@
 module: Payone_Core
 update_url: 'https://github.com/PAYONE-GmbH/magento-2/releases/tag/v3.5.0'
 advisories:
-  - id: b82757c4-f694-5e44-93e9-c4e1215463d9
-    title: 'Cross-site scripting on the checkout page'
+  - title: 'Cross-site scripting on the checkout page'
     published: '2022-06-21'
     severity: medium
     reference: 'https://github.com/PAYONE-GmbH/magento-2/releases/tag/v3.5.0'

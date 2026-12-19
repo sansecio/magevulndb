@@ -3,8 +3,7 @@ composer:
   - amasty/module-geoip-redirect-hyva
 update_url: 'https://amasty.com/geoip-redirect-for-magento-2.html'
 advisories:
-  - id: ae05754f-440c-59d0-8fa2-d09ae30aaa30
-    title: 'Amasty_GeoipRedirectHyva vulnerability, fixed in 1.1.5'
+  - title: 'Amasty_GeoipRedirectHyva vulnerability, fixed in 1.1.5'
     published: '2026-08-25'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -3,8 +3,7 @@ composer:
   - magebit/module-magento2-configurator
 update_url: 'https://github.com/magebitcom/magento2-configurator/releases/tag/2.0.9'
 advisories:
-  - id: 010a50bc-aa35-5975-8b3a-63b5c20ae78b
-    title: 'Missing certificate validation for remote configuration sources'
+  - title: 'Missing certificate validation for remote configuration sources'
     published: '2026-12-08'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N'
     reference: 'https://github.com/magebitcom/magento2-configurator/pull/52'

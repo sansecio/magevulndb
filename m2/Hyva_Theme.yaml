@@ -4,8 +4,7 @@ composer:
 update_url: 'https://github.com/hyva-themes/magento2-theme-module/releases/tag/1.5.7'
 notes: 'Check the installed Composer version. The module does not declare a version in its own metadata.'
 advisories:
-  - id: 30045ef7-73a9-54ce-942f-403e8c73ee42
-    title: 'Stored cross-site scripting in bundle product option labels'
+  - title: 'Stored cross-site scripting in bundle product option labels'
     published: '2026-12-11'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N'
     reference: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label'

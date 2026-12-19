@@ -1,8 +1,7 @@
 module: CommerceExtensions_Advancedcustomerimportexport
 update_url: 'https://www.commerceextensions.com/advanced-customer-import-export-csv-xml.html'
 advisories:
-  - id: 65000aab-7565-515d-8631-39ee3560efe6
-    title: 'Unauthenticated arbitrary file disclosure through import and export'
+  - title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-03-27'
     severity: high
     access: guest

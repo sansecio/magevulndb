@@ -3,8 +3,7 @@ composer:
   - amasty/module-request-quote-pro-functionality
 update_url: 'https://amasty.com/request-a-quote-for-magento-2.html'
 advisories:
-  - id: 2eb5fa05-caee-535b-af20-0e7c2688fa39
-    title: 'Amasty_RequestQuoteProFunctionality vulnerability, fixed in 1.2.3'
+  - title: 'Amasty_RequestQuoteProFunctionality vulnerability, fixed in 1.2.3'
     published: '2026-10-03'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

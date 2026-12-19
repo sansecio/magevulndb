@@ -3,8 +3,7 @@ composer:
   - amasty/rma-graphql
 update_url: 'https://amasty.com/rma-for-magento-2.html'
 advisories:
-  - id: df2c849c-5f5d-5650-bfe3-6e6017145b58
-    title: 'Unauthorized access to order details through guest returns in RMA GraphQL'
+  - title: 'Unauthorized access to order details through guest returns in RMA GraphQL'
     published: '2026-12-18'
     severity: high
     access: guest

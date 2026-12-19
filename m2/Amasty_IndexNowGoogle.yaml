@@ -3,8 +3,7 @@ composer:
   - amasty/module-google-indexing-api
 update_url: 'https://amasty.com/google-indexing-api-for-magento-2.html'
 advisories:
-  - id: c0290d72-32a2-5397-80bf-915a1988d172
-    title: 'Amasty_IndexNowGoogle vulnerability, fixed in 1.0.2'
+  - title: 'Amasty_IndexNowGoogle vulnerability, fixed in 1.0.2'
     published: '2026-07-03'
     severity: low
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

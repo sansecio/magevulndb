@@ -1,8 +1,7 @@
 module: dealer4dealer_xcore
 update_url: 'https://github.com/dealer4dealer/magento1-soapapi/pull/35'
 advisories:
-  - id: 5b858358-a019-59fa-a5ee-eb7d0b91811d
-    title: 'PHP object injection through admin settings'
+  - title: 'PHP object injection through admin settings'
     published: '2021-01-14'
     # The reporter dates the issue to 1.1.0.
     severity: high

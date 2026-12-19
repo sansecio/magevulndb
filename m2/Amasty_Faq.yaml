@@ -3,8 +3,7 @@ composer:
   - amasty/module-faq-product-questions
 update_url: 'https://amasty.com/faq-and-product-questions-for-magento-2.html'
 advisories:
-  - id: 6336debf-b631-5747-95f9-379f33c65ac9
-    title: 'Amasty_Faq vulnerability, fixed in 2.16.0'
+  - title: 'Amasty_Faq vulnerability, fixed in 2.16.0'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -3,8 +3,7 @@ composer:
   - amasty/product-option-templates
 update_url: 'https://amasty.com/custom-product-option-templates-for-magento-2.html'
 advisories:
-  - id: b1faf4f3-138f-5118-9500-5c9b2f773a74
-    title: 'Amasty_Prot vulnerability, fixed in 1.7.2'
+  - title: 'Amasty_Prot vulnerability, fixed in 1.7.2'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

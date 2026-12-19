@@ -1,8 +1,7 @@
 module: CommerceExtensions_Customerreviewsimportexport
 update_url: 'https://www.commerceextensions.com/import-export-bulk-customer-reviews-csv-xml.html'
 advisories:
-  - id: bd443b62-865c-5900-82c7-88675799296d
-    title: 'Unauthenticated arbitrary file disclosure through import and export'
+  - title: 'Unauthenticated arbitrary file disclosure through import and export'
     published: '2019-04-23'
     severity: high
     access: guest

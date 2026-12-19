@@ -1,8 +1,7 @@
 module: WeltPixel_GA4OpenAISS
 update_url: 'https://docs.weltpixel.com/OpenAIAdsAddon/User-Guide-WeltPixel-OpenAI-Ads-Addon.html'
 advisories:
-  - id: 2feef85d-5511-5550-a02a-086936969f6d
-    title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
+  - title: 'Unauthorized conversion tracking for other sessions’ orders and carts'
     published: '2026-09-17'
     severity: medium
     access: guest

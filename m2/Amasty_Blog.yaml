@@ -3,8 +3,7 @@ composer:
   - amasty/blog
 update_url: 'https://amasty.com/blog-pro-for-magento-2.html'
 advisories:
-  - id: 27894d8b-22ed-5b1c-88ad-76a78299b708
-    title: 'Amasty_Blog vulnerability, fixed in 3.0.0'
+  - title: 'Amasty_Blog vulnerability, fixed in 3.0.0'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

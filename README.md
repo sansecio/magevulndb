@@ -69,7 +69,8 @@ This script only works under Magento 1. For Magento 2, use Magerun instead.
 
 Submit public advisories as YAML. Add each issue to `advisories` in `m1/<Module_Name>.yaml` or `m2/<Module_Name>.yaml`. Keep the filename and module name identical, including case. See the [schema](schema/module.schema.json) and [XTENTO example](m2/Xtento_PdfCustomizer.yaml).
 
-- For a new advisory, run `python3 scripts/advisory_id.py m2 Vendor_Module 'Original advisory title'` and copy the UUIDv5 into `id`. Use `m1` for Magento 1. Give each issue in a module a distinct title. Never regenerate the ID when editing an advisory.
+- Omit `id` for new advisories. Give each issue in a module a distinct title. Sansec generates a UUIDv5 from the platform (`m1` or `m2`), module name and title. Case matters. Extra whitespace in the title does not.
+- Keep any existing `id`. Before you change the title or move a published advisory to another module or platform, copy its UUID from the JSON feed into `id`. If you cannot access the feed, recover the UUID from the original values with `python3 scripts/advisory_id.py m2 Vendor_Module 'Original advisory title'`.
 - Use the public advisory date for `published`. Imported CSV entries use their first listing date.
 - Record the CVE ID in `cve` and the GitHub Security Advisory ID in `ghsa` when available. Both can apply to the same issue. The `cvss` vector describes severity, not identity. See [MageOS_PageBuilderTemplateImportExport](m2/MageOS_PageBuilderTemplateImportExport.yaml).
 - Cite a verifiable source in `reference` or name the researcher in `credit`. Set `known_exploited: true` only with evidence of exploitation.
@@ -89,7 +90,7 @@ There are many good initiatives already, however they either lack a simple web G
 
 ### What if a module has multiple security issues over time?
 
-Keep each issue as a separate advisory with its own ID and affected versions. Check all matching advisories before choosing an upgrade.
+Give each issue its own title and affected versions. Check all matching advisories before choosing an upgrade.
 
 ### What about modules that are known under several names?
 

@@ -3,14 +3,12 @@ composer:
   - amasty/rma
 update_url: 'https://amasty.com/rma-for-magento-2.html'
 advisories:
-  - id: d5848475-a7b7-52ca-a931-16aaa84f31a7
-    title: 'Amasty_Rma vulnerability, fixed in 2.11.0'
+  - title: 'Amasty_Rma vulnerability, fixed in 2.11.0'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.11.0'
-  - id: b20b6c26-55e4-53f8-b742-b959b9eb78dd
-    title: 'Path traversal in RMA chat, order disclosure and customer account takeover through guest returns'
+  - title: 'Path traversal in RMA chat, order disclosure and customer account takeover through guest returns'
     published: '2026-12-18'
     severity: high
     access: guest

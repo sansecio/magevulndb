@@ -3,8 +3,7 @@ composer:
   - amasty/multiple-wishlist-graphql
 update_url: 'https://amasty.com/multiple-wishlist-for-magento-2.html'
 advisories:
-  - id: 55d3afca-b3b4-5d29-9b54-e94979798c1c
-    title: 'Amasty_MultipleWishlistGraphql vulnerability, fixed in 1.0.3'
+  - title: 'Amasty_MultipleWishlistGraphql vulnerability, fixed in 1.0.3'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

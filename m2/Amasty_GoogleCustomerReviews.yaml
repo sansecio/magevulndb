@@ -3,8 +3,7 @@ composer:
   - amasty/module-google-customer-reviews
 update_url: 'https://amasty.com/google-customer-reviews-for-magento-2.html'
 advisories:
-  - id: 35c38119-4696-5748-8a44-43a033931425
-    title: 'Amasty_GoogleCustomerReviews vulnerability, fixed in 1.1.1'
+  - title: 'Amasty_GoogleCustomerReviews vulnerability, fixed in 1.1.1'
     published: '2026-08-13'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

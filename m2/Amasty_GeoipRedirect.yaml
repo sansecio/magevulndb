@@ -3,8 +3,7 @@ composer:
   - amasty/geoipredirect
 update_url: 'https://amasty.com/geoip-redirect-for-magento-2.html'
 advisories:
-  - id: 783507f0-0bef-5373-b7b2-6f52ed3f4958
-    title: 'Amasty_GeoipRedirect vulnerability, fixed in 1.7.4'
+  - title: 'Amasty_GeoipRedirect vulnerability, fixed in 1.7.4'
     published: '2019-06-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

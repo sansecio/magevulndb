@@ -1,8 +1,7 @@
 module: Rootways_Authorizecim
 update_url: 'https://www.rootways.com/magento-2-authorize-net-cim-extension'
 advisories:
-  - id: 069ee151-4bb5-5e5b-9185-afcea0c26cf3
-    title: 'Rootways_Authorizecim vulnerability, fixed in 4.1.5'
+  - title: 'Rootways_Authorizecim vulnerability, fixed in 4.1.5'
     published: '2026-11-17'
     cve: CVE-2026-130583
     ghsa: GHSA-qm2w-gc8x-h327

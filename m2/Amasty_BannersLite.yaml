@@ -3,8 +3,7 @@ composer:
   - amasty/module-banners-lite
 update_url: 'https://amasty.com/promo-banners-for-magento-2.html'
 advisories:
-  - id: 14f1d2b6-40c6-5541-8d2b-8cfd4701772d
-    title: 'Amasty_BannersLite vulnerability, fixed in 1.2.9'
+  - title: 'Amasty_BannersLite vulnerability, fixed in 1.2.9'
     published: '2026-07-01'
     severity: low
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

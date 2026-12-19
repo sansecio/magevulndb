@@ -3,8 +3,7 @@ composer:
   - amasty/module-magento-custom-form
 update_url: 'https://amasty.com/custom-form-for-magento-2.html'
 advisories:
-  - id: 90635da4-f73a-5c03-80fc-f7efad527de5
-    title: 'Amasty_Customform vulnerability, fixed in 1.21.3'
+  - title: 'Amasty_Customform vulnerability, fixed in 1.21.3'
     published: '2026-09-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

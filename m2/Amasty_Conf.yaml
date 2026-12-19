@@ -3,8 +3,7 @@ composer:
   - amasty/color-swatches-pro
 update_url: 'https://amasty.com/color-swatches-pro-for-magento-2.html'
 advisories:
-  - id: 8a7e3f40-6b5f-55fd-8da5-18ff133ba6b4
-    title: 'Amasty_Conf vulnerability, fixed in 2.11.1'
+  - title: 'Amasty_Conf vulnerability, fixed in 2.11.1'
     published: '2026-08-13'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -1,8 +1,7 @@
 module: AW_Advancedreports
 update_url: 'https://ecommerce.aheadworks.com/magento-extensions/advanced-reports.html'
 advisories:
-  - id: 73d37fde-ceb3-518f-8b14-ede311aaede2
-    title: 'AW_Advancedreports vulnerability, fixed in 2.8.2'
+  - title: 'AW_Advancedreports vulnerability, fixed in 2.8.2'
     published: '2019-02-15'
     known_exploited: true
     uri:

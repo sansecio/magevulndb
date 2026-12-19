@@ -3,8 +3,7 @@ composer:
   - amasty/preorder
 update_url: 'https://amasty.com/pre-order-for-magento-2.html'
 advisories:
-  - id: 646b9d67-0280-5f55-862c-f513c55f9872
-    title: 'Amasty_Preorder vulnerability, fixed in 2.1.2'
+  - title: 'Amasty_Preorder vulnerability, fixed in 2.1.2'
     published: '2026-09-17'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

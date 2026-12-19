@@ -3,8 +3,7 @@ composer:
   - amasty/blog-graphql
 update_url: 'https://amasty.com/blog-pro-for-magento-2.html'
 advisories:
-  - id: dfa29840-7975-5a37-b831-f86ef67ed81e
-    title: 'Amasty_BlogGraphQl vulnerability, fixed in 1.3.6'
+  - title: 'Amasty_BlogGraphQl vulnerability, fixed in 1.3.6'
     published: '2026-10-05'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

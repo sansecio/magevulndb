@@ -1,8 +1,7 @@
 module: Hexasoft_IP2LocationCountryBlocker
 update_url: 'https://commercemarketplace.adobe.com/hexasoft-ip2location-countryblocker.html'
 advisories:
-  - id: 0c38a5a1-5a3d-5599-af49-08e4f4c2f7aa
-    title: 'Hexasoft_IP2LocationCountryBlocker vulnerability, fixed in 1.2.0'
+  - title: 'Hexasoft_IP2LocationCountryBlocker vulnerability, fixed in 1.2.0'
     published: '2025-09-02'
     reference: 'https://commercemarketplace.adobe.com/hexasoft-ip2location-countryblocker.html'
     affected: '<1.2.0'

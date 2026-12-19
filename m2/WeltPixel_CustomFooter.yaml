@@ -1,8 +1,7 @@
 module: WeltPixel_CustomFooter
 update_url: 'https://docs.weltpixel.com/PearlTheme/User-Guide-WeltPixel-Pearl-Theme-Magento2.html#change-log'
 advisories:
-  - id: 24aceaec-6183-59bd-a38e-55734ad07c48
-    title: 'Stylesheet injection through footer settings'
+  - title: 'Stylesheet injection through footer settings'
     published: '2026-09-17'
     severity: low
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

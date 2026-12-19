@@ -1,8 +1,7 @@
 module: VladimirPopov_WebForms
 update_url: 'https://mageme.com/magento-form-builder.html'
 advisories:
-  - id: 111914ee-863d-55ff-b2a4-522a8f1357d2
-    title: 'Cross-site scripting in WebForms Pro'
+  - title: 'Cross-site scripting in WebForms Pro'
     published: '2018-12-05'
     severity: medium
     uri:

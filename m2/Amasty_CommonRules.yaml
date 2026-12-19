@@ -3,8 +3,7 @@ composer:
   - amasty/system-common-rules
 update_url: 'https://amasty.com/shipping-restrictions-for-magento-2.html'
 advisories:
-  - id: f871e2dc-57b1-5e17-9d5e-9a438b74fc1a
-    title: 'Amasty_CommonRules vulnerability, fixed in 2.5.5'
+  - title: 'Amasty_CommonRules vulnerability, fixed in 2.5.5'
     published: '2026-11-01'
     severity: high
     access: admin

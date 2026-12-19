@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-affiliate
 update_url: 'https://aheadworks.com/affiliate-extension-for-magento-2'
 advisories:
-  - id: f2b13ef2-80f5-55e8-868a-eed32e2d9ac4
-    title: 'Insufficient access control for affiliate accounts, coupons and payouts'
+  - title: 'Insufficient access control for affiliate accounts, coupons and payouts'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.6.2'

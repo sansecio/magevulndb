@@ -3,8 +3,7 @@ composer:
   - alekseon/custom-forms-builder
 update_url: 'https://github.com/Alekseon/magento2-custom-forms-builder'
 advisories:
-  - id: c4a3600e-cca6-5b38-98ab-38e03ef8a540
-    title: 'Missing role checks for form management'
+  - title: 'Missing role checks for form management'
     published: '2026-11-23'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
     reference: 'https://github.com/Alekseon/magento2-custom-forms-builder/commit/7b79905e1bdce96489dea5ea6fc4330ad6350321'

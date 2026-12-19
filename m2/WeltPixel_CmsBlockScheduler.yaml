@@ -1,8 +1,7 @@
 module: WeltPixel_CmsBlockScheduler
 update_url: 'https://docs.weltpixel.com/CMSBlockScheduler/User-Guide-WeltPixel-Cms-Block-Scheduler-Targeting-Magento2.html'
 advisories:
-  - id: fc3b13ac-2634-5ac2-92d2-44073f37a19c
-    title: 'Premature publication of scheduled CMS blocks on unrelated edits'
+  - title: 'Premature publication of scheduled CMS blocks on unrelated edits'
     published: '2026-09-17'
     severity: low
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

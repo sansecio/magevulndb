@@ -3,8 +3,7 @@ composer:
   - multisafepay/magento2-adminhtml
 update_url: 'https://github.com/MultiSafepay/magento2-adminhtml'
 advisories:
-  - id: 001bbce1-86c3-52bd-b581-9450428c1e6c
-    title: 'Missing role checks for payment logs and API key validation'
+  - title: 'Missing role checks for payment logs and API key validation'
     published: '2026-12-03'
     ghsa: GHSA-g9ww-45rm-2f66
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N'

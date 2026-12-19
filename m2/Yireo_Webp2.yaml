@@ -3,8 +3,7 @@ composer:
   - yireo/magento2-webp2
 update_url: 'https://github.com/yireo/Yireo_Webp2'
 advisories:
-  - id: 89a860a3-6d0d-5308-b59f-63fe290181e1
-    title: 'Incorrect authorization for sending test email'
+  - title: 'Incorrect authorization for sending test email'
     published: '2026-11-23'
     ghsa: GHSA-hcg6-4mm4-2x26
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L'

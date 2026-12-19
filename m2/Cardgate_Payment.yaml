@@ -1,8 +1,7 @@
 module: Cardgate_Payment
 update_url: 'https://github.com/cardgate/magento2/releases'
 advisories:
-  - id: 2b03d27b-e146-58c4-a4d3-ae9bb2efe474
-    title: 'Payment diversion and order status spoofing via unverified callbacks'
+  - title: 'Payment diversion and order status spoofing via unverified callbacks'
     published: '2019-09-02'
     # https://github.com/cardgate/magento2/issues/54
     cve: CVE-2020-8818

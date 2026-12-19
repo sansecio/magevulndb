@@ -3,13 +3,11 @@ composer:
   - aheadworks/module-popup
 update_url: 'https://aheadworks.com/pop-up-pro-extension-for-magento-2'
 advisories:
-  - id: 8ad04536-81dd-5113-bef8-30101f6ff4b2
-    title: 'Security issue in popup preview'
+  - title: 'Security issue in popup preview'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/pop-up-pro-extension-for-magento-2#changelog'
     affected: '<1.4.0'
-  - id: 67bc900a-1b5d-5211-8f84-3ca9a70ff6ca
-    title: 'Security issues in cookie handling, the admin conditions builder and admin actions'
+  - title: 'Security issues in cookie handling, the admin conditions builder and admin actions'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/pop-up-pro-extension-for-magento-2#changelog'
     affected: '<1.4.1'

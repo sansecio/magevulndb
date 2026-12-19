@@ -3,8 +3,7 @@ composer:
   - amasty/gdpr-cookie
 update_url: 'https://amasty.com/cookie-consent-for-magento-2.html'
 advisories:
-  - id: a5271aca-9ce4-5935-a2f1-25290eececb6
-    title: 'Amasty_GdprCookie vulnerability, fixed in 2.18.1'
+  - title: 'Amasty_GdprCookie vulnerability, fixed in 2.18.1'
     published: '2026-07-03'
     severity: low
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

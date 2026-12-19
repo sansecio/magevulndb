@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-exit-popup-pro
 update_url: 'https://aheadworks.com/exit-popup-pro-for-magento-2'
 advisories:
-  - id: 9c2f2955-e5c1-5038-ac2b-e8545c3e25e9
-    title: 'Security issues in popup preview, coupon generation and the conditions builder'
+  - title: 'Security issues in popup preview, coupon generation and the conditions builder'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.2.0'

@@ -1,8 +1,7 @@
 module: WeltPixel_ProductPage
 update_url: 'https://docs.weltpixel.com/PearlTheme/User-Guide-WeltPixel-Pearl-Theme-Magento2.html#change-log'
 advisories:
-  - id: 33928cce-a9cb-542e-a53e-f61f72b6c0e0
-    title: 'Stored SQL injection in visitor counter settings and reflected XSS in review links'
+  - title: 'Stored SQL injection in visitor counter settings and reflected XSS in review links'
     published: '2026-09-17'
     severity: high
     access: admin

@@ -3,8 +3,7 @@ composer:
   - amasty/module-mega-menu-lite
 update_url: 'https://amasty.com/mega-menu-for-magento-2.html'
 advisories:
-  - id: 9f488a2a-cda8-5260-a6df-3070e6fce044
-    title: 'Amasty_MegaMenuLite vulnerability, fixed in 1.5.10'
+  - title: 'Amasty_MegaMenuLite vulnerability, fixed in 1.5.10'
     published: '2026-10-03'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

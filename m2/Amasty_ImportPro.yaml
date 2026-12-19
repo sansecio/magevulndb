@@ -3,14 +3,12 @@ composer:
   - amasty/module-import-pro
 update_url: 'https://amasty.com/import-and-export-for-magento-2.html'
 advisories:
-  - id: 6fa849e7-ec43-55da-9ade-8d16ac4a046e
-    title: 'Amasty_ImportPro vulnerability, fixed in 2.1.2'
+  - title: 'Amasty_ImportPro vulnerability, fixed in 2.1.2'
     published: '2026-08-13'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'
     affected: '<2.1.2'
-  - id: 7295f039-43a2-5360-b7a6-2f3b4122dae6
-    title: 'Arbitrary server file disclosure and SSRF through import sources'
+  - title: 'Arbitrary server file disclosure and SSRF through import sources'
     published: '2026-12-18'
     severity: high
     access: admin

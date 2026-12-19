@@ -1,8 +1,7 @@
 module: FME_Productattachments
 update_url: 'https://www.fmeextensions.com/magento-product-attachments-file-uploads-extension.html'
 advisories:
-  - id: 72450cd9-2d47-57b0-bf9e-9969f773a7f5
-    title: 'Critical security issue in Product Attachments'
+  - title: 'Critical security issue in Product Attachments'
     published: '2018-12-05'
     severity: critical
     uri:

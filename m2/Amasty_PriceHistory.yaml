@@ -3,8 +3,7 @@ composer:
   - amasty/module-price-history
 update_url: 'https://amasty.com/omnibus-price-tracker-for-magento-2.html'
 advisories:
-  - id: 08942712-934f-5ef2-899b-769a4b751d39
-    title: 'Amasty_PriceHistory vulnerability, fixed in 1.7.2'
+  - title: 'Amasty_PriceHistory vulnerability, fixed in 1.7.2'
     published: '2026-07-03'
     severity: low
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

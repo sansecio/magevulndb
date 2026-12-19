@@ -1,8 +1,7 @@
 module: CommerceThemes_GuestToReg
 abandoned: true
 advisories:
-  - id: 3768ce2d-94c4-5e79-923b-387b5955a912
-    title: 'SQL injection in guest registration'
+  - title: 'SQL injection in guest registration'
     published: '2018-12-05'
     severity: high
     known_exploited: true

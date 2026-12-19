@@ -3,8 +3,7 @@ composer:
   - amasty/rgrid
 update_url: 'https://amasty.com/promotions-manager-for-magento-2.html'
 advisories:
-  - id: 04bc9786-c54f-55f7-8193-f2c40a1f040b
-    title: 'Amasty_Rgrid vulnerability, fixed in 1.0.11'
+  - title: 'Amasty_Rgrid vulnerability, fixed in 1.0.11'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

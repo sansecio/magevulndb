@@ -1,8 +1,7 @@
 module: WeltPixel_EnhancedEmail
 update_url: 'https://docs.weltpixel.com/EnhancedEmail/User-Guide-WeltPixel-EnhancedEmail-Magento2.html'
 advisories:
-  - id: ec45c38e-137a-5b2a-aae4-278aac5ae912
-    title: 'Unescaped customer data in order email scripts and missing test-send authorization'
+  - title: 'Unescaped customer data in order email scripts and missing test-send authorization'
     published: '2026-09-17'
     severity: medium
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

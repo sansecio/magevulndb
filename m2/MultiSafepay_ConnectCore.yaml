@@ -3,8 +3,7 @@ composer:
   - multisafepay/magento2-core
 update_url: 'https://github.com/MultiSafepay/magento2-core'
 advisories:
-  - id: dee46403-c71d-56d4-a6d0-bdb23eb72bbb
-    title: 'Order security tokens not bound to individual orders'
+  - title: 'Order security tokens not bound to individual orders'
     published: '2026-12-03'
     ghsa: GHSA-r8mf-c4mq-g2r2
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N'

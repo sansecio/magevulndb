@@ -3,8 +3,7 @@ composer:
   - amasty/email-unsubscribe
 update_url: 'https://amasty.com/blog-pro-for-magento-2.html'
 advisories:
-  - id: aa146b72-d1ad-5325-ae45-47f68e577aa5
-    title: 'Amasty_EmailUnsubscribe vulnerability, fixed in 1.0.2'
+  - title: 'Amasty_EmailUnsubscribe vulnerability, fixed in 1.0.2'
     published: '2026-10-05'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

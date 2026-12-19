@@ -3,8 +3,7 @@ composer:
   - diepxuan/module-autologin
 update_url: 'https://github.com/diepxuan/module-autologin'
 advisories:
-  - id: 35146463-7dd7-5983-ac82-8264b43e71ac
-    title: 'Missing authentication for automatic admin login'
+  - title: 'Missing authentication for automatic admin login'
     published: '2026-12-09'
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H'
     reference: 'https://github.com/diepxuan/module-autologin/commit/2a942827e96e64c03bbce9a8d55954048781bd94'

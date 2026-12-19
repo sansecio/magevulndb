@@ -3,8 +3,7 @@ composer:
   - elgentos/magento2-consentmode-v2
 update_url: 'https://github.com/elgentos/magento2-consentmode-v2/releases/tag/1.1.1'
 advisories:
-  - id: d1b9b2b3-15e0-5630-bcc1-19f7264f35e6
-    title: 'Cross-site scripting in the Hyvä consent banner'
+  - title: 'Cross-site scripting in the Hyvä consent banner'
     published: '2026-11-27'
     ghsa: GHSA-jp82-8m8m-xf5w
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N'

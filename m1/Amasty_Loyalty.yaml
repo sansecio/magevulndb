@@ -1,8 +1,7 @@
 module: Amasty_Loyalty
 update_url: 'https://amasty.com/magento-loyalty-program.html'
 advisories:
-  - id: 422ad471-bd5d-5a9e-b28a-370eafe91636
-    title: 'Amasty_Loyalty vulnerability, fixed in 1.14.2'
+  - title: 'Amasty_Loyalty vulnerability, fixed in 1.14.2'
     published: '2018-12-11'
     reference: 'https://amasty.com/magento-loyalty-program.html'
     affected: '<1.14.2'

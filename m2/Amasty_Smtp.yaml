@@ -3,8 +3,7 @@ composer:
   - amasty/smtp
 update_url: 'https://amasty.com/smtp-email-settings-for-magento-2.html'
 advisories:
-  - id: d8d93cab-7a53-500c-bbae-24dfcff306ea
-    title: 'Amasty_Smtp vulnerability, fixed in 2.3.4'
+  - title: 'Amasty_Smtp vulnerability, fixed in 2.3.4'
     published: '2026-08-25'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

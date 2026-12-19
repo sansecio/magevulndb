@@ -3,8 +3,7 @@ composer:
   - amasty/module-pdf-customizer
 update_url: 'https://amasty.com/pdf-customizer-for-magento-2.html'
 advisories:
-  - id: 49dc95f6-9891-5dfc-bc7c-90744b269354
-    title: 'Amasty_PDFCustom vulnerability, fixed in 1.7.1'
+  - title: 'Amasty_PDFCustom vulnerability, fixed in 1.7.1'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

@@ -3,8 +3,7 @@ composer:
   - amasty/module-multiple-wishlist-guest
 update_url: 'https://amasty.com/multiple-wishlist-for-magento-2.html'
 advisories:
-  - id: 7330cace-9e9d-5ff9-8412-84cd480a7c5e
-    title: 'Amasty_MWishlistGuest vulnerability, fixed in 1.0.1'
+  - title: 'Amasty_MWishlistGuest vulnerability, fixed in 1.0.1'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

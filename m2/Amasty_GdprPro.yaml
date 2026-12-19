@@ -3,8 +3,7 @@ composer:
   - amasty/module-gdpr-pro
 update_url: 'https://amasty.com/gdpr-for-magento-2.html'
 advisories:
-  - id: d5a922ff-9f97-5b4d-a1ad-3af867b3e7ef
-    title: 'Amasty_GdprPro vulnerability, fixed in 2.19.2'
+  - title: 'Amasty_GdprPro vulnerability, fixed in 2.19.2'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

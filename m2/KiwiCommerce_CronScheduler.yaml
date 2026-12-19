@@ -4,8 +4,7 @@ composer:
 update_url: 'https://kiwicommerce.co.uk/product/cron-scheduler/'
 notes: 'The vendor distributes the fixed release on its website, not Packagist.'
 advisories:
-  - id: d1abc954-8992-5e2a-b01e-765cff43c392
-    title: 'Missing role checks for cron job management'
+  - title: 'Missing role checks for cron job management'
     published: '2026-11-24'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
     reference: 'https://github.com/sansecio/magevulndb/pull/175'

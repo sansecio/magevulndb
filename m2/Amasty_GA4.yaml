@@ -3,8 +3,7 @@ composer:
   - amasty/module-ga4
 update_url: 'https://amasty.com/google-tag-manager-for-magento-2.html'
 advisories:
-  - id: f0e72ffe-b87c-5bd8-bda9-16391b276509
-    title: 'Amasty_GA4 vulnerability, fixed in 3.3.0'
+  - title: 'Amasty_GA4 vulnerability, fixed in 3.3.0'
     published: '2026-10-03'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

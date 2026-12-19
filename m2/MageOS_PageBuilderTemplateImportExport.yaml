@@ -3,8 +3,7 @@ composer:
   - mage-os/module-pagebuilder-template-import-export
 update_url: 'https://github.com/mage-os/module-pagebuilder-template-import-export/releases/tag/1.9.0'
 advisories:
-  - id: 75809fac-f3cc-5ef4-beef-307f3729871f
-    title: 'MageOS_PageBuilderTemplateImportExport vulnerability, fixed in 1.9.0'
+  - title: 'MageOS_PageBuilderTemplateImportExport vulnerability, fixed in 1.9.0'
     published: '2026-08-05'
     cve: CVE-2026-104818
     ghsa: GHSA-hrj3-88v2-6wjx

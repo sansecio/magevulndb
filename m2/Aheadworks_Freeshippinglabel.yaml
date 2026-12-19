@@ -3,8 +3,7 @@ composer:
   - aheadworks/module-freeshippinglabel
 update_url: 'https://aheadworks.com/free-shipping-bar-extension-for-magento-2'
 advisories:
-  - id: 7ecd7657-3591-5429-8b68-71175d5a125a
-    title: 'Security issues in the conditions builder and custom CSS output'
+  - title: 'Security issues in the conditions builder and custom CSS output'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<1.3.6'

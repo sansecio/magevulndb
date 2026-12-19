@@ -1,8 +1,7 @@
 module: AW_Advancednewsletter
 update_url: 'https://ecommerce.aheadworks.com/magento-extensions/advanced-newsletter.html'
 advisories:
-  - id: 72bd7be1-8184-5880-b395-79f18fe32a71
-    title: 'AW_Advancednewsletter vulnerability, fixed in 2.3.5'
+  - title: 'AW_Advancednewsletter vulnerability, fixed in 2.3.5'
     published: '2018-12-05'
     cve: CVE-2014-1634
     ghsa: GHSA-pr7r-fmcf-pf29

@@ -1,8 +1,7 @@
 module: Addonline_SoColissimo
 update_url: 'http://www.modules-ecommerce.fr'
 advisories:
-  - id: c102eda9-6210-50d3-a921-8ec8ca3da10a
-    title: 'SQL injection in the shipping address lookup'
+  - title: 'SQL injection in the shipping address lookup'
     published: '2019-04-25'
     severity: high
     known_exploited: true

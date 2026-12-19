@@ -1,8 +1,7 @@
 module: Bss_MultiWishlist
 update_url: 'https://bsscommerce.com/magento-2-multiple-wishlists-extension.html'
 advisories:
-  - id: 3922e167-8d30-5311-88ce-a5cbce3f277a
-    title: 'Cross-site scripting in multiple wishlists'
+  - title: 'Cross-site scripting in multiple wishlists'
     published: '2019-12-11'
     severity: medium
     reference: 'https://github.com/sansecio/magevulndb/pull/64'

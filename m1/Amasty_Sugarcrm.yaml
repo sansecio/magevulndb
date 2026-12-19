@@ -2,7 +2,6 @@ module: Amasty_Sugarcrm
 unconfirmed: true
 update_url: 'https://amasty.com/magento-sugarcrm-bridge.html'
 advisories:
-  - id: c7690a32-f385-5948-9617-17f79aff697b
-    title: 'Amasty_Sugarcrm vulnerability, fixed in 1.6.6'
+  - title: 'Amasty_Sugarcrm vulnerability, fixed in 1.6.6'
     published: '2018-12-11'
     affected: '<1.6.6'

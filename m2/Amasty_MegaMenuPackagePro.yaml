@@ -3,8 +3,7 @@ composer:
   - amasty/module-mega-menu-package-pro
 update_url: 'https://amasty.com/mega-menu-for-magento-2.html'
 advisories:
-  - id: 439f6906-eaf5-5981-b3e5-0ec57b729c82
-    title: 'Amasty_MegaMenuPackagePro vulnerability, fixed in 2.8.1'
+  - title: 'Amasty_MegaMenuPackagePro vulnerability, fixed in 2.8.1'
     published: '2026-07-01'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

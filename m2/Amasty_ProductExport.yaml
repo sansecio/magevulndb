@@ -3,8 +3,7 @@ composer:
   - amasty/module-product-export
 update_url: 'https://amasty.com/export-products-for-magento-2.html'
 advisories:
-  - id: 97d0664d-5169-5342-9255-e6cedccdc533
-    title: 'Amasty_ProductExport vulnerability, fixed in 2.2.3'
+  - title: 'Amasty_ProductExport vulnerability, fixed in 2.2.3'
     published: '2026-08-13'
     severity: medium
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

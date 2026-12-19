@@ -1,8 +1,7 @@
 module: FME_Jobs
 update_url: 'https://www.fmeextensions.com/magento-open-jobs-manager.html'
 advisories:
-  - id: 492719d3-bebf-5e63-9149-d8c6bfa54c58
-    title: 'FME_Jobs vulnerability, unpatched'
+  - title: 'FME_Jobs vulnerability, unpatched'
     published: '2018-12-05'
     credit: 'Ryan Hoerr'
     affected: '*'

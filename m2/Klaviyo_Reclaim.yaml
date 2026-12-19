@@ -1,8 +1,7 @@
 module: Klaviyo_Reclaim
 update_url: 'https://github.com/klaviyo/magento2-klaviyo/releases'
 advisories:
-  - id: ee5b8091-0093-546b-b163-7775bb427624
-    title: 'Customer order data disclosure through guest cart recovery'
+  - title: 'Customer order data disclosure through guest cart recovery'
     published: '2021-05-26'
     ghsa: GHSA-hvgw-gg3p-295j
     # https://gist.github.com/JeroenBoersma/f5864a45e3df63b198a57abdff366df2

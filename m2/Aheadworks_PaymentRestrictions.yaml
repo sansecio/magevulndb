@@ -3,13 +3,11 @@ update_url: 'https://aheadworks.com/payment-and-shipping-restrictions-extension-
 version_scheme: nonstandard
 notes: 'The affected range uses the version of the Payment and Shipping Restrictions pack, which may not match the module version.'
 advisories:
-  - id: 0820f620-a99f-5176-ada7-27c41feecc70
-    title: 'Payment restrictions not enforced on all checkout paths'
+  - title: 'Payment restrictions not enforced on all checkout paths'
     published: '2026-11-03'
     reference: 'https://aheadworks.com/payment-and-shipping-restrictions-extension-for-magento-2#changelog'
     affected: '<2.0.3'
-  - id: a21c6ce7-d5f9-567d-8213-2cd0ae7be677
-    title: 'Payment restrictions by customer group not enforced when placing an order'
+  - title: 'Payment restrictions by customer group not enforced when placing an order'
     published: '2026-12-01'
     reference: 'https://aheadworks.com/blog/aheadworks-extension-november-updates-2026'
     affected: '<2.0.4'

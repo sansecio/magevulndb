@@ -3,8 +3,7 @@ composer:
   - amasty/module-report-builder
 update_url: 'https://amasty.com/custom-reports-for-magento-2.html'
 advisories:
-  - id: f82eca71-796c-50ae-84b6-6a22e5f2ffec
-    title: 'Amasty_ReportBuilder vulnerability, fixed in 1.7.2'
+  - title: 'Amasty_ReportBuilder vulnerability, fixed in 1.7.2'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

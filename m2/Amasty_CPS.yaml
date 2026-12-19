@@ -3,8 +3,7 @@ composer:
   - amasty/custom_product_sorting
 update_url: 'https://amasty.com/custom-product-sorting-add-on-for-shop-by-brand-for-magento-2.html'
 advisories:
-  - id: 00d4c766-9a0b-574e-9f31-83383183f6a9
-    title: 'Amasty_CPS vulnerability, fixed in 1.2.1'
+  - title: 'Amasty_CPS vulnerability, fixed in 1.2.1'
     published: '2026-08-07'
     severity: high
     reference: 'https://sansec.io/research/amasty-mass-disclosure'

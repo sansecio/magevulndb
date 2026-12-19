@@ -1,8 +1,7 @@
 module: WeltPixel_InstagramWidget
 update_url: 'https://docs.weltpixel.com/InstagramWidget/User-Guide-WeltPixel-Instagram-Widget-Advanced-Magento2.html'
 advisories:
-  - id: 8370cb8b-8462-5fd7-b932-90d6bd346fc1
-    title: 'Instagram access token exposed to visitors and unvalidated image URLs'
+  - title: 'Instagram access token exposed to visitors and unvalidated image URLs'
     published: '2026-09-17'
     severity: high
     reference: 'https://weltpixel.com/blogs/magento/magento-security-update-september-2026-weltpixel-1-17-5'

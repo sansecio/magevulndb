@@ -1,8 +1,7 @@
 module: FishPig_WordPress
 update_url: 'https://github.com/fishpig/magento2-wordpress-integration'
 advisories:
-  - id: f63e2e27-790c-5bb9-a415-3a41ea697521
-    title: 'FishPig_WordPress vulnerability, fixed in 3.33.4'
+  - title: 'FishPig_WordPress vulnerability, fixed in 3.33.4'
     published: '2026-10-21'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
     reference: 'https://github.com/fishpig/magento2-wordpress-integration/compare/3.33.1...3.33.4'

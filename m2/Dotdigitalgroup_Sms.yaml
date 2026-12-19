@@ -3,8 +3,7 @@ composer:
   - dotdigital/dotdigital-magento2-extension-sms
 update_url: 'https://github.com/dotmailer/dotmailer-magento2-extension-sms'
 advisories:
-  - id: e516ed77-2aa5-5b91-a02d-48f3700a4fbf
-    title: 'Unauthorized changes to customer address telephone numbers'
+  - title: 'Unauthorized changes to customer address telephone numbers'
     published: '2026-12-01'
     cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N'
     reference: 'https://github.com/dotmailer/dotmailer-magento2-extension-sms/commit/d2f499e2fcaf599b3c125b1a755d4a64de376874'
