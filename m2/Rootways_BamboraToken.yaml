@@ -10,6 +10,6 @@ advisories:
     known_exploited: true
     uri:
       - /rootways_bambora/applepay/index
-    reference: 'https://www.rootways.com/blog/security-update-bambora-extension-v309-apple-pay'
+    reference: 'https://sansec.io/research/rootways-authorize-net-apple-pay-ssrf#rootways-bambora-worldline'
     credit: Sansec
     affected: '<3.1.0'
