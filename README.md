@@ -14,9 +14,9 @@ The [Magento 1 CSV](magento1-vulnerable-extensions.csv) and [Magento 2 CSV](mage
 
 Magento is an attractive target for payment skimmers and the number of attacks has increased steadily since 2015. In 2018, attackers shifted from Magento core exploits (eg, Shoplift, brute force attacks on admin passwords) to [3rd party software components](https://gwillem.gitlab.io/2018/10/23/magecart-extension-0days/). This poses a practical problem: there is no central place where one can (programmatically) find out whether a particular module version has known security issues. This repository solves that!
 
-# Legacy CSV tools
+# Scan installed modules
 
-The Magerun plugins and the standalone command below still use the frozen CSVs. A clean result does not rule out vulnerabilities disclosed after the switch to YAML.
+The Magerun plugins and standalone script download the [MageVulnDB JSON feed](https://api.sansec.io/downloads/sigs/magevulndb.json) on each scan. They report every advisory that matches the installed version. Check all affected ranges before choosing an upgrade.
 
 ### Magerun module
 
@@ -36,15 +36,7 @@ git clone https://github.com/sansecio/magevulndb.git
 ```
 
 
-3. Scan your Magento install:
-```
-n98-magerun.phar dev:module:security
-```
-
-You can also use the `-q` flag to limit output to findings only.
-```
-n98-magerun.phar dev:module:security -q
-```
+3. Run `n98-magerun.phar dev:module:security` for Magento 1 or `n98-magerun2.phar dev:module:security` for Magento 2. Add `-q` to show only findings and errors.
 
 You can check the exit code, for example to fail a build when a vulnerable module is detected:
 
@@ -52,18 +44,16 @@ You can check the exit code, for example to fail a build when a vulnerable modul
 * exit code `1`: known vulnerabilities found
 * exit code `2`: vulnerability data could not be loaded
 
-### No magerun installed under Magento 1?
+### Magento 1 without Magerun
 
-To quickly check a Magento installation for vulnerable modules, run this command in SSH **at your Magento 1 site root**:
+Clone the repository outside the web root and run the script from your Magento 1 root:
 
-    php -r 'require_once("app/Mage.php");Mage::app();$config=Mage::getConfig()->getNode()->modules;$found=array();$list=fopen("https://raw.githubusercontent.com/gwillem/magevulndb/master/magento1-vulnerable-extensions.csv","r");while($list&&list($name,$version)=list($row["module"],$row["fixed_in"],,$row["reference"],$row["update"])=fgetcsv($list)){if(isset($name,$version,$config->{$name},$config->{$name}->version)&&(empty($version)||version_compare($config->{$name}->version,$version,"<"))){$found[]=$row;}}if($found){echo "Found possible vulnerable modules: ".print_r($found,1);}else{echo "No known vulnerable modules detected.";}'
+```sh
+git clone https://github.com/sansecio/magevulndb.git ~/magevulndb
+php ~/magevulndb/src/ModuleBlacklist/Magerun/standalone-module-scan.php
+```
 
-You can check the exit code, for example to fail a build when a vulnerable module is detected:
-
-* exit code `0`: no known vulnerabilities found
-* exit code `1`: known vulnerabilities found
-
-This script only works under Magento 1. For Magento 2, use Magerun instead.
+The script uses the same exit codes as Magerun. It checks module versions only. Use Magerun for route checks or Magento 2.
 
 # Contributing
 

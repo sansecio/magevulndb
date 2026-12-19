@@ -1,30 +1,36 @@
 <?php
-/**
- * Standalone Magento module blacklist check script. This is equivalent to the single-line command in the readme.
- *
- * Don't use this script. Follow the README instructions.
- *
- * @see    https://github.com/gwillem/magento1-module-blacklist
- * @author Ryan Hoerr <rhoerr@gmail.com>
- */
 
-require_once('app/Mage.php');
+declare(strict_types=1);
+
+use ModuleBlacklist\AdvisoryFeed;
+
+require_once 'app/Mage.php';
+require_once __DIR__ . '/../AdvisoryFeed.php';
+require_once __DIR__ . '/../VersionRange.php';
+
 Mage::app();
+$modules = Mage::getConfig()->getNode()->modules;
+$installedVersion = static function (string $name) use ($modules): string {
+    return (string) ($modules->{$name}->version ?? '');
+};
 
-$config = Mage::getConfig()->getNode()->modules;
-$found = array();
-$list = fopen('https://raw.githubusercontent.com/gwillem/magevulndb/master/magento1-vulnerable-extensions.csv', 'r');
-while ($list && list($name, $version) = list($row['module'], $row['fixed_in'], , $row['reference'], $row['update']) = fgetcsv($list)) {
-	if (isset($name, $version, $config->{$name}->version)
-		&& (empty($version) || version_compare($config->{$name}->version, $version, '<'))) {
-		$found[] = $row;
-	}
+$found = false;
+try {
+    foreach (AdvisoryFeed::download('m1')->matches($installedVersion) as [$module, $version, $advisory]) {
+        $found = true;
+        printf("%s %s: %s %s (affected: %s)\n", $module->module, $version, $advisory->id, $advisory->title, $advisory->affected);
+        foreach ([$advisory->reference ?? '', $advisory->credit ?? '', $module->update_url ?? ''] as $detail) {
+            if ($detail !== '') {
+                echo $detail, PHP_EOL;
+            }
+        }
+    }
+} catch (RuntimeException $error) {
+    fwrite(STDERR, $error->getMessage() . PHP_EOL);
+    exit(2);
 }
 
-if ($found) {
-	echo 'Found possible vulnerable modules: '.print_r($found, 1);
-	exit(1);
+if (!$found) {
+    echo 'No known vulnerable modules detected.', PHP_EOL;
 }
-
-echo 'No known vulnerable modules detected.';
-exit(0);
+exit($found ? 1 : 0);

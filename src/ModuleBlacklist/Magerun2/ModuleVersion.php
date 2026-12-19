@@ -1,103 +1,53 @@
 <?php
-/**
- * Magerun2 plugin: Scan the current Magento 2 installation for known vulnerable modules.
- *
- * @see    https://github.com/gwillem/magento-module-blacklist
- * @author Ryan Hoerr <rhoerr@gmail.com>
- * @author Jisse Reitsma <jisse@yireo.com>
- */
+
+declare(strict_types=1);
 
 namespace ModuleBlacklist\Magerun2;
 
+use Composer\InstalledVersions;
 use Magento\Framework\Component\ComponentRegistrar;
 use Magento\Framework\Module\ModuleListInterface;
 
-/**
- * Class ModuleVersion
- *
- * @package ModuleBlacklist\Magerun2
- */
 class ModuleVersion
 {
-    /**
-     * @var ModuleListInterface
-     */
+    /** @var ModuleListInterface */
     private $moduleList;
 
-    /**
-     * @var ComponentRegistrar
-     */
+    /** @var ComponentRegistrar */
     private $componentRegistrar;
 
-    /**
-     * Blacklist constructor.
-     *
-     * @param ModuleListInterface $moduleList
-     * @param ComponentRegistrar $componentRegistrar
-     */
-    public function __construct(
-        ModuleListInterface $moduleList,
-        ComponentRegistrar $componentRegistrar
-    ) {
+    public function __construct(ModuleListInterface $moduleList, ComponentRegistrar $componentRegistrar)
+    {
         $this->moduleList = $moduleList;
         $this->componentRegistrar = $componentRegistrar;
     }
 
-    /**
-     * Get the installed version of the given module tag (if any).
-     *
-     * @param string $moduleName
-     * @return string
-     */
-    public function getModuleVersion(string $moduleName): string
+    /** @param string[] $packages */
+    public function getModuleVersion(string $moduleName, array $packages = []): string
     {
-        if ($version = $this->loadVersionFromComposer($moduleName)) {
-            return $version;
+        $path = $this->componentRegistrar->getPath('module', $moduleName);
+        if ($path && is_readable($path . '/composer.json')) {
+            $metadata = json_decode((string) file_get_contents($path . '/composer.json'));
+            if (isset($metadata->version)) {
+                return (string) $metadata->version;
+            }
+            if (isset($metadata->name)) {
+                $packages = [$metadata->name];
+            }
         }
 
-        return $this->loadVersionFromModuleXml($moduleName);
-    }
-
-    /**
-     * @param string $moduleName
-     * @return string
-     */
-    protected function loadVersionFromComposer(string $moduleName): string
-    {
-        $modulePath = $this->componentRegistrar->getPath('module', $moduleName);
-        if (empty($modulePath)) {
-            return '';
+        // Many packages omit the release version, and setup_version can lag behind it.
+        if (class_exists(InstalledVersions::class)) {
+            foreach ($packages as $package) {
+                if (InstalledVersions::isInstalled($package)) {
+                    $version = InstalledVersions::getPrettyVersion($package);
+                    if ($version !== null) {
+                        return $version;
+                    }
+                }
+            }
         }
 
-        $composerFile = $modulePath . '/composer.json';
-        if (!file_exists($composerFile) || !is_readable($composerFile)) {
-            return '';
-        }
-
-        $composerContent = file_get_contents($composerFile);
-        if (empty($composerContent)) {
-            return '';
-        }
-
-        $composerData = json_decode($composerContent, true);
-        if (!isset($composerData['version'])) {
-            return '';
-        }
-
-        return (string)$composerData['version'];
-    }
-
-    /**
-     * @param string $moduleName
-     * @return string
-     */
-    protected function loadVersionFromModuleXml(string $moduleName): string
-    {
-        $module = $this->moduleList->getOne($moduleName);
-        if (isset($module['setup_version'])) {
-            return $module['setup_version'];
-        }
-
-        return '';
+        return (string) ($this->moduleList->getOne($moduleName)['setup_version'] ?? '');
     }
 }
