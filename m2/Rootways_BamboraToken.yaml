@@ -3,7 +3,7 @@ composer:
   - rootways/bamboratoken
 update_url: 'https://www.rootways.com/magento-2-bambora-payment-module'
 advisories:
-  - id: MVD-2026-0415
+  - id: MVD-2026-0438
     title: 'Unauthenticated SSRF in Rootways Bambora Apple Pay merchant validation'
     published: '2026-12-11'
     cvss: 'CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N'
