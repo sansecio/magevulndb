@@ -1,0 +1,11 @@
+module: Smile_ElasticsuiteThesaurus
+composer:
+  - smile/elasticsuite
+update_url: 'https://github.com/Smile-SA/elasticsuite'
+advisories:
+  - title: 'SQL injection in the admin thesaurus grid'
+    published: '2026-11-25'
+    ghsa: GHSA-j4vw-mj39-fg2x
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://github.com/Smile-SA/elasticsuite/security/advisories/GHSA-j4vw-mj39-fg2x'
+    affected: '>=2.1.0,<2.10.37 || >=2.11.0,<2.11.22 || >=2.12.0,<2.12.3'
