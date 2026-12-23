@@ -1,0 +1,11 @@
+module: Paynl_Payment
+composer:
+  - paynl/magento2-plugin
+update_url: 'https://github.com/paynl/magento2-plugin'
+advisories:
+  - title: 'Customer data of unpaid orders exposed through the payment return page'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/paynl/magento2-plugin/releases/tag/v4.1.2'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.0.0,<4.1.2'
