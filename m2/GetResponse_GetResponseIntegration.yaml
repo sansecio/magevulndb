@@ -1,0 +1,11 @@
+module: GetResponse_GetResponseIntegration
+composer:
+  - getresponse/magento2
+update_url: 'https://github.com/GetResponse/magento'
+advisories:
+  - title: 'Missing role check for configuration API routes'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:N'
+    reference: 'https://github.com/GetResponse/magento/releases/tag/21.8.0'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=20.5.8,<21.8.0'
