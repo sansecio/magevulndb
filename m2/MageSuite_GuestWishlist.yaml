@@ -1,0 +1,17 @@
+module: MageSuite_GuestWishlist
+composer:
+  - creativestyle/magesuite-guest-wishlist
+update_url: 'https://github.com/magesuite/guest-wishlist'
+advisories:
+  - title: 'Cross-site request forgery replaces the guest wishlist'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N'
+    reference: 'https://github.com/magesuite/guest-wishlist/releases/tag/v1.3.4'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.3.4'
+  - title: 'Guests treated as owner of shared wishlists'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/magesuite/guest-wishlist/releases/tag/v1.3.4'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.0.8,<1.3.4'
