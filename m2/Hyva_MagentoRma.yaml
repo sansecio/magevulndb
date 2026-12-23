@@ -1,0 +1,10 @@
+module: Hyva_MagentoRma
+composer:
+  - hyva-themes/magento2-ee-magento-rma
+update_url: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html'
+advisories:
+  - title: 'Returns list shows returns of other customers'
+    published: '2026-12-11'
+    severity: high
+    reference: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#rma-returns-list-ownership'
+    affected: '>=0.2.0,<1.0.1'
