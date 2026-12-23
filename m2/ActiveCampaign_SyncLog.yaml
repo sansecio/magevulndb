@@ -1,0 +1,11 @@
+module: ActiveCampaign_SyncLog
+composer:
+  - activecampaign/module-integration
+update_url: 'https://github.com/ActiveCampaign/module-integration'
+advisories:
+  - title: 'Missing role check on the sync log exposes API credentials and customer data'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N'
+    reference: 'https://github.com/ActiveCampaign/module-integration/releases/tag/v2.1.36'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<2.1.36'
