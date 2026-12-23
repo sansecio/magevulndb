@@ -1,0 +1,11 @@
+module: Hyva_GraphqlTokens
+composer:
+  - hyva-themes/magento2-graphql-tokens
+update_url: 'https://github.com/hyva-themes/magento2-graphql-tokens/releases'
+advisories:
+  - title: 'Customer API token remains valid after logout'
+    published: '2026-12-11'
+    ghsa: GHSA-mp9r-64mp-9xxx
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:N'
+    reference: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#customer-api-token-remained-valid-after-logout'
+    affected: '>=1.0.0,<1.0.5'
