@@ -1,0 +1,15 @@
+module: Hyva_EnterpriseCheckout
+composer:
+  - hyva-themes/magento2-ee-hyva-enterprise-checkout
+update_url: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html'
+advisories:
+  - title: 'Gift card reCAPTCHA not enforced in the checkout'
+    published: '2026-12-11'
+    severity: low
+    reference: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#enterprise-checkout-gift-card-recaptcha'
+    affected: '>=0.1.2,<1.1.2'
+  - title: 'Reward points minimum balance only checked in the browser'
+    published: '2026-12-11'
+    severity: low
+    reference: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#enterprise-checkout-reward-points-minimum'
+    affected: '>=0.1.0,<1.1.2'
