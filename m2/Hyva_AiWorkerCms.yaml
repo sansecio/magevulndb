@@ -1,0 +1,16 @@
+module: Hyva_AiWorkerCms
+composer:
+  - hyva-themes/commerce-module-ai-worker-cms
+update_url: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html'
+advisories:
+  - title: 'Missing CMS content permission checks on AI content endpoints'
+    published: '2026-12-11'
+    severity: high
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#ai-worker-cms-content-permissions'
+    affected: '>=1.0.0,<1.0.1'
+  - title: 'Stored cross-site scripting through AI-generated rich text'
+    published: '2026-12-11'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#ai-worker-cms-sanitiser-bypass'
+    affected: '>=1.0.0,<1.0.1'
