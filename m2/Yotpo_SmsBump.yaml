@@ -1,0 +1,17 @@
+module: Yotpo_SmsBump
+composer:
+  - yotpo/module-yotpo-messaging
+update_url: 'https://github.com/YotpoLtd/magento2-module-messaging'
+advisories:
+  - title: 'Predictable cart recovery tokens'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N'
+    reference: 'https://github.com/YotpoLtd/magento2-module-messaging/releases/tag/4.3.12'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<4.3.12'
+  - title: 'Cross-site request forgery changes SMS marketing consent'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/YotpoLtd/magento2-module-messaging/releases/tag/4.3.12'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<4.3.12'
