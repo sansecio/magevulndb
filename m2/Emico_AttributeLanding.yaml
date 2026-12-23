@@ -1,0 +1,11 @@
+module: Emico_AttributeLanding
+composer:
+  - emico/m2-attributelanding
+update_url: 'https://github.com/EmicoEcommerce/Magento2AttributeLanding'
+advisories:
+  - title: 'Missing role checks in landing page administration'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/EmicoEcommerce/Magento2AttributeLanding/releases/tag/v8.3.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<8.3.1'
