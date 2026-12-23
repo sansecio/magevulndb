@@ -1,0 +1,11 @@
+module: Smile_ElasticsuiteThesaurus
+composer:
+  - smile/elasticsuite
+update_url: 'https://github.com/Smile-SA/elasticsuite'
+advisories:
+  - title: 'SQL injection in the admin thesaurus grid'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://github.com/Smile-SA/elasticsuite/releases/tag/2.12.3'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=2.1.0,<2.10.37 || >=2.11.0,<2.11.22 || >=2.12.0,<2.12.3'
