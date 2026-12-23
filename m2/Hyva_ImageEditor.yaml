@@ -1,0 +1,11 @@
+module: Hyva_ImageEditor
+composer:
+  - hyva-themes/commerce-module-image-editor
+update_url: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html'
+advisories:
+  - title: 'Missing media gallery permission checks'
+    published: '2026-12-11'
+    severity: medium
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#image-editor-media-gallery-permissions'
+    affected: '>=0.1.0,<1.1.1'

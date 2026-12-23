@@ -1,0 +1,18 @@
+module: Hyva_AdminDashboardFramework
+composer:
+  - hyva-themes/commerce-module-admin-dashboard
+update_url: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html'
+notes: 'The Composer package contains several modules. Check the installed package version.'
+advisories:
+  - title: 'Dashboard widgets of other admins can be taken over'
+    published: '2026-12-11'
+    severity: high
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#admin-dashboard-widget-takeover'
+    affected: '>=2.0.0,<2.0.4'
+  - title: 'Missing permission checks on dashboard widgets'
+    published: '2026-12-11'
+    severity: medium
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#admin-dashboard-widget-acl'
+    affected: '>=0.1.0,<2.0.4'

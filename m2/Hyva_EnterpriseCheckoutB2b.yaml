@@ -1,0 +1,10 @@
+module: Hyva_EnterpriseCheckoutB2b
+composer:
+  - hyva-themes/magento2-ee-hyva-enterprise-checkout-b2b
+update_url: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html'
+advisories:
+  - title: 'Purchase order approval can be skipped in the checkout'
+    published: '2026-12-11'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#b2b-checkout-purchase-order-approval'
+    affected: '>=0.1.2,<1.1.1'

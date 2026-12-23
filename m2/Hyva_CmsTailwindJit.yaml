@@ -1,0 +1,10 @@
+module: Hyva_CmsTailwindJit
+composer:
+  - hyva-themes/magento2-cms-tailwind-jit
+update_url: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html'
+advisories:
+  - title: 'Cross-site scripting through the Tailwind JIT compiler iframe'
+    published: '2026-11-10'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-via-the-tailwind-jit-compiler-iframe'
+    affected: '>=1.0.0,<2.0.5'

@@ -1,9 +1,25 @@
 module: Hyva_Admin
+composer:
+  - hyva-themes/magento2-hyva-admin
 update_url: 'https://github.com/hyva-themes/magento2-hyva-admin/releases/tag/1.1.29'
 advisories:
-  - title: 'Hyva_Admin vulnerability, fixed in 1.1.29'
+  - id: 61daf7ab-e24e-5524-ba36-c4c0b37a01cc
+    title: 'Stored cross-site scripting in grid row actions with JavaScript events'
     published: '2026-11-27'
+    ghsa: GHSA-h358-xv36-2j2f
     cvss: 'CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N'
     access: admin
-    reference: 'https://github.com/hyva-themes/magento2-hyva-admin/security/advisories'
-    affected: '<1.1.29'
+    reference: 'https://github.com/hyva-themes/magento2-hyva-admin/security/advisories/GHSA-h358-xv36-2j2f'
+    affected: '>=1.1.12,<1.1.29'
+  - title: 'Stored cross-site scripting in grid product image cells'
+    published: '2026-11-27'
+    ghsa: GHSA-mf9x-p67h-j4gv
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:N'
+    reference: 'https://github.com/hyva-themes/magento2-hyva-admin/security/advisories/GHSA-mf9x-p67h-j4gv'
+    affected: '>=1.0.0,<1.1.29'
+  - title: 'Missing authorization in grid paging and export endpoints'
+    published: '2026-11-27'
+    ghsa: GHSA-98w6-75x7-mccj
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://github.com/hyva-themes/magento2-hyva-admin/security/advisories/GHSA-98w6-75x7-mccj'
+    affected: '>=1.0.8,<1.1.29'

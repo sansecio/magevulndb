@@ -1,0 +1,10 @@
+module: Hyva_MagentoCatalogEvent
+composer:
+  - hyva-themes/magento2-ee-magento-catalog-event
+update_url: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html'
+advisories:
+  - title: 'Products can be bought outside the sale window of a catalog event'
+    published: '2026-12-11'
+    severity: high
+    reference: 'https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#catalog-event-sale-window'
+    affected: '>=1.0.0,<1.0.4'

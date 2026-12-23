@@ -1,0 +1,26 @@
+module: Hyva_Checkout
+composer:
+  - hyva-themes/magento2-hyva-checkout
+update_url: 'https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html'
+notes: 'Hyvä backports fixes as fourth-digit patch releases. The separate CSP package (hyva-themes/magento2-hyva-checkout-csp) has its own fixed releases: 1.1.29.1 for the payment method issue and 1.1.29.2 for the order comment issue.'
+advisories:
+  - title: 'Stored HTML injection through order comments'
+    published: '2026-11-17'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#order-comment-html-injection'
+    affected: '>=1.0.0,<1.0.0.1 || >=1.0.1,<1.0.1.1 || >=1.0.2,<1.0.2.1 || >=1.0.3,<1.0.3.1 || >=1.0.4,<1.0.4.1 || >=1.0.5,<1.0.5.1 || >=1.0.6,<1.0.6.1 || >=1.0.7,<1.0.7.3 || >=1.1.0,<1.1.0.3 || >=1.1.1,<1.1.1.3 || >=1.1.2,<1.1.2.3 || >=1.1.3,<1.1.3.3 || >=1.1.4,<1.1.4.3 || >=1.1.5,<1.1.5.3 || >=1.1.6,<1.1.6.3 || >=1.1.7,<1.1.7.3 || >=1.1.8,<1.1.8.3 || >=1.1.9,<1.1.9.3 || >=1.1.10,<1.1.10.3 || >=1.1.11,<1.1.11.3 || >=1.1.12,<1.1.12.3 || >=1.1.13,<1.1.13.3 || >=1.1.14,<1.1.14.3 || >=1.1.15,<1.1.15.3 || >=1.1.16,<1.1.16.3 || >=1.1.17,<1.1.17.3 || >=1.1.18,<1.1.18.3 || >=1.1.19,<1.1.19.3 || >=1.1.20,<1.1.20.3 || >=1.1.21,<1.1.21.3 || >=1.1.22,<1.1.22.3 || >=1.1.23,<1.1.23.3 || >=1.1.24,<1.1.24.3 || >=1.1.25,<1.1.25.3 || >=1.1.26,<1.1.26.3 || >=1.1.27,<1.1.27.3 || >=1.1.28,<1.1.28.3 || >=1.1.29,<1.1.29.3 || >=1.2.0,<1.2.0.3 || >=1.3.0,<1.3.0.3 || >=1.3.1,<1.3.1.2 || >=1.3.2,<1.3.2.2 || >=1.3.3,<1.3.3.2 || >=1.3.4,<1.3.4.2 || >=1.3.5,<1.3.5.3 || >=1.3.6,<1.3.6.3 || >=1.3.7,<1.3.7.3 || >=1.3.8,<1.3.8.3 || >=1.3.9,<1.3.9.2 || >=1.3.10,<1.3.10.2 || >=1.3.11,<1.3.11.2 || >=1.3.12,<1.3.12.1 || >=1.3.13,<1.3.13.1 || >=1.3.14,<1.3.14.1 || >=1.3.15,<1.3.15.1 || >=3.0.0,<3.0.0.1 || >=3.0.1,<3.0.1.1'
+  - title: 'Payment method availability check bypass'
+    published: '2026-07-13'
+    severity: high
+    reference: 'https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#payment-method-availability-bypass'
+    affected: '>=1.0.0,<1.0.7.1 || >=1.1.0,<1.1.0.1 || >=1.1.1,<1.1.1.1 || >=1.1.2,<1.1.2.1 || >=1.1.3,<1.1.3.1 || >=1.1.4,<1.1.4.1 || >=1.1.5,<1.1.5.1 || >=1.1.6,<1.1.6.1 || >=1.1.7,<1.1.7.1 || >=1.1.8,<1.1.8.1 || >=1.1.9,<1.1.9.1 || >=1.1.10,<1.1.10.1 || >=1.1.11,<1.1.11.1 || >=1.1.12,<1.1.12.1 || >=1.1.13,<1.1.13.1 || >=1.1.14,<1.1.14.1 || >=1.1.15,<1.1.15.1 || >=1.1.16,<1.1.16.1 || >=1.1.17,<1.1.17.1 || >=1.1.18,<1.1.18.1 || >=1.1.19,<1.1.19.1 || >=1.1.20,<1.1.20.1 || >=1.1.21,<1.1.21.1 || >=1.1.22,<1.1.22.1 || >=1.1.23,<1.1.23.1 || >=1.1.24,<1.1.24.1 || >=1.1.25,<1.1.25.1 || >=1.1.26,<1.1.26.1 || >=1.1.27,<1.1.27.1 || >=1.1.28,<1.1.28.1 || >=1.1.29,<1.1.29.1 || >=1.2.0,<1.2.0.1 || >=1.3.0,<1.3.0.1 || >=1.3.1,<1.3.1.1 || >=1.3.2,<1.3.2.1 || >=1.3.3,<1.3.3.1 || >=1.3.4,<1.3.4.1 || >=1.3.5,<1.3.5.1 || >=1.3.6,<1.3.6.1 || >=1.3.7,<1.3.7.1 || >=1.3.8,<1.3.8.1 || >=1.3.9,<1.3.9.1 || >=1.3.10,<1.3.10.1 || >=1.3.11,<1.3.11.1'
+  - title: 'Session fixation on non-HTTPS connections'
+    published: '2025-07-16'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#conditional-customer-session-id-regeneration'
+    affected: '<1.3.4'
+  - title: 'Login credentials exposed in the URL on guest login'
+    published: '2025-01-23'
+    severity: critical
+    reference: 'https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#sensitive-details-exposure-in-url-on-guest-login'
+    affected: '<1.1.28'

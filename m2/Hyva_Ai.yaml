@@ -1,0 +1,12 @@
+module: Hyva_Ai
+composer:
+  - hyva-themes/magento2-module-ai
+update_url: 'https://github.com/hyva-themes/magento2-module-ai/releases'
+advisories:
+  - title: 'Missing authorization on the generic AI endpoint'
+    published: '2026-12-11'
+    ghsa: GHSA-qj26-p332-j243
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L'
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#missing-authorisation-on-the-generic-ai-endpoint'
+    affected: '>=1.0.0,<1.3.2'

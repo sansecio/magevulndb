@@ -1,0 +1,17 @@
+module: Magewirephp_Magewire
+composer:
+  - magewirephp/magewire
+update_url: 'https://github.com/magewirephp/magewire/releases'
+advisories:
+  - title: 'Component snapshot integrity check skipped when the checksum is omitted'
+    published: '2026-12-10'
+    ghsa: GHSA-jhmg-c9pm-87m6
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N'
+    reference: 'https://github.com/magewirephp/magewire/security/advisories/GHSA-jhmg-c9pm-87m6'
+    affected: '<1.13.4'
+  - title: 'Unauthorized browser access to framework component methods'
+    published: '2026-10-06'
+    ghsa: GHSA-64j9-rg74-hqc7
+    severity: high
+    reference: 'https://github.com/magewirephp/magewire/security/advisories/GHSA-64j9-rg74-hqc7'
+    affected: '>=3.0.0,<3.7.2'

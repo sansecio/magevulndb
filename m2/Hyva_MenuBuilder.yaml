@@ -1,0 +1,16 @@
+module: Hyva_MenuBuilder
+composer:
+  - hyva-themes/commerce-module-menu-builder
+update_url: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html'
+advisories:
+  - title: 'Publish permission bypass through import and the Tailwind CSS Web API'
+    published: '2026-12-11'
+    severity: high
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#menu-builder-save-permission-publish-bypass'
+    affected: '>=1.1.0,<1.1.2'
+  - title: 'GraphQL menu lookup ignores the active flag and store assignment'
+    published: '2026-12-11'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#menu-builder-graphql-store-scope'
+    affected: '>=0.1.0,<1.1.2'
