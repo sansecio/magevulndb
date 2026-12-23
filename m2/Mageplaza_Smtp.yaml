@@ -1,0 +1,30 @@
+module: Mageplaza_Smtp
+composer:
+  - mageplaza/module-smtp
+update_url: 'https://github.com/mageplaza/magento-2-smtp'
+advisories:
+  - title: 'Missing role check exposes logged emails'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N'
+    reference: 'https://github.com/mageplaza/magento-2-smtp/releases/tag/v4.7.28'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.1.3,<4.7.28'
+  - title: 'Missing role check exposes cart recovery tokens'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N'
+    reference: 'https://github.com/mageplaza/magento-2-smtp/releases/tag/v4.7.28'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.4.0,<4.7.28'
+  - title: 'Stored SMTP password sent to a host chosen in the request'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://github.com/mageplaza/magento-2-smtp/releases/tag/v4.7.28'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.2.0,<4.7.28'
+  - title: 'Stored XSS in the email log resend dialog'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N'
+    access: customer
+    reference: 'https://github.com/mageplaza/magento-2-smtp/releases/tag/v4.7.28'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.2.0,<4.7.28'
