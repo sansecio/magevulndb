@@ -1,0 +1,11 @@
+module: Mageplaza_BlogGraphQl
+composer:
+  - mageplaza/module-blog-graphql
+update_url: 'https://github.com/mageplaza/magento-2-blog-graphql'
+advisories:
+  - title: 'Unapproved blog comments and commenter emails exposed through GraphQL'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/mageplaza/magento-2-blog-graphql/releases/tag/v1.2.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.2.1'
