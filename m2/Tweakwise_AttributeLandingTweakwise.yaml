@@ -1,0 +1,11 @@
+module: Tweakwise_AttributeLandingTweakwise
+composer:
+  - tweakwise/magento2-attributelanding-tweakwise
+update_url: 'https://github.com/EmicoEcommerce/Magento2AttributeLandingTweakwise'
+advisories:
+  - title: 'Unauthenticated access to facet configuration endpoints'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/EmicoEcommerce/Magento2AttributeLandingTweakwise/releases/tag/v5.3.0'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=4.5.0,<5.3.0'
