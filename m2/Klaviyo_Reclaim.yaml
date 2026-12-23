@@ -1,4 +1,6 @@
 module: Klaviyo_Reclaim
+composer:
+  - klaviyo/magento2-extension
 update_url: 'https://github.com/klaviyo/magento2-klaviyo/releases'
 advisories:
   - title: 'Customer order data disclosure through guest cart recovery'
@@ -10,3 +12,15 @@ advisories:
       - reclaim/checkout/cart
     reference: 'https://github.com/advisories/GHSA-hvgw-gg3p-295j'
     affected: '<3.0.0'
+  - title: 'Unauthorized access to customer carts through cart recovery'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N'
+    reference: 'https://github.com/klaviyo/magento2-klaviyo/releases/tag/5.2.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<5.2.1'
+  - title: 'Cross-site request forgery changes the email address of a guest cart'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N'
+    reference: 'https://github.com/klaviyo/magento2-klaviyo/releases/tag/5.2.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<5.2.1'
