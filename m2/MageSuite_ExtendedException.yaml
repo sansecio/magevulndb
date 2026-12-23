@@ -1,0 +1,12 @@
+module: MageSuite_ExtendedException
+composer:
+  - creativestyle/magesuite-extended-exception
+update_url: 'https://github.com/magesuite/extended-exception'
+advisories:
+  - title: 'Session, cookie and request data written to log files'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N'
+    access: admin
+    reference: 'https://github.com/magesuite/extended-exception/releases/tag/v1.1.7'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.1.7'
