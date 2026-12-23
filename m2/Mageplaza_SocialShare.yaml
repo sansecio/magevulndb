@@ -1,0 +1,11 @@
+module: Mageplaza_SocialShare
+composer:
+  - mageplaza/module-social-share
+update_url: 'https://github.com/mageplaza/magento-2-social-share'
+advisories:
+  - title: 'Stored XSS through color configuration values'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N'
+    reference: 'https://github.com/mageplaza/magento-2-social-share/releases/tag/v4.0.6'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<4.0.6'
