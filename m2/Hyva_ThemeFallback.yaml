@@ -1,0 +1,10 @@
+module: Hyva_ThemeFallback
+composer:
+  - hyva-themes/magento2-theme-fallback
+update_url: 'https://github.com/hyva-themes/magento2-theme-fallback/releases'
+advisories:
+  - title: 'Fallback theme applied through the query string'
+    published: '2026-12-11'
+    severity: medium
+    reference: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#fallback-theme-applied-through-the-query-string'
+    affected: '>=1.0.0,<1.0.5'
