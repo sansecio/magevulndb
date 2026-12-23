@@ -1,0 +1,11 @@
+module: Mageplaza_DeleteOrders
+composer:
+  - mageplaza/module-delete-orders
+update_url: 'https://github.com/mageplaza/magento-2-delete-orders'
+advisories:
+  - title: 'Missing role check for manual order deletion'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/mageplaza/magento-2-delete-orders/releases/tag/v4.0.5'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.2.0,<4.0.5'
