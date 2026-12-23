@@ -1,0 +1,17 @@
+module: DpdConnect_Shipping
+composer:
+  - dpdconnect/magento2-shipping
+update_url: 'https://github.com/dpdconnect/magento2-shipping'
+advisories:
+  - title: 'Unauthenticated shipping label callback'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/dpdconnect/magento2-shipping/releases/tag/1.6.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.1.0,<1.6.1'
+  - title: 'Missing role checks for shipping label actions'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N'
+    reference: 'https://github.com/dpdconnect/magento2-shipping/releases/tag/1.6.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.1.0,<1.6.1'
