@@ -1,0 +1,17 @@
+module: MageSuite_Cache
+composer:
+  - creativestyle/magesuite-cache
+update_url: 'https://github.com/magesuite/cache'
+advisories:
+  - title: 'Stored XSS in the cache cleanup log'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N'
+    reference: 'https://github.com/magesuite/cache/releases/tag/v1.5.2'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.2.2,<1.5.2'
+  - title: 'Missing role checks for cache cleanup actions'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L'
+    reference: 'https://github.com/magesuite/cache/releases/tag/v1.5.2'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.5.2'
