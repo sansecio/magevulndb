@@ -1,0 +1,11 @@
+module: Mageplaza_SocialLogin
+composer:
+  - mageplaza/magento-2-social-login
+update_url: 'https://github.com/mageplaza/magento-2-social-login'
+advisories:
+  - title: 'Improper signature verification in the Facebook data deletion callback'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/mageplaza/magento-2-social-login/releases/tag/v4.1.26'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=4.1.7,<4.1.26'
