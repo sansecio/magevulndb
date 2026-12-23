@@ -1,0 +1,11 @@
+module: CtiDigital_Configurator
+composer:
+  - ctidigital/magento2-configurator
+update_url: 'https://github.com/ctidigital/magento2-configurator'
+advisories:
+  - title: 'TLS certificate verification disabled for remote configuration sources'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H'
+    reference: 'https://github.com/ctidigital/magento2-configurator/releases/tag/v4.0.2'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<4.0.2'
