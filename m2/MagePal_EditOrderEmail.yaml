@@ -1,0 +1,11 @@
+module: MagePal_EditOrderEmail
+composer:
+  - magepal/magento2-edit-order-email
+update_url: 'https://github.com/magepal/magento2-edit-order-email'
+advisories:
+  - title: 'Stored XSS through the customer email in the admin order view'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N'
+    reference: 'https://github.com/magepal/magento2-edit-order-email/releases/tag/1.1.12'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.1.12'
