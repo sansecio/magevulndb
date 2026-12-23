@@ -1,0 +1,24 @@
+module: MercadoPago_AdbPayment
+composer:
+  - mercadopago/adb-payment
+update_url: 'https://github.com/mercadopago/adb-payment'
+advisories:
+  - title: 'Payment link data of any order exposed through an unauthenticated API route'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/mercadopago/adb-payment/releases/tag/v1.16.0'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.16.0'
+  - title: 'Payment data of other customers exposed by quote ID'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N'
+    access: customer
+    reference: 'https://github.com/mercadopago/adb-payment/releases/tag/v1.16.0'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.5.0,<1.16.0'
+  - title: 'Payment status exposed through an unauthenticated API route'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/mercadopago/adb-payment/releases/tag/v1.16.0'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.5.0,<1.16.0'
