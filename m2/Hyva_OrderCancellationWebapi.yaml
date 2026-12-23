@@ -1,0 +1,12 @@
+module: Hyva_OrderCancellationWebapi
+composer:
+  - hyva-themes/magento2-order-cancellation-webapi
+update_url: 'https://github.com/hyva-themes/magento2-order-cancellation-webapi/releases'
+advisories:
+  - title: 'Unvalidated cancellation reason stored as an order comment'
+    published: '2026-12-11'
+    ghsa: GHSA-8j65-vw9g-8pxq
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N'
+    access: customer
+    reference: 'https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#unvalidated-cancellation-reason-stored-as-an-order-comment'
+    affected: '>=1.0.0,<1.0.2'
