@@ -1,0 +1,11 @@
+module: MageSuite_UrlRegeneration
+composer:
+  - creativestyle/magesuite-url-regeneration
+update_url: 'https://github.com/magesuite/url-regeneration'
+advisories:
+  - title: 'Missing role checks for URL regeneration actions'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/magesuite/url-regeneration/releases/tag/v1.3.4'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.3.4'
