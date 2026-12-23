@@ -1,0 +1,17 @@
+module: MageSuite_BrandManagement
+composer:
+  - creativestyle/magesuite-brand-management
+update_url: 'https://github.com/magesuite/brand-management'
+advisories:
+  - title: 'Stored XSS through brand names on the storefront'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N'
+    reference: 'https://github.com/magesuite/brand-management/releases/tag/v2.1.2'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.11.0 || >=2.0.0,<2.1.2'
+  - title: 'Missing role checks in brand administration'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L'
+    reference: 'https://github.com/magesuite/brand-management/releases/tag/v2.1.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.10.7 || >=2.0.0,<2.1.1'
