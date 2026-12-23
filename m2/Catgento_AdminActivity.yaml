@@ -1,0 +1,23 @@
+module: Catgento_AdminActivity
+composer:
+  - catgento/module-admin-activity
+update_url: 'https://github.com/catgento/magento2-admin-activity'
+advisories:
+  - title: 'Stored XSS in the admin activity log popup'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:N'
+    reference: 'https://github.com/catgento/magento2-admin-activity/releases/tag/1.1.6'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.1.6'
+  - title: 'Missing role checks for the activity log and revert actions'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:N'
+    reference: 'https://github.com/catgento/magento2-admin-activity/releases/tag/1.1.6'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.1.6'
+  - title: 'Encrypted configuration values stored in cleartext in the activity log'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N'
+    reference: 'https://github.com/catgento/magento2-admin-activity/releases/tag/1.1.6'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<1.1.6'
