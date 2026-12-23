@@ -1,0 +1,17 @@
+module: Tweakwise_Magento2Tweakwise
+composer:
+  - tweakwise/magento2-tweakwise
+update_url: 'https://github.com/EmicoEcommerce/Magento2Tweakwise'
+advisories:
+  - title: 'Open redirect in filter URLs'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N'
+    reference: 'https://github.com/EmicoEcommerce/Magento2Tweakwise/releases/tag/v11.2.2'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=10.0.0,<11.2.2'
+  - title: 'Cached product cards of other customer groups exposed'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/EmicoEcommerce/Magento2Tweakwise/releases/tag/v11.2.3'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=10.0.0,<11.2.3'
