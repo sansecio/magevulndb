@@ -1,0 +1,17 @@
+module: MercadoPago_Core
+composer:
+  - mercadopago/magento2-plugin
+update_url: 'https://github.com/mercadopago/cart-magento2'
+advisories:
+  - title: 'Order total can be lowered through a request parameter'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N'
+    reference: 'https://github.com/mercadopago/cart-magento2/releases/tag/v3.19.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=1.4.0,<3.19.1'
+  - title: 'Wallet orders invoiced without a matching payment amount'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N'
+    reference: 'https://github.com/mercadopago/cart-magento2/releases/tag/v3.19.1'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '>=3.7.2,<3.19.1'
