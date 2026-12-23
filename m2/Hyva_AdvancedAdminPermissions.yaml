@@ -1,0 +1,35 @@
+module: Hyva_AdvancedAdminPermissions
+composer:
+  - hyva-themes/commerce-module-advanced-admin-permissions
+update_url: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html'
+advisories:
+  - title: 'Restricted admins can access addresses and order records of other websites'
+    published: '2026-12-11'
+    severity: high
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-scope-child-records'
+    affected: '>=0.1.0,<2.0.0'
+  - title: 'Admins who manage roles can lock out more capable admins'
+    published: '2026-12-11'
+    severity: high
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-role-side-strip'
+    affected: '>=0.1.0,<2.0.0'
+  - title: 'Restricted admins can open global-only areas'
+    published: '2026-12-11'
+    severity: high
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-global-features-union-path'
+    affected: '>=0.1.0,<2.0.0'
+  - title: 'Negative roles can be lifted by their holders'
+    published: '2026-12-11'
+    severity: medium
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-negative-role-lift'
+    affected: '>=0.1.0,<2.0.0'
+  - title: 'Negative roles stop denying access after a module installation or update'
+    published: '2026-12-11'
+    severity: medium
+    access: admin
+    reference: 'https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-negative-role-tree-growth'
+    affected: '>=0.1.0,<2.0.0'
