@@ -1,0 +1,11 @@
+module: Yotpo_Reviews
+composer:
+  - yotpo/module-yotpo-reviews
+update_url: 'https://github.com/YotpoLtd/magento2-module-reviews'
+advisories:
+  - title: 'Missing role checks for review reports and widget sync'
+    published: '2026-12-23'
+    cvss: 'CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N'
+    reference: 'https://github.com/YotpoLtd/magento2-module-reviews/releases/tag/4.3.13'
+    credit: 'Lukasz Bajsarowicz'
+    affected: '<4.3.13'
